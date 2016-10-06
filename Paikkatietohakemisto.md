@@ -1,0 +1,1 @@
+Tervetuloa uudistuneen Paikkatietohakemiston käyttöohjeisiin!
