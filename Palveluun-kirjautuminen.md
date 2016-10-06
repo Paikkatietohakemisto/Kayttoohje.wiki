@@ -1,6 +1,6 @@
 * Avaa http://demo.paikkatietohakemisto.fi/
 * Klikkaa sivun oikeasta yläkulmasta signIn-nappia
-#Minulla ei ole tunnuksia Paikkatietohakemistoon
+# Minulla ei ole tunnuksia Paikkatietohakemistoon
 * Saat uuden tunnuksen pyytämällä sähköpostitse kai.koistinen(at)nls.fi
 # Minulla on jo tunnukset Paikkatietohakemistoon #
 * Käyttäjänimi on sama kuin paikkatietohakemisto.fi -palvelussa
