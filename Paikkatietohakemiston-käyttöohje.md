@@ -1,3 +1,3 @@
 Sisältö:
 
-1. <Palveluun kirjautuminen>
+1. [[Palveluun kirjautuminen]]
