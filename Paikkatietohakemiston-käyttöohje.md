@@ -4,6 +4,7 @@ Sisältö:
 2. [[Metatiedon luonti editorilla]]
 
 
-INSPIRE SDS
-Metatietojen harvestointi
-OpenSearch
+- INSPIRE SDS
+- Metatietojen harvestointi
+- OpenSearch
+- Näytekuvat
