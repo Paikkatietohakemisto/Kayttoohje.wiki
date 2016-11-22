@@ -8,3 +8,4 @@ Sisältö:
 - INSPIRE SDS
 - Metatietojen harvestointi
 - OpenSearch
+- metatietodokumentin monistus ja mallidokumentin tallennus
