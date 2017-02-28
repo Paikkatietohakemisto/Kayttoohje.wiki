@@ -4,6 +4,7 @@ Sisältö:
 2. [[Metatiedon luonti editorilla]]  
 3. [[Vanhan metatiedon editointi]]  
 3.1. [[Näytekuvat]]
+4. [[Tallennetun metatiedon julkaisu]]
 
 - INSPIRE SDS
 - Metatietojen harvestointi
