@@ -11,3 +11,5 @@ Sisältö:
 - Metatietojen harvestointi
 - OpenSearch
 - metatietodokumentin monistus ja mallidokumentin tallennus
+
+![](https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/metadatalomake.PNG)
