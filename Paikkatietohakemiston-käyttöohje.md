@@ -11,3 +11,5 @@ Sisältö:
 - Metatietojen harvestointi
 - OpenSearch
 - metatietodokumentin monistus ja mallidokumentin tallennus
+
+![](http://www.paikkatietohakemisto.fi/geonetwork/srv/api/records/ddad3347-05ca-401a-b746-d883d4110180/attachments/Naytekuva_MTK.png)
