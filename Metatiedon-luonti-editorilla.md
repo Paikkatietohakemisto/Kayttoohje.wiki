@@ -1,6 +1,6 @@
 * Kirjauduttuasi sisään, avaa etusivulta "Osallistu" -välilehti
 * Paina sivun oikeasta reunasta "Lisää tietue" -painiketta
-* Valitse avautuvasta valikosta käytettävä metatietopohja ja paina "Luo" 
+* Valitse avautuvasta valikosta haluamasi metatietopohja ja paina "Luo" 
   * metatietopohjat on jaoteltu tyypin mukaan aineistojen ja palvelujen metatietopohjiin 
     * vasemmanpuoleisesta valikosta saat vaihdettua näytettävät metatietopohjat tyypin mukaan
 ![](https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/pohjan_valinta.PNG)
