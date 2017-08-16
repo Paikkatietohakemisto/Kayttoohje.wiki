@@ -3,7 +3,6 @@ Sisältö:
 1. [[Palveluun kirjautuminen]]
 2. [[Metatiedon luonti editorilla]]  
 3. [[Vanhan metatiedon editointi]]  
-3.1. [[Näytekuvat]]
 3.2. [[Avainsanat]]
 4. [[Tallennetun metatiedon julkaisu]]
 
