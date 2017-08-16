@@ -1,1 +1,1 @@
-[[Sisällysluetteloon|Paikkatietohakemiston käyttöohje]]
+[[Alkuun|Paikkatietohakemiston käyttöohje]]
