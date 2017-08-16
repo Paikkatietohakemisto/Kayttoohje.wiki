@@ -7,6 +7,7 @@ Sisältö:
 3.2. [[Avainsanat]]
 4. [[Tallennetun metatiedon julkaisu]]
 
+TODO ohjeet:
 - INSPIRE SDS
 - Metatietojen harvestointi
 - OpenSearch
