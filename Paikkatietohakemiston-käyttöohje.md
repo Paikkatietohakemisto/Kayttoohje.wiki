@@ -3,7 +3,6 @@ Sisältö:
 1. [[Palveluun kirjautuminen]]
 2. [[Metatiedon luonti editorilla]]  
 2.1. Aineiston metatieto
-
 2.2. Palvelun metatieto
 3. [[Vanhan metatiedon editointi]]  
 3.2. [[Avainsanat]]
