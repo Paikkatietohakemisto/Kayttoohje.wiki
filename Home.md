@@ -1,3 +1,1 @@
-Welcome to the Paikkatietohakemisto wiki!
-
-[[Käyttöohjeeseen|Paikkatietohakemiston käyttöohje]]
+Tervetuloa Paikkatietohakemiston wikiin! Täältä löydät Paikkatietohakemiston [[Käyttöohjeen|Paikkatietohakemiston käyttöohje]].
