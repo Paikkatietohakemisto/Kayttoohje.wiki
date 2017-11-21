@@ -8,7 +8,7 @@
 Pakollinen kenttä.
   
 Täytä tähän resurssin nimi, esimerkiksi "Helsingin kaupungin ajantasa-asemakaava"
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/nimi_elementti.PNG" width="900">
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/nimi_elementti.PNG">
 
 ### Palvelun tiivistelmä
 
