@@ -1,7 +1,7 @@
 ## Uuden tietueen luominen
 * Kirjauduttuasi sisään, avaa etusivulta ``"Osallistu"`` -välilehti
 * Paina sivun oikeasta reunasta ``"Lisää tietue"`` -painiketta
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/uusi_tietue.PNG" width="270">
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/uusi_tietue.PNG" width="270">
 
 ### Metatietopohjan valinta
 * Valitse avautuvasta valikosta haluamasi metatietopohja
