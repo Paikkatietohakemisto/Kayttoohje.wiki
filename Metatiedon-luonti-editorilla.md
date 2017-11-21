@@ -14,11 +14,8 @@
   * Voit suodattaa vaihtoehtoja hakukentän avulla. Esimerkiksi kuntien INSPIRE-aineistojen pohjat löytyvät hakusanalla ``"Kunnan"``
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/pohjan_haku.PNG" width="350">
 
-* Valitse organisaatiosi ``"Ryhmässä"``-valikosta
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/ryhman_valinta.PNG" width="250">
-
 * Lopuksi paina sivun oikeassa laidassa olevaa``"Luo"``-painiketta
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/luo.PNG" width="180">
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/luo.PNG" width="130">
 
 
  
