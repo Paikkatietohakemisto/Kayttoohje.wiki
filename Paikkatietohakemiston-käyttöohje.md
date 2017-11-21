@@ -10,7 +10,7 @@ Paikkatietohakemisto perustuu avoimen lähdekoodin [GeoNetwork-ohjelmistoon](htt
 2. [[Metatiedon luonti editorilla]]  
 
    2.1. [[Aineiston metatieto]]  
-   2.2. Palvelun metatieto 
+   2.2. [[Palvelun metatieto]]
 
 3. [[Vanhan metatiedon editointi]]  
   3.1. [[Avainsanat]]
