@@ -8,11 +8,11 @@
 2. [[Metatiedon luonti editorilla]]  
 
    2.1. Aineiston metatieto  
-   2.2. Palvelun metatieto  
+   2.2. Palvelun metatieto 
 
        2.2.1 INSPIRE-katselupalvelun metatiedot
-       2.2.2 INSPIRE-latauspalvelun metatiedot 
-       2.2.3 INSPIRE-paikkatietopalvelun metatiedot  
+       2.2.2 INSPIRE-latauspalvelun metatiedot
+       2.2.3 INSPIRE-paikkatietopalvelun metatiedot
 
 3. [[Vanhan metatiedon editointi]]  
   3.1. [[Avainsanat]]
@@ -24,5 +24,5 @@ TODO-ohjeet:
 - OpenSearch
 - metatietodokumentin monistus ja mallidokumentin tallennus
 
-Kysyttävää?
+### Kysyttävää?
 Ota yhteyttä metatieto[at]nls.fi
