@@ -10,6 +10,4 @@
 * Ohjeet salasanan vaihtamiseen saat sähköpostitse "Salasana unohtunut" -toiminnolla
 * Jos et muista käyttäjänimeäsi tai et saa salasanan vaihto-ohjeita sähköpostiisi, pyydä uusi salasana sähköpostitse metatieto(at)maanmittauslaitos.fi
 
----
-
 Seuraava: [[Metatiedon luonti editorilla]]
