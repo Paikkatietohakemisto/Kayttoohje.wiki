@@ -3,11 +3,13 @@
 * Tutustu ensin ohjeisiin osoitteessa [http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot](http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)
 
 ## Yksilöiminen
-Kuvaus
-### Nimi
-Kuvaus
-Kuva
-Pakollisuus
+
+### Nimi  
+Pakollinen kenttä.
+  
+Täytä tähän resurssin nimi, esimerkiksi "Helsingin kaupungin ajantasa-asemakaava"
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/nimi_elementti.PNG" width="900">
+
 ### Palvelun tiivistelmä
 
 ### Resurssin tyyppi
