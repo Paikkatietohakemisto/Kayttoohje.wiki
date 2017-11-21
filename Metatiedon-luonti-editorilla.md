@@ -7,6 +7,7 @@
 * Valitse ensin vasemmasta valikosta metatietopohjan tyyppi
   * Jos haluat kuvailla aineiston metatietoja, valitse pohjan tyypiksi ``Tietoaineisto``
   * Jos haluat kuvailla palvelun metatietoja, valitse pohjan tyypiksi ``Palvelu``
+
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/pohjan_tyyppi.PNG" width="150">
 
 * Valitse seuraavaksi viereisestä valikosta haluamasi metatietopohja
