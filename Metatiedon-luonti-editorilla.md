@@ -4,10 +4,18 @@
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/uusi_tietue.PNG" width="270">
 
 ### Metatietopohjan valinta
-* Valitse avautuvasta valikosta haluamasi metatietopohja 
-  * metatietopohjat on jaoteltu tyypin mukaan aineistojen ja palvelujen metatietopohjiin 
-    * vasemmanpuoleisesta valikosta saat vaihdettua näytettävät metatietopohjat tyypin mukaan
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/Luo_tietoaineisto.PNG" width="100">
+* Valitse avautuvasta valikosta haluamasi metatietopohja
+* Valitse ensin pohjan tyypiksi ``"Tietoaineisto"`` tai ``"Palvelu"``
+  * Jos haluat kuvailla aineiston metatietoja, valitse pohjan tyypiksi tietoaineisto
+  * Jos haluat kuvailla palvelun metatietoja, valitse pohjan tyypiksi palvelu
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/pohjan_tyyppi.PNG" width="120">
+
+* Viereisestä valikosta voit valita valmiin metatietopohjan valitsemallesi pohjatyypille
+  * Voit suodattaa vaihtoehtoja hakukentän avulla
+  * Kuntien INSPIRE-aineistojen pohjat löytyvät hakusanalla ``"Kunnan"``
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/pohjan_haku.PNG" width="350">
+
+* Valitse organisaatiosi ``"Ryhmässä"``-valikosta
 
 * Lopuksi paina ``"Luo"``-painiketta
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/luo.PNG" width="180">
