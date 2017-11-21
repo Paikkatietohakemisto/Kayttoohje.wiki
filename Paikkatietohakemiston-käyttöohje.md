@@ -22,6 +22,7 @@ Paikkatietohakemisto perustuu avoimen lähdekoodin [GeoNetwork-ohjelmistoon](htt
 Tulossa:
 - OpenSearch
 - Metatietodokumentin monistus ja mallidokumentin tallennus
+- Kuvan lisääminen 
 
 ### Kysyttävää?
 Ota yhteyttä metatieto[at]nls.fi
