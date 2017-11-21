@@ -7,7 +7,7 @@
 
 2. [[Metatiedon luonti editorilla]]  
 
-   2.1. Aineiston metatieto  
+   2.1. [[Aineiston metatieto]]  
    2.2. Palvelun metatieto 
 
        2.2.1 INSPIRE-katselupalvelun metatiedot
