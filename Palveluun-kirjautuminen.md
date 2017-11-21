@@ -1,5 +1,5 @@
 * Avaa http://www.paikkatietohakemisto.fi/
-* Klikkaa sivun oikeasta yläkulmasta Kirjaudu-nappia
+* Klikkaa sivun oikeasta yläkulmasta ``Kirjaudu``-nappia
 
 ### Minulla ei ole tunnuksia Paikkatietohakemistoon
 * Saat uuden tunnuksen pyytämällä sähköpostitse metatieto(at)maanmittauslaitos.fi
