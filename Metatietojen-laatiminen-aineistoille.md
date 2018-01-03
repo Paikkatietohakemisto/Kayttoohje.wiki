@@ -9,19 +9,26 @@ Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun 
 
 **Nimi**  (Pakollinen kenttä)  
   
-Täytä tähän resurssin nimi, esimerkiksi "Helsingin kaupungin ajantasa-asemakaava".
+Täytä tähän resurssin nimi, esimerkiksi "Helsingin kaupungin ajantasa-asemakaava".  
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/AineistonNimi.PNG">  
+
 ***
 
 **Palvelun tiivistelmä**  
 
 Täytä tähän tiivistelmä aineiston sisällöstä.  
+
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/PalvelunTiivistelma.PNG">
 
 ***
 
 **Resurssin tyyppi**  (Pakollinen kenttä)  
 
-Valitse pudostusvalikosta sopivin vaihtoehto.
+Valitse pudostusvalikosta sopivin vaihtoehto, esimerkiksi "Tietoaineisto".  
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/dropdownmenu.PNG">  
+
 
 ***
 
@@ -33,7 +40,8 @@ Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu.
  
 **Yksilöivä resurssitunniste**  (Pakollinen kenttä)  
  
-Täytä tähän aineiston yksilöivä tunnus. Yksilöivä tunnus on 7-numeroinen merkkijono (esimerkiksi "1234567"), jonka saat INSPIRE-sihteeristöltä. Jos sinulla ei vielä ole yksilöivää tunnusta, pyydä tunnus osoitteesta metatieto[at]nls.fi.  
+Täytä tähän aineiston yksilöivä tunnus. Yksilöivä tunnus on 7-numeroinen merkkijono (esimerkiksi "1234567"), jonka saat INSPIRE-sihteeristöltä. Jos sinulla ei vielä ole yksilöivää tunnusta, pyydä tunnus osoitteesta metatieto[at]nls.fi. 
+ 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ResourceID.PNG">  
   
 
