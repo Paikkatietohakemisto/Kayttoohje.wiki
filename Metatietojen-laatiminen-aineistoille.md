@@ -7,16 +7,35 @@ Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun 
 
 ### Yksilöiminen
 
-**Nimi**  
-
-Pakollinen kenttä.  
-Täytä tähän resurssin nimi, esimerkiksi "Helsingin kaupungin ajantasa-asemakaava"  
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/nimi_elementti.PNG">
+**Nimi**  (Pakollinen kenttä)  
+  
+Täytä tähän resurssin nimi, esimerkiksi "Helsingin kaupungin ajantasa-asemakaava".
+***
 
 **Palvelun tiivistelmä**  
-**Resurssin tyyppi**  
-**Resurssin kieli**  
-**Yksilöivä resurssitunniste**  
+
+Täytä tähän tiivistelmä aineiston sisällöstä.  
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/PalvelunTiivistelma.PNG">
+
+***
+
+**Resurssin tyyppi**  (Pakollinen kenttä)  
+
+Valitse pudostusvalikosta sopivin vaihtoehto.
+
+***
+
+**Resurssin kieli**  (Pakollinen kenttä, jos aineistossa on tekstisisältöä)  
+
+Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu.  
+
+***
+ 
+**Yksilöivä resurssitunniste**  (Pakollinen kenttä)  
+ 
+Täytä tähän aineiston yksilöivä tunnus. Yksilöivä tunnus on 7-numeroinen merkkijono (esimerkiksi "1234567"), jonka saat INSPIRE-sihteeristöltä. Jos sinulla ei vielä ole yksilöivää tunnusta, pyydä tunnus osoitteesta metatieto[at]nls.fi.  
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ResourceID.PNG">  
+  
 
 ### Avainsanat
 ### Jakelu
