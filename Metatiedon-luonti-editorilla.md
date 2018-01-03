@@ -16,6 +16,4 @@
 
 * Lopuksi paina sivun oikeassa laidassa olevaa``"Luo"``-painiketta
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/luo.PNG" width="130">
-
-Seuraava: [[Aineiston metatieto]]
  
