@@ -5,7 +5,9 @@ Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun 
 
 * Tutustu ensin ohjeisiin osoitteessa [http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot](http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)
 
-### Yksilöiminen
+Kun olet valinnut sopivan metatietopohjan (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)), pääset täyttämään varsinaisia metatietoja. 
+
+### Aineiston yksilöimistä koskevat metatiedot
 
 **Nimi**  (Pakollinen kenttä)  
   
@@ -42,7 +44,6 @@ Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu.
  
 Täytä tähän aineiston yksilöivä tunnus. Yksilöivä tunnus on 7-numeroinen merkkijono (esimerkiksi "1234567"), jonka saat INSPIRE-sihteeristöltä. Jos sinulla ei vielä ole yksilöivää tunnusta, pyydä tunnus osoitteesta metatieto[at]nls.fi. 
  
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ResourceID.PNG">  
   
 
 ### Avainsanat
