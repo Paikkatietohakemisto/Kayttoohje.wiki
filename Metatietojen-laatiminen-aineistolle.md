@@ -7,6 +7,8 @@ Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun 
 
 Kun olet valinnut sopivan metatietopohjan (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)), pääset täyttämään varsinaisia metatietoja. Jos laadit metatietoja INSPIRE-aineistolle, valitse pohjaksi "INSPIRE-metatiedot". Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.
 
+Haluatko käyttää valmista INSPIRE-metatietopohjaa, mutta kirjoittaa metatiedot useammalla kielellä? Voi valita vaihtoehtoisen kielen dokumentin lopusta kohdasta "Vaihtoehtoinen kieli metatiedolle". Syötä haluamasi lisäkieli Kielikoodi-kenttään (voit jättää "Merkistökoodaus"-kentän tyhjäksi). Jos haluat lisätä useampia kieliä, paina "+"-nappia. Kun olet lisännyt haluamasi kielet, tallenna muutokset painamalla sinistä Tallenna-nappia sivun yläreunassa ja uudet kielikentät tulevat näkyviin.
+
 ### Aineiston yksilöimistä koskevat metatiedot
 
 **Nimi**  (Pakollinen kenttä)  
@@ -36,7 +38,9 @@ Valitse pudostusvalikosta sopivin vaihtoehto, esimerkiksi "Tietoaineisto". Jos k
 
 **Resurssin kieli**  (Pakollinen kenttä, jos aineistossa on tekstisisältöä)  
 
-Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. Klikkaamalla kieltä, täyttyy kenttään kieltä vastaava kolmikirjaiminen koodi. Jos aineiston sisältö on kirjoitettu suomeksi, valitse kentän arvoksi "fin". Kielet löytyvät niiden englanninkielisillä nimillä. Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin"). 
+Jos aineisto sisältää tekstiä, vallitse valikosta kieli, jolla aineiston tekstisisältö on kirjoitettu. Klikkaamalla kieltä, täyttyy kenttään kieltä vastaava kolmikirjaiminen koodi. Kielet löytyvät niiden englanninkielisillä nimillä.  
+  
+Jos aineiston sisältö on kirjoitettu suomeksi, valitse kentän arvoksi "fin". Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin"). 
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/kieli.PNG"> 
 
@@ -48,7 +52,7 @@ HUOM! Huomaathan, että metatiedon kieltä varten on erikseen oma metatietoeleme
  
 Täytä tähän aineiston yksilöivä tunnus. Yksilöivä tunnus on 7-numeroinen merkkijono (esimerkiksi "1234567"), jonka saat INSPIRE-sihteeristöltä. Jos sinulla ei vielä ole yksilöivää tunnusta, pyydä tunnus osoitteesta metatieto[at]nls.fi. 
  
-  
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/Resurssitunniste.PNG">
 
 ### Avainsanat
 ### Jakelu
@@ -61,4 +65,4 @@ Täytä tähän aineiston yksilöivä tunnus. Yksilöivä tunnus on 7-numeroinen
 
 ## Metatietojen laatiminen muille aineistoille
 
-* Varmista, että käytössäsi on Ei-INSPIRE-avainsana
+* Varmista, että käytössäsi on Ei-INSPIRE-avainsana. Voit tarkistaa tämän dokumentin kohdassa "Avainsanat".
