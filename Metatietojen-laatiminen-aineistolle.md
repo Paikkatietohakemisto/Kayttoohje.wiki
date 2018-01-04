@@ -6,9 +6,17 @@ Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun 
 * Tutustu ensin ohjeisiin osoitteessa [http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot](http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)
 
 Kun olet valinnut sopivan metatietopohjan (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)), pääset täyttämään varsinaisia metatietoja. Jos laadit metatietoja INSPIRE-aineistolle, valitse pohjaksi "INSPIRE-metatiedot". Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.
-
-[Yksilöimistä koskevat metatiedot](#Aineiston-yksilöimistä-koskevat-metatiedot)  
-[Avainsanat](#Avainsanat)  
+  
+Metatietoelementit 
+* [Yksilöimistä koskevat metatiedot](#aineiston-yksilöimistä-koskevat-metatiedot)  
+* [Avainsanat](#avainsanat)  
+* [Jakelua koskevat metatiedot](#jakelu)  
+* [Aineiston aikaviite](#aikaviite)  
+* [Aineiston maantieteellinen kattavuus](#maantieteellinen-kattavuus)  
+* [Aineiston laatua koskevat metatiedot](#laatu)  
+* [Saatavuus- ja käyttörajoitukset](#saatavuus--ja-käyttörajoitukset)  
+* [Aineistontuottajan yhteystiedot](#yhteystiedot)  
+* [Metatietoja koskevat metatiedot](#metatieto)  
 
 ### Metatietojen täyttökielen vaihtaminen ja lisääminen 
 
