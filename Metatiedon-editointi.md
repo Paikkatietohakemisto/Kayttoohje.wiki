@@ -1,5 +1,5 @@
 * Kirjauduttuasi sisään, avaa etusivulta ``"Osallistu"`` -välilehti  
-* Valitsemalla ``"Vain omat dokumenttini"`` ja painammalla sinistä haku-painiketta saat näkyviin kaikki dokumentit, joihin sinulla on editointioikeus. Voit myös käyttää hakutoimintoa löytääksesi haluamasi dokumentin
+* Valitsemalla ``"Vain omat dokumenttini"`` ja painammalla sinistä haku-painiketta saat näkyviin kaikki aiemmin tallentamasi metatietodokumentit. Voit myös käyttää hakutoimintoa löytääksesi haluamasi dokumentin
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/dokumenttien_suodatus.PNG" width="670">
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/metatietojen_editointi.PNG" width="770">  
