@@ -11,13 +11,13 @@ Kun olet valinnut sopivan metatietopohjan (ks. [ohje täällä](https://github.c
 
 **Nimi**  (Pakollinen kenttä)  
   
-Täytä tähän resurssin nimi, esimerkiksi "Helsingin kaupungin ajantasa-asemakaava".  
+Täytä tähän paikkatietoaineiston nimi, esimerkiksi "Helsingin kaupungin ajantasa-asemakaava".  
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/AineistonNimi.PNG">  
 
 ***
 
-**Palvelun tiivistelmä**  
+**Palvelun tiivistelmä**  (Pakollinen kenttä)  
 
 Täytä tähän tiivistelmä aineiston sisällöstä.  
 
@@ -36,7 +36,7 @@ Valitse pudostusvalikosta sopivin vaihtoehto, esimerkiksi "Tietoaineisto". Jos k
 
 **Resurssin kieli**  (Pakollinen kenttä, jos aineistossa on tekstisisältöä)  
 
-Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. Jos sisältö on kirjoitettu esimerkiksi suomeksi, valitse "fin". Kielet löytyvät niiden englanninkielisillä nimillä. Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona fin). 
+Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. Klikkaamalla kieltä, täyttyy kenttään kieltä vastaava kolmikirjaiminen koodi. Jos aineiston sisältö on kirjoitettu suomeksi, valitse kentän arvoksi "fin". Kielet löytyvät niiden englanninkielisillä nimillä. Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin"). 
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/kieli.PNG"> 
 
