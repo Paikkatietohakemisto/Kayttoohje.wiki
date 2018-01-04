@@ -65,7 +65,7 @@ Täytä tähän aineiston yksilöivä tunnus. Yksilöivä tunnus on 7-numeroinen
 
 ### Avainsanat
 
-**Avainsana**  
+**Avainsana | GEMET-INSPIRE Themes** (Pakollinen kenttä) 
   
 Lisää pudotusvalikosta avainsanaksi [INSPIRE-teeman](http://inspire.ec.europa.eu/theme) nimi, johon aineisto kuuluu. 
 
