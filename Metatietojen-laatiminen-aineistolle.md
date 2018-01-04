@@ -7,13 +7,19 @@ Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun 
 
 Kun olet valinnut sopivan metatietopohjan (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)), pääset täyttämään varsinaisia metatietoja. Jos laadit metatietoja INSPIRE-aineistolle, valitse pohjaksi "INSPIRE-metatiedot". Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.
 
+[Yksilöimistä koskevat metatiedot](#Aineiston-yksilöimistä-koskevat-metatiedot)  
+[Avainsanat](#Avainsanat)  
+
 ### Metatietojen täyttökielen vaihtaminen ja lisääminen 
 
-Haluatko kirjoittaa metatiedot useammalla kielellä?  
-
-Voi valita lisäkieliä dokumentin lopusta kohdasta "**Vaihtoehtoinen kieli metatiedolle**". Paina `+`-nappia, ja syötä haluamasi lisäkieli `Kielikoodi`-kenttään alle avautuvassa näkymässä (voit jättää Merkistökoodaus-kentän tyhjäksi). Jos haluat lisätä useampia kieliä, paina alla olevaa `+`-nappia. Uudet kieliominaisuudet tulevat näkyviin, kun tallennat muutokset.  
+Haluatko kirjoittaa metatiedot useammalla kielellä? Voit valita lisäkieliä dokumentin lopusta kohdasta **Metatieto > Vaihtoehtoinen kieli metatiedolle**.  
+  
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/vaihtoehtoinenKieli.PNG">  
+  
+Paina `+`-nappia, ja syötä haluamasi lisäkieli `Kielikoodi`-kenttään alle avautuvassa näkymässä (voit jättää Merkistökoodaus-kentän tyhjäksi). Jos haluat lisätä useampia kieliä, paina alla olevaa `+`-nappia. Uudet kieliominaisuudet tulevat näkyviin, kun tallennat muutokset.  
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/useampiLisakieli.PNG">  
+
 
 ### Aineiston yksilöimistä koskevat metatiedot
 
