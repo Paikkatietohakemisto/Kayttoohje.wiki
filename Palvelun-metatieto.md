@@ -1,4 +1,4 @@
-Tässä osiossa on ohjeet palveluiden kuvailemiseen Paikkatietohakemistossa.
+Tässä osiossa on ohjeet palvelun metatietojen laatimiseen Paikkatietohakemistossa. Ohjeet aineiston metatietojen laatimiseen löytyvät erikseen [täältä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-aineistoille).
 
 ## Metatietojen laatiminen INSPIRE-pavelulle
 
