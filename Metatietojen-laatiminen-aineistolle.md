@@ -7,7 +7,10 @@ Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun 
 
 Kun olet valinnut sopivan metatietopohjan (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)), pääset täyttämään varsinaisia metatietoja. Jos laadit metatietoja INSPIRE-aineistolle, valitse pohjaksi "INSPIRE-metatiedot". Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.
 
-Haluatko käyttää valmista INSPIRE-metatietopohjaa, mutta kirjoittaa metatiedot useammalla kielellä? Voi valita vaihtoehtoisen kielen dokumentin lopusta kohdasta "Vaihtoehtoinen kieli metatiedolle". Syötä haluamasi lisäkieli Kielikoodi-kenttään (voit jättää "Merkistökoodaus"-kentän tyhjäksi). Jos haluat lisätä useampia kieliä, paina "+"-nappia. Kun olet lisännyt haluamasi kielet, tallenna muutokset painamalla sinistä Tallenna-nappia sivun yläreunassa ja uudet kielikentät tulevat näkyviin.
+### Metatietojen täyttökielen vaihtaminen ja lisääminen 
+
+Haluatko käyttää valmista INSPIRE-metatietopohjaa, mutta kirjoittaa metatiedot useammalla kielellä?  
+Voi valita vaihtoehtoisen kielen dokumentin lopusta kohdasta "**Vaihtoehtoinen kieli metatiedolle**". Syötä haluamasi lisäkieli `Kielikoodi`-kenttään (voit jättää Merkistökoodaus-kentän tyhjäksi). Jos haluat lisätä useampia kieliä, paina `+`-nappia. Kun olet lisännyt haluamasi kielet, tallenna muutokset painamalla sinistä `Tallenna`-nappia sivun yläreunassa ja uudet kielikentät tulevat näkyviin.
 
 ### Aineiston yksilöimistä koskevat metatiedot
 
