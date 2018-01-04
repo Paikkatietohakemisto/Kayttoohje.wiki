@@ -1,4 +1,4 @@
-Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun metatietojen laatimiseen löytyvät erikseen [täältä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Palvelun-metatieto). 
+Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun metatietojen laatimiseen löytyvät erikseen [täältä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle). 
  
 
 ## Metatietojen laatiminen INSPIRE-aineistolle 
