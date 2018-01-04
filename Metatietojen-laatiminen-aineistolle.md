@@ -5,7 +5,7 @@ Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun 
 
 * Tutustu ensin ohjeisiin osoitteessa [http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot](http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)
 
-Kun olet valinnut sopivan metatietopohjan (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)), pääset täyttämään varsinaisia metatietoja. 
+Kun olet valinnut sopivan metatietopohjan (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)), pääset täyttämään varsinaisia metatietoja. Jos laadit metatietoja INSPIRE-aineistolle, valitse pohjaksi "INSPIRE-metatiedot". Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.
 
 ### Aineiston yksilöimistä koskevat metatiedot
 
@@ -27,7 +27,7 @@ Täytä tähän tiivistelmä aineiston sisällöstä.
 
 **Resurssin tyyppi**  (Pakollinen kenttä)  
 
-Valitse pudostusvalikosta sopivin vaihtoehto, esimerkiksi "Tietoaineisto".  
+Valitse pudostusvalikosta sopivin vaihtoehto, esimerkiksi "Tietoaineisto". Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "Tietoaineisto").  
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/dropdownmenu.PNG">  
 
@@ -36,7 +36,11 @@ Valitse pudostusvalikosta sopivin vaihtoehto, esimerkiksi "Tietoaineisto".
 
 **Resurssin kieli**  (Pakollinen kenttä, jos aineistossa on tekstisisältöä)  
 
-Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu.  
+Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. Jos sisältö on kirjoitettu esimerkiksi suomeksi, valitse "fin". Kielet löytyvät niiden englanninkielisillä nimillä. Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona fin). 
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/kieli.PNG"> 
+
+HUOM! Huomaathan, että metatiedon kieltä varten on erikseen oma metatietoelementtinsä dokumentin lopussa. 
 
 ***
  
