@@ -10,7 +10,7 @@ Kun olet valinnut sopivan metatietopohjan (ks. [ohje täällä](https://github.c
 ### Metatietojen täyttökielen vaihtaminen ja lisääminen 
 
 Haluatko kirjoittaa metatiedot useammalla kielellä?  
-Voi valita lisäkielen dokumentin lopusta kohdasta "**Vaihtoehtoinen kieli metatiedolle**". Syötä haluamasi lisäkieli `Kielikoodi`-kenttään (voit jättää Merkistökoodaus-kentän tyhjäksi). Jos haluat lisätä useampia kieliä, paina `+`-nappia. Kun olet lisännyt haluamasi kielet, tallenna muutokset painamalla sinistä `Tallenna`-nappia sivun yläreunassa ja uudet kielikentät tulevat näkyviin.  
+Voi valita lisäkielen dokumentin lopusta kohdasta "**Vaihtoehtoinen kieli metatiedolle**". Syötä haluamasi lisäkieli `Kielikoodi`-kenttään (voit jättää Merkistökoodaus-kentän tyhjäksi). Jos haluat lisätä useampia kieliä, paina `+`-nappia. Kun olet lisännyt haluamasi kielet, tallenna muutokset, niin saat uudet kielikentät näkyviin.  
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/useampiLisakieli.PNG">
 
