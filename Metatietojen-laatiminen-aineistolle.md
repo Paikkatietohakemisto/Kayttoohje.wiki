@@ -79,7 +79,9 @@ Lisää pudotusvalikosta avainsanaksi [INSPIRE-teeman](http://inspire.ec.europa.
 ### Laatu
 ### Saatavuus- ja käyttörajoitukset
 ### Yhteystiedot
-
+  
+**Resurssin yhteystaho**  
+  
 Täytä tähän aineistosta vastaavan organisaation nimi, sähköpostiosoite ja rooli.  
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ResurssinYhteystiedot.PNG">  
