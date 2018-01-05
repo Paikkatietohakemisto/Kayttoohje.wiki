@@ -1,8 +1,4 @@
-## Metatietojen selaaminen ja haku  
-
-Paikkatietohakemistossa voit selata paikkatietoaineistojen ja -palveluiden metatietoja.   
-
-### Metatietojen hakeminen  
+## Metatietojen haku ja selaus
 
 Etusivun yleisellä hakutoiminnolla voit etsiä hakusanan avulla kaikkia Paikkatietohakemistossa julkaistuja metatietoja.  
 
@@ -10,7 +6,7 @@ Etusivun yleisellä hakutoiminnolla voit etsiä hakusanan avulla kaikkia Paikkat
 
 ### Tarkennettu haku  
 
-Painamalla sivun yläreunassa olevaa haku-painiketta saat lisää haku- ja suodatusvaihtoehtoja. Klikkaamalla hakukentän ja sinisen haku-painikkeen välissä olevaan harmaata nappia saat näkyviin tarkennetun haun hakutyökalut.   
+Painamalla sivun yläreunassa olevaa `Haku`-painiketta saat lisää haku- ja suodatusvaihtoehtoja. Klikkaamalla hakukentän ja sinisen Haku-painikkeen välissä olevaan harmaata nappia saat näkyviin tarkennetun haun hakutyökalut.   
 
 Voit muuttaa hakutulosten lajittelujärjestystä hakukentän alla olevasta Lajittelukenttä-valikosta.
 
