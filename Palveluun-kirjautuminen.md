@@ -12,5 +12,5 @@
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/kirjautuminen.PNG">
 
-
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/kirjaudu.PNG">
 Seuraavaksi: [[Metatiedon luonti editorilla]]
