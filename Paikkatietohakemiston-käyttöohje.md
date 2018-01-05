@@ -9,7 +9,7 @@ Paikkatietohakemisto perustuu avoimen lähdekoodin [GeoNetwork-ohjelmistoon](htt
 ***
 
    
-### Paikkatietohakemiston käyttöohjeen sisällys:
+### Paikkatietohakemiston käyttöohjeen sisältö:
 
 1. [[Käyttöohjeen etusivu|Paikkatietohakemiston-käyttöohje]]
 1. [[Paikkatietohakemistoon kirjautuminen|Palveluun-kirjautuminen]] 
