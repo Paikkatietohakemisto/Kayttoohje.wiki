@@ -30,9 +30,3 @@ Etusivulla voit tarkastella aineistoja joko INSPIRE-teemojen tai aineistoryhmien
 Voit myös valita tarkasteluun pelkät aineistot, aineistosarjat tai palvelut klikkaammalla etusivun oikeassa reunassa olevia kuvakkeita.
 
 Sivun alareunassa näet Paikkatietohakemistoon viimeksi lisätyt sekä katsoituimmat metatiedot. Klikkaamalla kuvakkeita pääset tarkastelemaan metatietoja tarkemmin.
-
-## Käyttöliittymän asetukset 
-
-### Kielen vaihtaminen 
-
-Voit vaihtaa käyttöliittymän kielen sivun oikeasta yläreunasta.
