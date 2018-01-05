@@ -5,12 +5,6 @@ Voit etsiä kaikkia Paikkatietohakemistossa julkaistuja metatietoja palvelun etu
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/haku.PNG">  
 
 
-Esimerkkihaku:  
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/esimerkkihaku.PNG">  
-
-Hakutulokseksi saadaan:
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/hakutulos1.PNG">  
-
 ### Tarkennettu haku  
 
 Painamalla sivun yläreunassa olevaa `Haku`-painiketta saat lisää haku- ja suodatusvaihtoehtoja. Klikkaamalla hakukentän ja sinisen Haku-painikkeen välissä olevaan harmaata nappia saat näkyviin tarkennetun haun hakutyökalut.   
@@ -20,7 +14,7 @@ Voit muuttaa hakutulosten lajittelujärjestystä hakukentän alla olevasta Lajit
 
 ### Hakutulosten suodastus 
 
-Voit suodattaa hakutuoloksia sivun vasemmassa reunassa olevien kategorioiden perusteella. Voit rajata metatietoja myös maantieteellisen ulottuvuuden mukaan sivun oikeassa alareunassa olevan kartan avulla. 
+Voit suodattaa hakutuoloksia sivun vasemmassa reunassa olevien kategorioiden perusteella. Voit rajata metatietoja myös maantieteellisen kattavuuden mukaan sivun oikeassa alareunassa olevan kartan avulla. 
 
 
 
