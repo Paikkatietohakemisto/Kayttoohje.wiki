@@ -10,4 +10,7 @@
 * Ohjeet salasanan vaihtamiseen saat sähköpostitse "Salasana unohtunut" -toiminnolla
 * Jos et muista käyttäjänimeäsi tai et saa salasanan vaihto-ohjeita sähköpostiisi, pyydä uusi salasana sähköpostitse metatieto(at)maanmittauslaitos.fi
 
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/kirjautuminen.PNG">
+
+
 Seuraavaksi: [[Metatiedon luonti editorilla]]
