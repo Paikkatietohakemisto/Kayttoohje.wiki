@@ -80,7 +80,7 @@ Lisää pudotusvalikosta avainsanaksi [INSPIRE-teeman](http://inspire.ec.europa.
 ### Saatavuus- ja käyttörajoitukset
 ### Yhteystiedot
   
-**Resurssin yhteystaho**  
+**Resurssin yhteystaho**  (Pakollinen kenttä)
   
 Täytä tähän aineistosta vastaavan organisaation nimi, sähköpostiosoite ja rooli.  
 
@@ -88,8 +88,18 @@ Täytä tähän aineistosta vastaavan organisaation nimi, sähköpostiosoite ja 
   
 HUOM! Huomioi, että aineiston metatiedoista vastaavan tahon yhteystiedot täytetään erikseen.  
 
-### Metatieto
+### Metatiedon metatiedot  
 
+**Metatiedon yhteystaho** (Pakollinen kenttä)  
+
+Täytä tähän metatietojen ylläpidosta vastaavan organisaation nimi, sähköpostiosoite ja rooli.  
+
+***
+   
+**Metatiedon kieli**  (Pakollinen kenttä)  
+
+Kirjoita kenttään se kieli, jolla metatiedot on kirjoitettu. Esimerkiksi jos aineiston sisältö on kirjoitettu suomeksi, valitse kentän arvoksi "fin". Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin").  
+ 
 ## Metatietojen laatiminen muille aineistoille
 
 * Varmista, että käytössäsi on Ei-INSPIRE-avainsana. Voit tarkistaa tämän dokumentin kohdassa "Avainsanat".
