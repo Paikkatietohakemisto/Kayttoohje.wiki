@@ -1,8 +1,15 @@
 ## Metatietojen haku ja selaus
 
-Etusivun yleisellä hakutoiminnolla voit etsiä hakusanan avulla kaikkia Paikkatietohakemistossa julkaistuja metatietoja.  
+Voit etsiä kaikkia Paikkatietohakemistossa julkaistuja metatietoja palvelun etusivulla olevalla hakutoiminnolla. Voit hakea metatietoja niin aineiston/palvelun nimellä kuin sen tuottajan nimellä.  
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/haku.PNG">  
+
+
+Esimerkkihaku:  
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/esimerkkihaku.PNG">  
+
+Hakutulokseksi saadaan:
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/hakutulos1.PNG">  
 
 ### Tarkennettu haku  
 
@@ -26,3 +33,5 @@ Etusivulla voit tarkastella aineistoja joko INSPIRE-teemojen tai aineistoryhmien
 Voit myös valita tarkasteluun pelkät aineistot, aineistosarjat tai palvelut klikkaammalla etusivun oikeassa reunassa olevia kuvakkeita.
 
 Sivun alareunassa näet Paikkatietohakemistoon viimeksi lisätyt sekä katsoituimmat metatiedot. Klikkaamalla kuvakkeita pääset tarkastelemaan metatietoja tarkemmin.
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/uusimmat.PNG">
