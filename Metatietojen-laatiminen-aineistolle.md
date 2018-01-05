@@ -75,10 +75,18 @@ Lisää pudotusvalikosta avainsanaksi [INSPIRE-teeman](http://inspire.ec.europa.
 
 ### Jakelu
 ### Aikaviite
-### Maantieteellinen kattavuus
-### Laatu
-### Saatavuus- ja käyttörajoitukset
-### Yhteystiedot
+### Maantieteellinen kattavuus  
+
+### Laatu  
+
+**Sääntöjenmukaisuus**  (Pakollinen kenttä)  
+
+Ilmoita, onko aineisto INSPIRE-vaatimusten mukainen. Jos aineisto täyttää INSPIRE-vaatimukset, valitse vaihtoehto "yhteentoimiva".  
+
+
+### Saatavuus- ja käyttörajoitukset  
+
+### Yhteystiedot  
   
 **Resurssin yhteystaho**  (Pakollinen kenttä)
   
