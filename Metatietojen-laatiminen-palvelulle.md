@@ -4,7 +4,6 @@ Tässä osiossa on ohjeet palvelun metatietojen laatimiseen Paikkatietohakemisto
 
 * Tutustu ensin ohjeisiin osoitteessa http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot
 
-
 ### Metatietojen laatiminen INSPIRE-katselupalvelulle  
 
 Valitse pohjaksi "INSPIRE - metatiedot WMS-palvelulle.  
