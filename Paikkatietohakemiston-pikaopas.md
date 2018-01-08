@@ -17,7 +17,7 @@ Voit muuttaa hakutulosten lajittelujärjestystä hakukentän alla olevasta Lajit
 
 Voit suodattaa hakutuoloksia sivun vasemmassa reunassa olevien kategorioiden perusteella. Voit rajata metatietoja myös maantieteellisen kattavuuden mukaan sivun oikeassa alareunassa olevan kartan avulla. 
 
-### Metatietojen selaaminen sisällön mukaan
+### Metatietojen haku teemoittain 
 
 Etusivulta pääset suoraan tarkastelemaan metatietojen myös INSPIRE-teemojen tai muiden valmiiden aihekokonaisuuksien (esim. liikenne) mukaan. Kunkin kategorian yhteydessä on ilmoitettu ryhmään kuuluvien metatietojen määrä. 
 
