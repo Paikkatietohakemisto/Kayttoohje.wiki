@@ -5,7 +5,10 @@ Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun 
 
 * Tutustu ensin ohjeisiin osoitteessa [http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot](http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)
 
-Kun olet valinnut sopivan metatietopohjan (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)), pääset täyttämään varsinaisia metatietoja. Jos laadit metatietoja INSPIRE-aineistolle, valitse pohjaksi "INSPIRE-metatiedot". Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.
+### Metatietopohjan valinta
+Valitse ensin käyttötarkoitukseesi sopiva metatietopohjan (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)). Jos laadit metatietoja INSPIRE-aineistolle, valitse pohjaksi "INSPIRE-metatiedot". Kuntien INSPIRE-aineistoille on erikseen omat pohjansa. Jos laadit metatietoja ei-INSPIRE-aineistolle, valitse pohjaksi "Ei-Inspire-aineiston metatiedot". Valmiit metatietopohjat helpottavat työtäsi, sillä ne sisältävät osan kentistä valmiiksi täytettynä sekä ohjeistusta metatietojen täyttämiseen.
+
+Kun olet valinnut pohjan, pääset täyttämään varsinaisia metatietoja. Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.
 
 ### Metatietojen täyttökielen vaihtaminen ja lisääminen 
 
