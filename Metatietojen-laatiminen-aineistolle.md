@@ -118,3 +118,4 @@ Kirjoita kenttään se kieli, jolla metatiedot on kirjoitettu. Esimerkiksi jos a
 ## Metatietojen laatiminen muille aineistoille
 
 * Varmista, että käytössäsi on Ei-INSPIRE-avainsana. Voit tarkistaa tämän dokumentin kohdassa "Avainsanat".
+* Tutustu paikkatiedon metatietoja koskevaan kansalliseen suositukseen ([JHS 158](http://www.jhs-suositukset.fi/suomi/jhs158))  
