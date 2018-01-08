@@ -7,17 +7,7 @@ Jos laadit metatietoja INSPIRE-aineistolle, valitse pohjaksi "INSPIRE-metatiedot
 
 Valmiit metatietopohjat helpottavat työtäsi, sillä ne sisältävät osan kentistä valmiiksi täytettynä sekä ohjeistusta metatietojen täyttämiseen.
 
-Kun olet valinnut pohjan, pääset täyttämään varsinaisia metatietoja. Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.
-
-### Metatietojen täyttökielen vaihtaminen ja lisääminen 
-
-Haluatko kirjoittaa metatiedot useammalla kielellä? Voit valita lisäkieliä dokumentin lopusta kohdasta **Metatieto > Vaihtoehtoinen kieli metatiedolle**.  
-  
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/vaihtoehtoinenKieli.PNG">  
-  
-Paina `+`-nappia, ja syötä haluamasi lisäkieli `Kielikoodi`-kenttään alle avautuvassa näkymässä (voit jättää Merkistökoodaus-kentän tyhjäksi). Jos haluat lisätä useampia kieliä, paina alla olevaa `+`-nappia. Uudet kieliominaisuudet tulevat näkyviin, kun tallennat muutokset.  
-
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/useampiLisakieli.PNG">  
+Kun olet valinnut pohjan, pääset täyttämään varsinaisia metatietoja. Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.  
 
 ## Metatietojen laatiminen INSPIRE-aineistolle 
 
