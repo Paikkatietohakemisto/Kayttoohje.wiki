@@ -1,7 +1,7 @@
 Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun metatietojen laatimiseen löytyvät erikseen [täältä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle). 
 
 ### Metatietopohjan valinta
-Valitse ensin käyttötarkoitukseesi sopiva metatietopohjan (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)). 
+Valitse ensin käyttötarkoitukseesi sopiva metatietopohja (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)). 
 
 Jos laadit metatietoja INSPIRE-aineistolle, valitse pohjaksi "INSPIRE-metatiedot aineistolle". Kuntien ja maakuntien INSPIRE-aineistoille on erikseen omat pohjansa. Jos laadit metatietoja ei-INSPIRE-aineistolle, valitse pohjaksi "Ei-Inspire-aineiston metatiedot". 
 
