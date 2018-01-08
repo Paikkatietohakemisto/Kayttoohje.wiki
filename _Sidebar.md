@@ -2,7 +2,7 @@
 1. [Paikkatietohakemistoon kirjautuminen](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Palveluun-kirjautuminen)
 1. [Metatietojen haku](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Paikkatietohakemiston-pikaopas)  
 1. [Metatietojen luonti](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)  
-4.1. [Aineistojen metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-aineistolle)  
+4.1. [Aineiston metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-aineistolle)  
 4.2. [Palvelun metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle)  
 4.3. [Monikieliset metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-t%C3%A4ytt%C3%B6kielen-lis%C3%A4%C3%A4minen)
 1. [Metatietojen harvestointi](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-harvestointi)
