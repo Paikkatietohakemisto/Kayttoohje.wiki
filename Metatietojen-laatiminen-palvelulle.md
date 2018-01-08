@@ -5,11 +5,19 @@ Tässä osiossa on ohjeet palvelun metatietojen laatimiseen Paikkatietohakemisto
 * Tutustu ensin ohjeisiin osoitteessa http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot
 
 
-1. Metatietojen laatiminen INSPIRE-katselupalvelulle
-2. Metatietojen laatiminen INSPIRE-latauspalvelulle
-3. Metatietojen laatiminen INSPIRE-paikkatietopalvelulle (SDS)
+### Metatietojen laatiminen INSPIRE-katselupalvelulle  
 
-## Metatietojen laatiminen muulle palvelulle
+Valitse pohjaksi "INSPIRE - metatiedot WMS-palvelulle.  
+
+### Metatietojen laatiminen INSPIRE-latauspalvelulle  
+
+Valitse pohjaksi "INSPIRE - metatiedot WFS-palvelulle" tai "INSPIRE - metatiedot Atom-syötteelle".  
+
+### Metatietojen laatiminen INSPIRE-paikkatietopalvelulle (SDS)  
+
+Valitse pohjaksi "INSPIRE - metatiedot SDS-palvelulle".
+
+## Metatietojen laatiminen muille palveluille
 
 
 
