@@ -1,9 +1,4 @@
 Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun metatietojen laatimiseen löytyvät erikseen [täältä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle). 
- 
-
-## Metatietojen laatiminen INSPIRE-aineistolle 
-
-* Tutustu ensin ohjeisiin osoitteessa [http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot](http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)
 
 ### Metatietopohjan valinta
 Valitse ensin käyttötarkoitukseesi sopiva metatietopohjan (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)). 
@@ -24,6 +19,11 @@ Paina `+`-nappia, ja syötä haluamasi lisäkieli `Kielikoodi`-kenttään alle a
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/useampiLisakieli.PNG">  
 
+## Metatietojen laatiminen INSPIRE-aineistolle 
+
+* Tutustu ensin ohjeisiin osoitteessa [http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot](http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)
+
+Alla on ohjeet INSPIRE-direktiivin mukaiseen aineistojen kuvailemiseen. 
 
 ### Aineiston yksilöimistä koskevat metatiedot
 
