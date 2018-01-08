@@ -1,6 +1,8 @@
 ## Metatietojen haku ja selaus
 
-Voit etsiä kaikkia Paikkatietohakemistossa julkaistuja metatietoja palvelun etusivulla olevalla hakutoiminnolla. Voit hakea metatietoja niin aineiston/palvelun kuin sen tuottajan nimellä. Jos haluat selata kaikkia metatietoja, jätä hakukenttä tyhjäksi ja paina suoraan sinistä `Haku`-painiketta. 
+Voit etsiä kaikkia Paikkatietohakemistossa julkaistuja metatietoja palvelun etusivulla olevalla hakutoiminnolla. Voit hakea metatietoja niin aineiston/palvelun kuin sen tuottajan nimellä. 
+
+Jos haluat selata kaikkia metatietoja, jätä hakukenttä tyhjäksi ja paina suoraan sinistä `Haku`-painiketta. 
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/haku.PNG">  
 
