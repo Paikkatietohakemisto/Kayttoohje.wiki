@@ -72,6 +72,10 @@ Lisää pudotusvalikosta avainsanaksi [INSPIRE-teeman](http://inspire.ec.europa.
  
 ***
 
+**Aiheluokka**  (Pakollinen kenttä)
+
+Aineiston sisältöä kuvaileva teema.  
+
 ### Jakelu  
 
 **Resurssin osoite**  (Pakollinen, jos aineistosta on saatavilla lisätietoja tai sen saatavuuteen liittyviä palveluita verkossa)  
