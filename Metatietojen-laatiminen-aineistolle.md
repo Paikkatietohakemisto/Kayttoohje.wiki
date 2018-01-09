@@ -62,19 +62,29 @@ Täytä tähän aineiston yksilöivä tunnus. Yksilöivä tunnus on 7-numeroinen
  
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/Resurssitunniste.PNG">
 
-### Avainsanat
+### Avainsanat  
 
+**Aiheluokka | Tietoaineiston teemaa kuvaava koodi**  (Pakollinen kenttä)  
+
+Valitse pudotusvalikosta aineiston sisältöä parhaiten kuvaileva teema.  
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/aiheluokka.PNG"> 
+
+***
+ 
 **Avainsana | GEMET-INSPIRE Themes** (Pakollinen kenttä) 
   
-Lisää pudotusvalikosta avainsanaksi [INSPIRE-teeman](http://inspire.ec.europa.eu/theme) nimi, johon aineisto kuuluu. 
+Klikkaa hakukenttää ja lisää pudotusvalikosta avainsanaksi [INSPIRE-teema(t)](http://inspire.ec.europa.eu/theme), johon aineisto kuuluu. 
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/INSPIREteemaAvainsana.PNG">  
- 
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/avainsanatINSPIREteema.PNG">  
+
 ***
+  
+**Muut avainsanat | Paikkatietohakemiston asiasanasto** 
 
-**Aiheluokka**  (Pakollinen kenttä)
+Jos haluat, että metatietosi harvestoituu eli välittyy automaattisesti Avoindata.fi-palveluun, klikkaa hakukenttää, ja lisää avautuvasta pudotusvalikosta avainsanaksi `avoindata.fi`. Aineistolle voi ja kannattaa lisätä useita avainsanoja. Niiden avulla parannat esimerkiksi metatiedon löydettävyyttä.  
 
-Aineiston sisältöä kuvaileva teema.  
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/avoindatafi.PNG">
 
 ### Jakelu  
 
