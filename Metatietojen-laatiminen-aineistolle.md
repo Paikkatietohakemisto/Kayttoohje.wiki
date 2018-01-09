@@ -25,7 +25,7 @@ Alla on kuvattu kaikki INSPIRE-direktiivin aineistolle/aineistosarjalle edellytt
 
 Vinkki: Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.  
 
-### Aineiston yksilöimistä koskevat metatiedot
+#### Aineiston yksilöimistä koskevat metatiedot
 
 **Nimi**  (Pakollinen kenttä)  
   
