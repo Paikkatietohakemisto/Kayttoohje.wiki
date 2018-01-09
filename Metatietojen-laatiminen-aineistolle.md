@@ -154,7 +154,19 @@ Näytetiheyttä voidaan käyttää esimerkiksi pikselikoon ilmoittamiseen. Merki
 Ilmoita, onko aineisto INSPIRE-vaatimusten mukainen. Jos aineisto täyttää INSPIRE-vaatimukset, valitse vaihtoehto "yhteentoimiva".  
 
 
-### Saatavuus- ja käyttörajoitukset  
+### Saatavuus- ja käyttörajoitukset  (Pakollinen kenttä)  
+
+**Käytön rajoitukset**
+
+Ilmoita aineiston saatavuuteen ja käyttöön liittyvät ehdot ja maksut. Jos käytät valmista INSPIRE-metatietopohjaa, kenttään on oletuksena merkitty "Ei rajoituksia".  
+
+
+***
+
+**Saatavuuden rajoitteet**    
+
+Ilmoita aineiston julkisen saatavuuden mahdolliset rajoitteet ja turvaluokittelu. Jos käytät valmista INSPIRE-metatietopohjaa, kenttään on oletuksena merkitty "Ei rajoituksia".  
+
 
 ### Yhteystiedot  
   
