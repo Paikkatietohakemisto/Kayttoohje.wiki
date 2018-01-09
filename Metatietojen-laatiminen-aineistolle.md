@@ -115,7 +115,9 @@ Aineistolle voidaan lisäksi määritellä ajallinen kattavuus kohdassa `Ajallin
 
 ### Maantieteellinen kattavuus  
 
-Aineiston maantieteellinen kattavuus minimisuorakaiteena.  
+Merkitse aineiston maantieteellinen kattavuus sitä rajaavalla minimisuorakaiteena, joka muodostuu aineiston länsireunan, itäreunan, eteläreunan ja pohjoisreunan koordinaateista. Ilmoita reunojen koordinaatit WGS 84 -koordinaattijärjestelmässä kahden desimaalin tarkkuudella. Aineistolla voi tarvittaessa olla useampia rajaavia suorakaiteita.  
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/BBOX.PNG">  
 
 ### Laatu  
 
