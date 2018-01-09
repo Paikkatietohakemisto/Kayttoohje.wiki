@@ -19,7 +19,7 @@ Voit suodattaa hakutuoloksia sivun vasemmassa reunassa olevien kategorioiden per
 
 ### Metatietojen haku teemoittain 
 
-Etusivulta pääset suoraan tarkastelemaan metatietojen myös INSPIRE-teemojen tai muiden valmiiden aihekokonaisuuksien (esim. liikenne) mukaan. Kunkin kategorian yhteydessä on ilmoitettu ryhmään kuuluvien metatietojen määrä. 
+Etusivulta pääset suoraan tarkastelemaan metatietoja myös INSPIRE-teemojen tai muiden valmiiden aiheluokkien (esim. liikenne) mukaan. Luokkaan kuuluvien metatietojen määrä on ilmoitettu numeroin. 
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/selailuryhma_topics.PNG">
 
