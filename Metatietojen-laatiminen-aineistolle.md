@@ -99,8 +99,9 @@ Ilmoita, onko aineisto INSPIRE-vaatimusten mukainen. Jos aineisto täyttää INS
 **Resurssin yhteystaho**  (Pakollinen kenttä)
   
 Täytä tähän aineistosta vastaavan organisaation nimi, sähköpostiosoite ja rooli.  
+ 
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/resurssinYhteystaho.PNG">  
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ResurssinYhteystiedot.PNG">  
   
 HUOM! Huomioi, että aineiston metatiedoista vastaavan tahon yhteystiedot täytetään erikseen.  
 
@@ -109,6 +110,8 @@ HUOM! Huomioi, että aineiston metatiedoista vastaavan tahon yhteystiedot täyte
 **Metatiedon yhteystaho** (Pakollinen kenttä)  
 
 Täytä tähän metatietojen ylläpidosta vastaavan organisaation nimi, sähköpostiosoite ja rooli.  
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/metatiedonYhteystaho.PNG">  
 
 ***
    
