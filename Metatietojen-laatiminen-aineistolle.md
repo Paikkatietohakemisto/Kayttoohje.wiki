@@ -88,7 +88,7 @@ Jos haluat, että metatietosi harvestoituu eli välittyy automaattisesti Avoinda
 
 ### Jakelu  
 
-**Resurssin osoite**  (Pakollinen, jos aineistosta on saatavilla lisätietoja tai sen saatavuuteen liittyviä palveluita verkossa)  
+**Resurssin osoite**  (Pakollinen, jos aineistosta on verkossa saatavilla lisätietoja tai sen saatavuuteen liittyviä palveluita)  
 
 Lisää tähän mahdolliset linkit verkkosivuille, joista aineisto on saatavilla, tai joilta löytyy lisätietoa aineistosta. Näitä ovat esimerkiksi katselu- ja latauspalveluiden osoitteet. Voit lisätä lisää kenttiä alla olevasta `+`-napista.  
 
@@ -98,7 +98,7 @@ Lisää tähän mahdolliset linkit verkkosivuille, joista aineisto on saatavilla
 
 **Päiväys**  (Pakollinen kenttä)  
 	
-Merkitse tähän aineiston aikaviite. Aikaviite voi olla aineiston `julkaisupäivä`, `viimeisin päivitysajankohta` tai `luontiajankohta`. Valitse sopiva vaihtoehto pudotusvalikosta ja merkitse päiväys viereiseen kenttään. Ilmoita päivämäärä muodossa yyyy-mm-dd, missä yyyy = vuosi, mm = kuukausi ja dd = päivä.
+Merkitse tähän vähintään yksi seuraavista aikaviitteistä: aineiston `julkaisupäivä`, `viimeisin päivitysajankohta` tai `luontiajankohta`. Valitse sopiva vaihtoehto pudotusvalikosta ja merkitse päiväys viereiseen kenttään. Ilmoita päivämäärä muodossa yyyy-mm-dd, missä yyyy = vuosi, mm = kuukausi ja dd = päivä. Voit lisätä useamman aikaviitteen painamalla Päiväys-kentän alla olevaa `+`-painiketta. 
 
 Aineistolle voidaan lisäksi määritellä ajallinen kattavuus kohdassa `Ajallinen kattavuus`.  
 
