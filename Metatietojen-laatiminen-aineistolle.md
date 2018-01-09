@@ -95,6 +95,25 @@ Aineiston maantieteellinen kattavuus minimisuorakaiteena.
 Kirjoita kenttään vapaamuotoinen kuvaus aineiston luontiprosessista ja laadusta. 
  
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/historiatieto.PNG">  
+
+***
+
+**Sijaintitiedon erotuskyky**  (Pakollinen jos aineistolle voidaan määritellä mittakaava tai näytetiheys)  
+
+Ilmoita aineiston sijaintitarkkuus `mittakaava` tai `näytetiheys` kentän avulla, jos sellainen voidaan aineistolle määrittää. Paina `+`-painiketta elementin oikealla puolella avataksesi kenttä tietojen täyttämistä varten. 
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/erotuskyky.PNG">  
+  
+  
+Aineiston mittakaava ilmoitetaan kirjoittamalla kenttään nimittäjän lukema (esim. 1:25000 -> 25000). Voit poimia arvon myös pudotusvalikosta.  
+ 
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/mittakaava.PNG">  
+
+Näytetiheyttä voidaan käyttää esimerkiksi pikselikoon ilmoittamiseen. Merkitse ensimmäiseen kenttään kokonaisluku (esim. 100) ja toiseen kenttään etäisyyden yksikkö (esim. metri). Voit poimia arvon myös pudotusvalikosta.  
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/naytetiheys.PNG"> 
+
+
 ***
 
 **Sääntöjenmukaisuus**  (Pakollinen kenttä)  
