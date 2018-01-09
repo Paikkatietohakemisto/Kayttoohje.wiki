@@ -96,7 +96,12 @@ Lisää tähän mahdolliset linkit verkkosivuille, joista aineisto on saatavilla
 
 ### Aikaviite  
 
-Aineiston ajallinen ulottuvuus.  
+**Päiväys**  (Pakollinen kenttä)  
+	
+Merkitse tähän aineiston aikaviite. Aikaviite voi olla aineiston `julkaisupäivä`, `viimeisin päivitysajankohta` tai `luontiajankohta`. Valitse sopiva vaihtoehto pudotusvalikosta ja merkitse päiväys viereiseen kenttään. Ilmoita päivämäärä muodossa yyyy-mm-dd, missä yyyy = vuosi, mm = kuukausi ja dd = päivä.
+
+Aineistolle voidaan lisäksi määritellä ajallinen kattavuus kohdassa `Ajallinen kattavuus`.  
+
 
 ### Maantieteellinen kattavuus  
 
