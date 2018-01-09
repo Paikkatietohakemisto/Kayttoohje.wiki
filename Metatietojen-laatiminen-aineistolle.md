@@ -9,11 +9,13 @@ Valmiit metatietopohjat helpottavat työtäsi, sillä ne sisältävät osan kent
 
 Kun olet valinnut pohjan, pääset täyttämään varsinaisia metatietoja. Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.  
 
-## Metatietojen laatiminen INSPIRE-aineistolle 
+## Metatietojen laatiminen INSPIRE-aineistolle  
+ 
+Tässä osiossa on ohjeet INSPIRE-direktiivin mukaiseen aineistojen kuvailemiseen. 
 
-* Tutustu ensin ohjeisiin osoitteessa [http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot](http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)
-
-Alla on ohjeet INSPIRE-direktiivin mukaiseen aineistojen kuvailemiseen. 
+Tutustu ensin kuitenkin seuraaviin ohjeisiin:
+* [INSPIRE-metatietojen ohjesivut](http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)  
+* [JHS 158 Paikkatiedon metatiedot (erityisesti Liite 4 - INSPIRE-metatietoprofiili)](http://www.jhs-suositukset.fi/suomi/jhs158)  
 
 ### Aineiston yksilöimistä koskevat metatiedot
 
