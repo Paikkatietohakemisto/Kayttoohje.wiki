@@ -1,17 +1,23 @@
 Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun metatietojen laatimiseen löytyvät erikseen [täältä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle). 
 
-### Metatietopohjan valinta
-Valitse ensin käyttötarkoitukseesi sopiva metatietopohja (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)). 
-
-Jos laadit metatietoja INSPIRE-aineistolle, valitse pohjaksi "INSPIRE-metatiedot aineistolle". Kuntien ja maakuntien INSPIRE-aineistoille on erikseen omat pohjansa. Jos laadit metatietoja ei-INSPIRE-aineistolle, valitse pohjaksi "Ei-Inspire-aineiston metatiedot". 
-
-Valmiit metatietopohjat helpottavat työtäsi, sillä ne sisältävät osan kentistä valmiiksi täytettynä sekä ohjeistusta metatietojen täyttämiseen.  
+* [Metatietojen laatiminen INSPIRE-aineistolle](metaitietojen-laatiminen-INSPIRE-aineistoille)
+* [Metatietojen laatiminen muille paikkatietoaineistoille](metatietojen-laatiminen-muille-paikkatietoaineistoille)
 
 ## Metatietojen laatiminen INSPIRE-aineistolle  
- 
-Kun olet valinnut pohjan, pääset täyttämään varsinaisia metatietoja. 
 
-Tutustu ensin kuitenkin seuraaviin ohjeisiin:
+### Uuden dokumentin luominen ja metatietopohjan valinta
+Luo ensin uusi tietue ja valitse käyttötarkoitukseesi sopiva metatietopohja (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)). 
+
+* Kun laadit metatietoja INSPIRE-aineistolle, valitse pohjaksi "INSPIRE-metatiedot aineistolle". 
+* Kuntien ja maakuntien INSPIRE-aineistoille on erikseen omat pohjansa (käytä hakusanaa "kunnan" tai "maakunnan"). 
+* Jos laadit metatietoja ei-INSPIRE-aineistolle, valitse pohjaksi "Ei-Inspire-aineiston metatiedot". 
+
+Valmiit metatietopohjat helpottavat työtäsi, sillä ne sisältävät osan kentistä valmiiksi täytettynä sekä ohjeistusta metatietojen täyttämiseen.   
+
+### Metatietojen laatiminen
+
+Kun olet valinnut pohjan, pääset täyttämään varsinaisia metatietoja.
+Tutustu ensin kuitenkin seuraaviin ohjeisiin:  
 * [INSPIRE-metatietojen ohjesivut](http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)  
 * [JHS 158 Paikkatiedon metatiedot (erityisesti Liite 4 - INSPIRE-metatietoprofiili)](http://www.jhs-suositukset.fi/suomi/jhs158)  
 
@@ -171,7 +177,10 @@ Täytä tähän metatietojen ylläpidosta vastaavan organisaation nimi, sähköp
 
 Kirjoita kenttään se kieli, jolla metatiedot on kirjoitettu. Esimerkiksi jos aineiston sisältö on kirjoitettu suomeksi, valitse kentän arvoksi "fin". Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin").  
  
-## Metatietojen laatiminen muille aineistoille
+## Metatietojen laatiminen muille aineistoille  
 
-* Varmista, että käytössäsi on Ei-INSPIRE-avainsana. Voit tarkistaa tämän dokumentin kohdassa "Avainsanat".
-* Tutustu paikkatiedon metatietoja koskevaan kansalliseen suositukseen ([JHS 158](http://www.jhs-suositukset.fi/suomi/jhs158))  
+* Luo ensin uusi tietue ja valitse käyttötarkoitukseesi sopiva metatietopohja (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)).
+* Kun laadit metatietoja ei-INSPIRE-aineistolle, valitse pohjaksi "Ei-Inspire-aineiston metatiedot". 
+
+* Varmista, että käytössäsi on `Ei-INSPIRE`-avainsana. Voit tarkistaa tämän kohdassa "Avainsanat".
+* Tutustu paikkatiedon metatietoja koskevaan kansalliseen suositukseen ([JHS 158 Paikkatiedon metatiedot](http://www.jhs-suositukset.fi/suomi/jhs158))  
