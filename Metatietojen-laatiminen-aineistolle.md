@@ -80,12 +80,22 @@ Lisää tähän mahdolliset linkit verkkosivuille, joista aineisto on saatavilla
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/URL_lahde.PNG">  
 
-### Aikaviite
+### Aikaviite  
 
+Aineiston ajallinen ulottuvuus.  
 
 ### Maantieteellinen kattavuus  
 
+Aineiston maantieteellinen kattavuus minimisuorakaiteena.  
+
 ### Laatu  
+
+**Historiatieto** (Pakollinen kenttä)  
+
+Kirjoita kenttään vapaamuotoinen kuvaus aineiston luontiprosessista ja laadusta. 
+ 
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/historiatieto.PNG">  
+***
 
 **Sääntöjenmukaisuus**  (Pakollinen kenttä)  
 
