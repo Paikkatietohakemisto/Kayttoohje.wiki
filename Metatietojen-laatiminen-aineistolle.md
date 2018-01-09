@@ -35,7 +35,9 @@ Täytä tähän tiivistelmä aineiston sisällöstä.
 
 **Resurssin tyyppi**  (Pakollinen kenttä)  
 
-Valitse pudostusvalikosta sopivin vaihtoehto, esimerkiksi "Tietoaineisto". Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "Tietoaineisto").  
+Valitse pudostusvalikosta sopivin vaihtoehto. INSPIRE-aineistolle mahdolliset vaihtoehdot ovat `Tietoaineisto` ja `Tietoaineistosarja`. Merkitse tyypiksi tietoaineistosarja, jos kyseessä on kokoelma paikkatietoaineistoja, joihin liittyy pääosin sama metatietosisältö (esim. salamahavainnot). Muussa tapauksessa valitse tyypiksi tietoaineisto.  
+ 
+Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "Tietoaineisto").
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/dropdownmenu.PNG">  
 
@@ -70,8 +72,17 @@ Lisää pudotusvalikosta avainsanaksi [INSPIRE-teeman](http://inspire.ec.europa.
  
 ***
 
-### Jakelu
+### Jakelu  
+
+**Resurssin osoite**  (Pakollinen, jos aineistosta on saatavilla lisätietoja tai sen saatavuuteen liittyviä palveluita verkossa)  
+
+Lisää tähän mahdolliset linkit verkkosivuille, joista aineisto on saatavilla, tai joilta löytyy lisätietoa aineistosta. Näitä ovat esimerkiksi katselu- ja latauspalveluiden osoitteet. Voit lisätä lisää kenttiä alla olevasta `+`-napista.  
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/URL_lahde.PNG">  
+
 ### Aikaviite
+
+
 ### Maantieteellinen kattavuus  
 
 ### Laatu  
