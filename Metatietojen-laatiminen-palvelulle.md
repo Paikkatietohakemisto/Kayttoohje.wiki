@@ -10,24 +10,25 @@ Tutustu ensin ohjeisiin osoitteessa http://www.maanmittauslaitos.fi/kartat-ja-pa
 ### Uuden dokumentin luominen ja metatietopohjan valinta
 Luo ensin uusi tietue ja valitse käyttötarkoitukseesi sopiva metatietopohja (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)). 
 
+Valitse pohja palvelutyypin mukaan:   
+ 
+* INSPIRE katselupalvelu (WMS/WMTS)   
+`Valitse pohjaksi "INSPIRE - metatiedot WMS-palvelulle.  `
+
+* INSPIRE latauspalvelu (WFS/Atom)  
+`Valitse pohjaksi "INSPIRE - metatiedot WFS-palvelulle" tai "INSPIRE - metatiedot Atom-syötteelle".`
+
+* INSPIRE-paikkatietopalvelu (Spatial Data Service, SDS)  
+`Valitse pohjaksi "INSPIRE - metatiedot SDS-palvelulle".`
+
+Mitä ovat INSPIRE-paikkatietopalvelut?  
+> INSPIRE-paikkatietopalveluita ovat ne julkiset palvelut, jotka sisältävät INSPIRE-aineistoja ja eivät ole INSPIRE-direktiivin edellyttämiä katselu- tai latauspalveluita.
+
+> Esimerkkejä paikkatietopalveluista:  
+Helsingin karttapalvelu, http://kartta.hel.fi/  
+Karttapaikka, https://asiointi.maanmittauslaitos.fi/karttapaikka/
+
 Valmiit metatietopohjat helpottavat työtäsi, sillä ne sisältävät osan kentistä valmiiksi täytettynä sekä ohjeistusta metatietojen täyttämiseen. 
-
-  
-* [INSPIRE katselupalvelu (WMS/WMTS)](#metatietojen-laatiminen-inspire-katselupalvelulle)
-* [INSPIRE latauspalvelu (WFS/Atom)](#metatietojen-laatiminen-inspire-latauspalvelulle)
-* [INSPIRE-paikkatietopalvelu (Spatial Data Service, SDS)](#metatietojen-laatiminen-inspire-paikkatietopalvelulle-sds)
-
-### Metatietojen laatiminen INSPIRE-katselupalvelulle  
-
-Valitse pohjaksi "INSPIRE - metatiedot WMS-palvelulle.  
-
-### Metatietojen laatiminen INSPIRE-latauspalvelulle  
-
-Valitse pohjaksi "INSPIRE - metatiedot WFS-palvelulle" tai "INSPIRE - metatiedot Atom-syötteelle".  
-
-### Metatietojen laatiminen INSPIRE-paikkatietopalvelulle (SDS)  
-
-Valitse pohjaksi "INSPIRE - metatiedot SDS-palvelulle".
 
 ## Metatietojen laatiminen muille palveluille
 
