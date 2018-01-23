@@ -193,7 +193,7 @@ Täytä tähän metatietojen ylläpidosta vastaavan organisaation nimi, sähköp
    
 **Metatiedon kieli**  (Pakollinen kenttä)  
 
-Kirjoita kenttään se kieli, jolla metatiedot on kirjoitettu. Esimerkiksi jos aineiston sisältö on kirjoitettu suomeksi, valitse kentän arvoksi "fin". Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin").  
+Kirjoita kenttään se kieli, jolla metatiedot on kirjoitettu. Jos metatiedot on kirjoitettu suomeksi, valitse kentän arvoksi `"fin"`. Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin").  
  
 ## Metatietojen laatiminen muille aineistoille  
 
