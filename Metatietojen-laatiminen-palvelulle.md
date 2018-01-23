@@ -3,7 +3,7 @@ Tässä osiossa on ohjeet palvelun metatietojen laatimiseen Paikkatietohakemisto
 * [Metatietojen laatiminen INSPIRE-palvelulle](#metatietojen-laatiminen-inspire-palvelulle)
 * [Metatietojen laatiminen muille palveluille](#metatietojen-laatiminen-muille-palveluille)
 
-## Metatietojen laatiminen INSPIRE-pavelulle
+## Metatietojen laatiminen INSPIRE-palvelulle
 
 Tutustu ensin ohjeisiin osoitteessa http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot
 
