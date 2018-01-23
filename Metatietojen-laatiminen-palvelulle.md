@@ -28,7 +28,7 @@ Valmiit metatietopohjat helpottavat työtäsi, sillä ne sisältävät osan kent
 > INSPIRE-paikkatietopalveluita ovat ne julkiset yleishyödylliset palvelut, jotka sisältävät INSPIRE-aineistoja mutta eivät ole INSPIRE-direktiivin edellyttämiä rajapintapalveluilta.  
 > 
 > Esimerkkejä INSPIRE-paikkatietopalveluista:  
-Helsingin karttapalvelu, http://kartta.hel.fi/
+Helsingin karttapalvelu, http://kartta.hel.fi/  
 Karttapaikka, https://asiointi.maanmittauslaitos.fi/karttapaikka/  
 
 
