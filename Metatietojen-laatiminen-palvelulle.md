@@ -31,6 +31,45 @@ Valmiit metatietopohjat helpottavat työtäsi, sillä ne sisältävät osan kent
 Helsingin karttapalvelu, http://kartta.hel.fi/  
 Karttapaikka, https://asiointi.maanmittauslaitos.fi/karttapaikka/  
 
+### Ennen kuin aloitat...  
+
+Kun olet valinnut pohjan, pääset täyttämään varsinaisia metatietoja. Tutustu ensin kuitenkin seuraaviin ohjeisiin:  
+* [INSPIRE-metatietojen ohjesivut](http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)  
+* [JHS 158 Paikkatiedon metatiedot (erityisesti Liite 4 - INSPIRE-metatietoprofiili)](http://www.jhs-suositukset.fi/suomi/jhs158)  
+
+### INSPIRE-palvelun metatietoelementit 
+
+Alla on kuvattu kaikki INSPIRE-direktiivin palvelulle edellyttämät metatietoelementit ja ohjeet niiden täyttämiseen Paikkatietohakemistossa.   
+
+> Vinkki: Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.  
+
+#### Aineiston yksilöimistä koskevat metatiedot
+
+**Nimi**  (Pakollinen kenttä)  
+  
+Täytä tähän palvelun nimi, esimerkiksi "Helsingin kaupungin WMS-palvelu".  
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/AineistonNimi.PNG">  
+
+***
+
+**Palvelun tiivistelmä**  (Pakollinen kenttä)  
+
+Täytä tähän tiivistelmä palvelun sisällöstä.  
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/PalvelunTiivistelma.PNG">
+
+***
+
+**Resurssin tyyppi**  (Pakollinen kenttä)  
+
+Valitse pudostusvalikosta sopivin vaihtoehto. INSPIRE-palvelulle mahdolliset vaihtoehdot ovat `` ja ``. 
+Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "").
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/dropdownmenu.PNG">  
+
+
+***
 
 ## Metatietojen laatiminen muille palveluille
 
