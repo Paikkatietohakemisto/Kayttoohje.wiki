@@ -1,7 +1,7 @@
 Tässä osiossa on ohjeet palvelun metatietojen laatimiseen Paikkatietohakemistossa. Ohjeet aineiston metatietojen laatimiseen löytyvät erikseen [täältä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-aineistolle).
 
-* [Metatietojen laatiminen INSPIRE-palvelulle](metatietojen-laatiminen-INSPIRE-palvelulle)
-* [Metatietojen laatiminen muille palveluille](metatietojen-laatiminen-muille-palveluille)
+* [Metatietojen laatiminen INSPIRE-palvelulle](#metatietojen-laatiminen-inspire-palvelulle)
+* [Metatietojen laatiminen muille palveluille](#metatietojen-laatiminen-muille-palveluille)
 
 ## Metatietojen laatiminen INSPIRE-pavelulle
 
@@ -13,8 +13,8 @@ Luo ensin uusi tietue ja valitse käyttötarkoitukseesi sopiva metatietopohja (k
 Valmiit metatietopohjat helpottavat työtäsi, sillä ne sisältävät osan kentistä valmiiksi täytettynä sekä ohjeistusta metatietojen täyttämiseen. 
 
   
-* [INSPIRE katselupalvelu (WMS/WMTS)](metatietojen-laatiminen-INSPIRE-katselupalvelulle)
-* [INSPIRE latauspalvelu (WFS/Atom)](metatietojen-laatiminen-INSPIRE-latauspalvelulle)
+* [INSPIRE katselupalvelu (WMS/WMTS)](#metatietojen-laatiminen-inspire-katselupalvelulle)
+* [INSPIRE latauspalvelu (WFS/Atom)](#metatietojen-laatiminen-inspire-latauspalvelulle)
 
 ### Metatietojen laatiminen INSPIRE-katselupalvelulle  
 
