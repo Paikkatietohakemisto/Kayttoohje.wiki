@@ -71,6 +71,10 @@ Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty
 
 ***
 
+**Resurssin osoite** (Pakollinen, jos palveluun on olemassa linkki)
+
+Täytä tähän linkki palveluun. 
+
 ## Metatietojen laatiminen muille palveluille
 
 
