@@ -83,8 +83,8 @@ Täytä tähän palvelusta vastaavan organisaation nimi, sähköpostiosoite ja r
 
   
 HUOM! Huomioi, että aineiston metatiedoista vastaavan tahon yhteystiedot täytetään erikseen.  
-
-### Metatiedon metatiedot  
+  
+***   
 
 **Metatiedon yhteystaho** (Pakollinen kenttä)  
 
