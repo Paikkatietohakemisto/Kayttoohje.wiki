@@ -19,16 +19,18 @@ Valitse pohja palvelutyypin mukaan:
 `Valitse pohjaksi "INSPIRE - metatiedot WFS-palvelulle" tai "INSPIRE - metatiedot Atom-syötteelle".`
 
 * INSPIRE-paikkatietopalvelu (Spatial Data Service, SDS)  
-`Valitse pohjaksi "INSPIRE - metatiedot SDS-palvelulle".`
-
-Mitä ovat INSPIRE-paikkatietopalvelut?  
-> INSPIRE-paikkatietopalveluita ovat ne julkiset palvelut, jotka sisältävät INSPIRE-aineistoja ja eivät ole INSPIRE-direktiivin edellyttämiä katselu- tai latauspalveluita.
-
-> Esimerkkejä paikkatietopalveluista:  
-Helsingin karttapalvelu, http://kartta.hel.fi/  
-Karttapaikka, https://asiointi.maanmittauslaitos.fi/karttapaikka/
+`Valitse pohjaksi "INSPIRE - metatiedot SDS-palvelulle".`  
 
 Valmiit metatietopohjat helpottavat työtäsi, sillä ne sisältävät osan kentistä valmiiksi täytettynä sekä ohjeistusta metatietojen täyttämiseen. 
+
+> Mitä ovat INSPIRE-paikkatietopalvelut?    
+
+> INSPIRE-paikkatietopalveluita ovat ne julkiset yleishyödylliset palvelut, jotka sisältävät INSPIRE-aineistoja mutta eivät ole INSPIRE-direktiivin edellyttämiä rajapintapalveluilta.  
+> 
+> Esimerkkejä INSPIRE-paikkatietopalveluista:  
+Helsingin karttapalvelu, http://kartta.hel.fi/
+Karttapaikka, https://asiointi.maanmittauslaitos.fi/karttapaikka/  
+
 
 ## Metatietojen laatiminen muille palveluille
 
