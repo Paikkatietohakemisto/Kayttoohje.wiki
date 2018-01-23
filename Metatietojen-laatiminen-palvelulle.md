@@ -63,7 +63,7 @@ Täytä tähän tiivistelmä palvelun sisällöstä.
 
 **Resurssin tyyppi**  (Pakollinen kenttä)  
 
-Valitse pudostusvalikosta tyypiksi palvelu.
+Valitse pudostusvalikosta tyypiksi `Palvelu`.
 Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "palvelu").
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/dropdownmenu.PNG">  
