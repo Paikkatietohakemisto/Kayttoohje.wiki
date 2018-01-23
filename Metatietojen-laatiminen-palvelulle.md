@@ -15,7 +15,7 @@ Valmiit metatietopohjat helpottavat työtäsi, sillä ne sisältävät osan kent
   
 * [INSPIRE katselupalvelu (WMS/WMTS)](#metatietojen-laatiminen-inspire-katselupalvelulle)
 * [INSPIRE latauspalvelu (WFS/Atom)](#metatietojen-laatiminen-inspire-latauspalvelulle)
-* [INSPIRE-paikkatietopalvelu (Spatial Data Service, SDS)](#metatietojen-laatiminen-inspire-paikkateitopalvelulle-sds)
+* [INSPIRE-paikkatietopalvelu (Spatial Data Service, SDS)](#metatietojen-laatiminen-inspire-paikkatietopalvelulle-sds)
 
 ### Metatietojen laatiminen INSPIRE-katselupalvelulle  
 
