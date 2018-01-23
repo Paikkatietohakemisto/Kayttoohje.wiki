@@ -23,7 +23,7 @@ Kun olet valinnut pohjan, pääset täyttämään varsinaisia metatietoja. Tutus
 
 Alla on kuvattu kaikki INSPIRE-direktiivin aineistolle/aineistosarjalle edellyttämät metatietoelementit ja ohjeet niiden täyttämiseen Paikkatietohakemistossa.   
 
-Vinkki: Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.  
+> Vinkki: Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.  
 
 #### Aineiston yksilöimistä koskevat metatiedot
 
