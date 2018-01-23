@@ -75,6 +75,11 @@ Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty
 
 Täytä tähän linkki palveluun. 
 
+
+**Metatiedon kieli**  (Pakollinen kenttä)  
+
+Kirjoita kenttään se kieli, jolla metatiedot on kirjoitettu. Jos kirjoituskieli on suomi, valitse kentän arvoksi `fin`. Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin").  
+
 ## Metatietojen laatiminen muille palveluille
 
 
