@@ -75,12 +75,32 @@ Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty
 
 Täytä tähän linkki palveluun. 
 
+**Resurssin yhteystaho**  (Pakollinen kenttä)
+  
+Täytä tähän palvelusta vastaavan organisaation nimi, sähköpostiosoite ja rooli.  
+ 
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/resurssinYhteystaho.PNG">  
+
+  
+HUOM! Huomioi, että aineiston metatiedoista vastaavan tahon yhteystiedot täytetään erikseen.  
+
+### Metatiedon metatiedot  
+
+**Metatiedon yhteystaho** (Pakollinen kenttä)  
+
+Täytä tähän metatietojen ylläpidosta vastaavan organisaation nimi, sähköpostiosoite ja rooli.  
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/metatiedonYhteystaho.PNG">  
+
+***  
 
 **Metatiedon kieli**  (Pakollinen kenttä)  
 
 Kirjoita kenttään se kieli, jolla metatiedot on kirjoitettu. Jos kirjoituskieli on suomi, valitse kentän arvoksi `fin`. Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin").  
 
 ## Metatietojen laatiminen muille palveluille
+
+
 
 
 
