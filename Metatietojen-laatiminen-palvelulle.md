@@ -56,6 +56,8 @@ Täytä tähän palvelun nimi, esimerkiksi "Helsingin kaupungin WMS-palvelu".
 
 Täytä tähän tiivistelmä palvelun sisällöstä.  
 
+Ilmoita tiivistelmässä myös palvelun erotuskyky (sijainnillinen yksityiskohtaisuus), jos erotuskykyä palvelussa on rajoitettu.  
+
 
 ***
 
@@ -68,9 +70,57 @@ Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty
 
 ***
 
+**Palvelutyyppi** (Pakollinen kenttä)  
+
+Valitse palvelun tyyppi oikeanpuoleisesta pudotusvalikosta.  
+
+
+***  
+
+**Avainsana**  (Pakollinen kenttä)  
+
+Valitse palvelua kuvaileva avainsana. Yhden avainsanan on oltava [paikkatietopalvelun luokka](http://www.paikkatietoikkuna.fi/documents/108478/f01db7b1-8669-4836-9474-7c79fb3f779f).  
+
+
+***
+
+
 **Resurssin osoite** (Pakollinen, jos palveluun on olemassa linkki)
 
 Täytä tähän linkki palveluun. 
+
+***  
+
+**Sijaintia rajaava suorakaide**  (Pakollinen, jos palvelulla on selkeä sijainnillinen kattavuus)
+
+Merkitse palvelun maantieteellinen kattavuus minimisuorakaiteena. Paina `+`-merkkiä dokumentin kohdassa "Maantieteellinen kattavuus", ja saat auki karttanäkymän.
+
+***  
+
+**Aikaviite**  (Pakollinen kenttä)  
+
+Merkitse tähän vähintään yksi seuraavista aikaviitteistä: palvelun `julkaisupäivä`, `viimeisin päivitysajankohta` tai `luontiajankohta`. Valitse sopiva vaihtoehto pudotusvalikosta ja merkitse päiväys viereiseen kenttään. Ilmoita päivämäärä muodossa yyyy-mm-dd, missä yyyy = vuosi, mm = kuukausi ja dd = päivä. Voit lisätä useamman aikaviitteen painamalla Päiväys-kentän alla olevaa `+`-painiketta.  
+
+
+***  
+
+
+  
+**Käytön rajoitukset**  (Pakollinen kenttä)  
+
+Ilmoita palvelun saatavuuteen ja käyttöön liittyvät ehdot ja maksut.  
+
+***
+
+
+
+**Saatavuuden rajoitteet**  (Pakollinen kenttä)
+
+Ilmoita tässä rajoitteet palvelun julkisessa saatavuudessa ja turvaluokittelu.  
+
+
+***
+
 
 **Resurssin yhteystaho**  (Pakollinen kenttä)
   
