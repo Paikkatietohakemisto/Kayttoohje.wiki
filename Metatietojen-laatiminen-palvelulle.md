@@ -48,8 +48,7 @@ Alla on kuvattu kaikki INSPIRE-direktiivin palvelulle edellyttämät metatietoel
 **Nimi**  (Pakollinen kenttä)  
   
 Täytä tähän palvelun nimi, esimerkiksi "Helsingin kaupungin WMS-palvelu".  
-
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/.PNG">  
+ 
 
 ***
 
@@ -57,7 +56,6 @@ Täytä tähän palvelun nimi, esimerkiksi "Helsingin kaupungin WMS-palvelu".
 
 Täytä tähän tiivistelmä palvelun sisällöstä.  
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/.PNG">
 
 ***
 
@@ -65,8 +63,7 @@ Täytä tähän tiivistelmä palvelun sisällöstä.
 
 Valitse pudostusvalikosta tyypiksi `Palvelu`.
 Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "palvelu").
-
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/.PNG">  
+ 
 
 
 ***
