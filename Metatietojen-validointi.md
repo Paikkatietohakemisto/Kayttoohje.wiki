@@ -5,3 +5,14 @@ INSPIRE-aineistojen ja -palvelujen metatietojen tulisi täyttää komission aset
 Syötä isoon tekstikenttään Paikkatietohakemistossa julkaistun metatiedon osoite muodossa _http://www.paikkatietohakemisto.fi/geonetwork/srv/api/records/{METATIEDON_UUID-TIEDOSTOTUNNISTE}/formatters/xml_. Jos haluat validoida myös metatietoon linkitetyt verkkopalvelut, valitse _Probe Network Services_. Validointi käynnistetään ``Test Resource`` -painikkeella.
 
 ### Validoinnin UKK
+---
+K: Miten korjaan virheen "_The content "" of element <Date> does not match the required simple type. Value "" does not match any member of union type Date_Type at column…_"?
+V: Metatiedoissa on tyhjä aikaelementti, joka tulee täydentää tai poistaa. Usein tyhjäksi on saattanut jäädä INSPIRE-metatietopohjassa oleva "Ajallinen kattavuus" -elementti (kts. kuva alla). Täydennä tai poista tämä kenttä Paikkatietohakemiston editorilla.
+
+---
+K: Miten korjaan virheen "_The content "" of element <Boolean> does not match the required simple type. The string "" cannot be cast to a boolean at column…_"?
+V: Metatiedoissa "Sääntöjenmukaisuus" -elementtiin annetut tiedot ovat puutteelliset (kts. kuva alla). Valitse "Sääntöjenmukainen" -kohtaan "Yhteentoimiva", jos aineisto on saatavilla INSPIRE-tietotuotemäärittelyjen mukaisena. Muussa tapauksessa valitse "Ei yhteentoimiva".
+
+---
+K: Miten korjaan virheen "_The required metadata element "Coordinate Reference System" is missing._"?
+V: Täydennä elementti "Projektio" (kts. kuva alla). Syöttämällä alempaan kenttään esim. arvon 3067 löydät EPSG:3067 -koordinaattijärjestelmän tiedot.
