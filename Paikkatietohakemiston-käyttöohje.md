@@ -19,7 +19,8 @@ Paikkatietohakemisto perustuu avoimen lähdekoodin [GeoNetwork-ohjelmistoon](htt
 4.2. [[ Palvelun metatiedot|Metatietojen-laatiminen-palvelulle]] 
 1. [[Metatietojen harvestointi|Metatietojen-harvestointi]]  
 1. [[Metatietojen muokkaus|Metatiedon-editointi]] 
-1. [[Metatietojen julkaisu|Tallennetun-metatiedon-julkaisu]] 
+1. [[Metatietojen julkaisu|Tallennetun-metatiedon-julkaisu]]
+1. [[Metatietojen validointi|Metatietojen-validointi]]  
 
 ***
 
