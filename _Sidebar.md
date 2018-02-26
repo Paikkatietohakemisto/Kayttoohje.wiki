@@ -8,3 +8,4 @@
 1. [Metatietojen harvestointi](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-harvestointi)
 1. [Metatietojen muokkaus](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-editointi)
 1. [Metatietojen julkaisu](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Tallennetun-metatiedon-julkaisu)
+1. [Metatietojen validointi](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-validointi)
