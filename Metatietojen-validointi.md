@@ -9,16 +9,16 @@ Syötä isoon tekstikenttään Paikkatietohakemistossa julkaistun metatiedon oso
 K: Miten korjaan virheen "_The content "" of element <Date> does not match the required simple type. Value "" does not match any member of union type Date_Type at column…_"? <br>
 V: Metatiedoissa on tyhjä aikaelementti, joka tulee täydentää tai poistaa. Usein tyhjäksi on saattanut jäädä INSPIRE-metatietopohjassa oleva "Ajallinen kattavuus" -elementti (kts. kuva alla). Täydennä tai poista tämä kenttä Paikkatietohakemiston editorilla.
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ajallinen_kattavuus.PNG">
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ajallinen_kattavuus.png">
 
 ---
 K: Miten korjaan virheen "_The content "" of element <Boolean> does not match the required simple type. The string "" cannot be cast to a boolean at column…_"? <br>
 V: Metatiedoissa "Sääntöjenmukaisuus" -elementtiin annetut tiedot ovat puutteelliset (kts. kuva alla). Valitse "Sääntöjenmukainen" -kohtaan "Yhteentoimiva", jos aineisto on saatavilla INSPIRE-tietotuotemäärittelyjen mukaisena. Muussa tapauksessa valitse "Ei yhteentoimiva".
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/saantojenmukaisuus.PNG">
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/saantojenmukaisuus.png">
 
 ---
 K: Miten korjaan virheen "_The required metadata element "Coordinate Reference System" is missing._"? <br>
 V: Täydennä elementti "Projektio" (kts. kuva alla). Syöttämällä alempaan kenttään esim. arvon 3067 löydät EPSG:3067 -koordinaattijärjestelmän tiedot.
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/koordinaattijarjestelma.PNG">
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/koordinaattijarjestelma.png">
