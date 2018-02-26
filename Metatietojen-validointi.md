@@ -10,9 +10,9 @@ K: Miten korjaan virheen "_The content "" of element <Date> does not match the r
 V: Metatiedoissa on tyhjä aikaelementti, joka tulee täydentää tai poistaa. Usein tyhjäksi on saattanut jäädä INSPIRE-metatietopohjassa oleva "Ajallinen kattavuus" -elementti (kts. kuva alla). Täydennä tai poista tämä kenttä Paikkatietohakemiston editorilla.
 
 ---
-K: Miten korjaan virheen "_The content "" of element <Boolean> does not match the required simple type. The string "" cannot be cast to a boolean at column…_"?
+K: Miten korjaan virheen "_The content "" of element <Boolean> does not match the required simple type. The string "" cannot be cast to a boolean at column…_"? <br>
 V: Metatiedoissa "Sääntöjenmukaisuus" -elementtiin annetut tiedot ovat puutteelliset (kts. kuva alla). Valitse "Sääntöjenmukainen" -kohtaan "Yhteentoimiva", jos aineisto on saatavilla INSPIRE-tietotuotemäärittelyjen mukaisena. Muussa tapauksessa valitse "Ei yhteentoimiva".
 
 ---
-K: Miten korjaan virheen "_The required metadata element "Coordinate Reference System" is missing._"?
+K: Miten korjaan virheen "_The required metadata element "Coordinate Reference System" is missing._"? <br>
 V: Täydennä elementti "Projektio" (kts. kuva alla). Syöttämällä alempaan kenttään esim. arvon 3067 löydät EPSG:3067 -koordinaattijärjestelmän tiedot.
