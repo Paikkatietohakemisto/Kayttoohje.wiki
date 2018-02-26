@@ -2,4 +2,4 @@ INSPIRE-aineistojen ja -palvelujen metatietojen tulisi täyttää komission aset
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/validaattori.PNG">
 
-Syötä isoon tekstikenttään Paikkatietohakemistossa julkaistun metatiedon osoite muodossa _http://www.paikkatietohakemisto.fi/geonetwork/srv/api/records/{METATIEDON_UUID-TIEDOSTOTUNNISTE}/formatters/xml_. Jos haluat validoida myös metatietoon linkitetyt verkkopalvelut, valitse "Probe Network Services". Validointi käynnistetään "Test Resource" -painikkeella.
+Syötä isoon tekstikenttään Paikkatietohakemistossa julkaistun metatiedon osoite muodossa _http://www.paikkatietohakemisto.fi/geonetwork/srv/api/records/{METATIEDON_UUID-TIEDOSTOTUNNISTE}/formatters/xml_. Jos haluat validoida myös metatietoon linkitetyt verkkopalvelut, valitse _Probe Network Services_. Validointi käynnistetään ``Test Resource`` -painikkeella.
