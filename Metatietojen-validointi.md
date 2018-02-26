@@ -1,1 +1,2 @@
 INSPIRE-aineistojen ja -palvelujen metatietojen tulisi täyttää komission asettamat vaatimukset. Metatietojen INSPIRE-vaatimustenmukaisuuden voi testata komission metatietovalidaattorilla osoitteessa http://inspire-geoportal.ec.europa.eu/validator2/ 
+![](Kayttoohje/img/validaattori.PNG)
