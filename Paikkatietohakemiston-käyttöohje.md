@@ -1,6 +1,8 @@
 ### Tervetuloa Paikkatietohakemiston käyttöohjeen pariin!
 
-[Paikkatietohakemisto](http://www.paikkatietohakemisto.fi/) on Maanmittauslaitoksen ylläpitämä valtakunnallinen metatietopalvelu, jonka avulla käyttäjä voi hakea ja ylläpitää paikkatietoaineistojen sekä -palvelujen metatietoja. 
+[Paikkatietohakemisto](http://www.paikkatietohakemisto.fi/) on Maanmittauslaitoksen ylläpitämä valtakunnallinen metatietopalvelu, jonka avulla käyttäjä voi hakea ja ylläpitää paikkatietoaineistojen sekä -palvelujen metatietoja. Tämän käyttöohjeen lisäksi opastusta Paikkatietohakemiston käyttöön löytyy Youtube-videoista:
+* [Selitetty minuutissa: Kuntien aineistojen metatiedot Paikkatietohakemistoon](https://youtu.be/EYKDK7p0EyM)
+* [Näin opit käyttämään Paikkatietohakemistoa 10 minuutissa](https://www.youtube.com/watch?v=0PfwsjCP8EY&t=16s)
 
 Paikkatietohakemisto perustuu avoimen lähdekoodin [GeoNetwork-ohjelmistoon](https://geonetwork-opensource.org/docs.html). 
 
