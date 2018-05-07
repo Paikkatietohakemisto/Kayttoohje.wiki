@@ -96,6 +96,14 @@ Jos haluat, että metatietosi harvestoituu eli välittyy automaattisesti Avoinda
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/avoindatafi.PNG">
 
+**Muut avainsanat | INSPIRE Priority Datasets -asiasanasto**
+
+Jos kuvailemasi aineisto kuuluu EUn ympäristöraportoinnin piiriin, tulee metatiedoissa antaa vaaditut avainsanat INSPIRE Priority Datasets -asiasanastosta. Lisätäksesi tai muokataksesi Priority Datasets -asiasanoja toimi seuraavasti:
+1. Vaihda editorin oikean yläkulman silmäkuvakkeesta "Kaikki JHS158/ISO19139 -elementit" -näkymään 
+1. Rullaa alaspäin ja "tai valitse tesauruksesta" -painikkeella valitse "INSPIRE priority data set"
+1. Paina "INSPIRE priority data set" -asiasanavalitsimen rataskuvaketta ja valitse avautuvasta valikosta "ankkuri"
+1. Lisää haluamasi INSPIRE Priority Dataset -asiasanat valitsimella ja tallenna dokumentti
+
 ### Jakelu  
 
 **Resurssin osoite**  (Pakollinen, jos aineistosta on verkossa saatavilla lisätietoja tai sen saatavuuteen liittyviä palveluita)  
