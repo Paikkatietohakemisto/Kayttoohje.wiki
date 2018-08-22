@@ -90,7 +90,6 @@ Valitse pudotusvalikosta projektio.
 **Aineistojen ja palvelujen luokittelu**  (Pakollinen kenttä)  
 
 Valitse pudotusvalikosta aineiston sisältöä parhaiten kuvaileva aiheluokka.
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/aiheluokka.PNG">
 
 ***
  
