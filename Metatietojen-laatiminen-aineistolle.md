@@ -25,7 +25,7 @@ Alla on kuvattu kaikki INSPIRE-direktiivin aineistolle/aineistosarjalle edellytt
 
 > Vinkki: Klikkaamalla kenttää kunkin metatietoelementin kohdalla saat lisätietoa.  
 
-#### Aineiston yksilöimistä koskevat metatiedot
+#### Yksilöiminen
 
 **Nimi**  (Pakollinen kenttä)  
   
@@ -79,7 +79,7 @@ Jos aineiston sisältö on kirjoitettu suomeksi, valitse kentän arvoksi "fin". 
 
 HUOM! Huomaathan, että metatiedon kieltä varten on erikseen oma metatietoelementtinsä dokumentin lopussa. 
 
-### Avainsanat  
+### Aineistojen ja palvelujen luokittelu  
 
 **Aiheluokka | Tietoaineiston teemaa kuvaava koodi**  (Pakollinen kenttä)  
 
@@ -130,7 +130,7 @@ Merkitse tähän vähintään yksi seuraavista aikaviitteistä: aineiston `julka
 Aineistolle voidaan lisäksi määritellä ajallinen kattavuus kohdassa `Ajallinen kattavuus`.  
 
 
-### Laatu  
+### Laatu ja käyttökelpoisuus 
 
 **Historiatieto** (Pakollinen kenttä)  
 
@@ -163,9 +163,9 @@ Näytetiheyttä voidaan käyttää esimerkiksi pikselikoon ilmoittamiseen. Merki
 Ilmoita, onko aineisto INSPIRE-vaatimusten mukainen. Jos aineisto täyttää INSPIRE-vaatimukset, valitse vaihtoehto "yhteentoimiva".  
 
 
-### Saatavuus- ja käyttörajoitukset   
+### Käyttörajoitteet   
 
-**Käytön rajoitukset** (Pakollinen kenttä)  
+**Käyttöehdot** (Pakollinen kenttä)  
 
 Ilmoita aineiston saatavuuteen ja käyttöön liittyvät ehdot ja maksut. Jos käytät valmista INSPIRE-metatietopohjaa, kenttään on oletuksena merkitty "Ei rajoituksia".  
 
@@ -177,7 +177,7 @@ Ilmoita aineiston saatavuuteen ja käyttöön liittyvät ehdot ja maksut. Jos k�
 Ilmoita aineiston julkisen saatavuuden mahdolliset rajoitteet ja turvaluokittelu. Jos käytät valmista INSPIRE-metatietopohjaa, kenttään on oletuksena merkitty "Ei rajoituksia".  
 
 
-### Yhteystiedot  
+### Vastuutaho  
   
 **Resurssin yhteystaho**  (Pakollinen kenttä)
   
@@ -188,7 +188,7 @@ Täytä tähän aineistosta vastaavan organisaation nimi, sähköpostiosoite ja 
   
 HUOM! Huomioi, että aineiston metatiedoista vastaavan tahon yhteystiedot täytetään erikseen.  
 
-### Metatiedon metatiedot  
+### Tietoa metatiedosta  
 
 **Metatiedon yhteystaho** (Pakollinen kenttä)  
 
