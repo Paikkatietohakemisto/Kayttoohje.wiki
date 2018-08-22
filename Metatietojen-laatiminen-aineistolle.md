@@ -54,6 +54,14 @@ Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty
 
 ***
 
+**Yksilöivä resurssitunniste**  (Pakollinen kenttä)  
+ 
+Täytä tähän aineiston yksilöivä tunnus. Yksilöivä tunnus on 7-numeroinen merkkijono (esimerkiksi "1234567"), jonka saat INSPIRE-sihteeristöltä. Jos sinulla ei vielä ole yksilöivää tunnusta, pyydä tunnus osoitteesta metatieto[at]nls.fi. 
+ 
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/Resurssitunniste.PNG">
+
+***
+
 **Resurssin kieli**  (Pakollinen kenttä, jos aineistossa on tekstisisältöä)  
 
 Jos aineisto sisältää tekstiä, vallitse valikosta kieli, jolla aineiston tekstisisältö on kirjoitettu. Klikkaamalla kieltä, täyttyy kenttään kieltä vastaava kolmikirjaiminen koodi. Kielet löytyvät niiden englanninkielisillä nimillä.  
@@ -63,14 +71,6 @@ Jos aineiston sisältö on kirjoitettu suomeksi, valitse kentän arvoksi "fin". 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/kieli.PNG"> 
 
 HUOM! Huomaathan, että metatiedon kieltä varten on erikseen oma metatietoelementtinsä dokumentin lopussa. 
-
-***
- 
-**Yksilöivä resurssitunniste**  (Pakollinen kenttä)  
- 
-Täytä tähän aineiston yksilöivä tunnus. Yksilöivä tunnus on 7-numeroinen merkkijono (esimerkiksi "1234567"), jonka saat INSPIRE-sihteeristöltä. Jos sinulla ei vielä ole yksilöivää tunnusta, pyydä tunnus osoitteesta metatieto[at]nls.fi. 
- 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/Resurssitunniste.PNG">
 
 ### Avainsanat  
 
