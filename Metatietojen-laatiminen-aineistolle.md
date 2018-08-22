@@ -79,13 +79,23 @@ Jos aineiston sisältö on kirjoitettu suomeksi, valitse kentän arvoksi "fin". 
 
 HUOM! Huomaathan, että metatiedon kieltä varten on erikseen oma metatietoelementtinsä dokumentin lopussa. 
 
-### Aineistojen ja palvelujen luokittelu  
+***
 
-**Aiheluokka | Tietoaineiston teemaa kuvaava koodi**  (Pakollinen kenttä)  
+**Resurssin kieli**  (Pakollinen kenttä, jos aineistossa on tekstisisältöä)  
 
-Valitse pudotusvalikosta aineiston sisältöä parhaiten kuvaileva teema.  
+Jos aineisto sisältää tekstiä, vallitse valikosta kieli, jolla aineiston tekstisisältö on kirjoitettu. Klikkaamalla kieltä, täyttyy kenttään kieltä vastaava kolmikirjaiminen koodi. Kielet löytyvät niiden englanninkielisillä nimillä.  
+  
+Jos aineiston sisältö on kirjoitettu suomeksi, valitse kentän arvoksi "fin". Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin"). 
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/aiheluokka.PNG"> 
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/kieli.PNG"> 
+
+HUOM! Huomaathan, että metatiedon kieltä varten on erikseen oma metatietoelementtinsä dokumentin lopussa. 
+
+***
+
+**Projektio**  (Pakollinen kenttä)  
+
+Valitse pudotusvalikosta projektio.  
 
 ***
  
