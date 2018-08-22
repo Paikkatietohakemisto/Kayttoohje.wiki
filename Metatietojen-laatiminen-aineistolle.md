@@ -111,15 +111,6 @@ Jos kuvailemasi aineisto kuuluu EUn ympäristöraportoinnin piiriin, tulee metat
 1. Paina "INSPIRE priority data set" -asiasanavalitsimen rataskuvaketta ja valitse avautuvasta valikosta "ankkuri"
 1. Lisää haluamasi INSPIRE Priority Dataset -asiasanat valitsimella ja tallenna dokumentti
 
-### Aikaviite  
-
-**Päiväys**  (Pakollinen kenttä)  
-	
-Merkitse tähän vähintään yksi seuraavista aikaviitteistä: aineiston `julkaisupäivä`, `viimeisin päivitysajankohta` tai `luontiajankohta`. Valitse sopiva vaihtoehto pudotusvalikosta ja merkitse päiväys viereiseen kenttään. Ilmoita päivämäärä muodossa yyyy-mm-dd, missä yyyy = vuosi, mm = kuukausi ja dd = päivä. Voit lisätä useamman aikaviitteen painamalla Päiväys-kentän alla olevaa `+`-painiketta. 
-
-Aineistolle voidaan lisäksi määritellä ajallinen kattavuus kohdassa `Ajallinen kattavuus`.  
-
-
 ### Maantieteellinen kattavuus  
 
 **Sijaintia rajaava suorakaide** (Pakollinen kenttä)  
@@ -129,6 +120,15 @@ Merkitse aineiston maantieteellinen kattavuus sitä rajaavalla minimisuorakaitee
 Jos käytät valmista INSPIRE-metatietopohjaa, kattavuus on merkitty valmiiksi kattamaan koko Suomi. Jos aineistosi maantieteellinen kattavuus on koko Suomi, ei sinun tarvitse tehdä muutoksia.  
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/BBOX.PNG">  
+
+### Aikaviite  
+
+**Päiväys**  (Pakollinen kenttä)  
+	
+Merkitse tähän vähintään yksi seuraavista aikaviitteistä: aineiston `julkaisupäivä`, `viimeisin päivitysajankohta` tai `luontiajankohta`. Valitse sopiva vaihtoehto pudotusvalikosta ja merkitse päiväys viereiseen kenttään. Ilmoita päivämäärä muodossa yyyy-mm-dd, missä yyyy = vuosi, mm = kuukausi ja dd = päivä. Voit lisätä useamman aikaviitteen painamalla Päiväys-kentän alla olevaa `+`-painiketta. 
+
+Aineistolle voidaan lisäksi määritellä ajallinen kattavuus kohdassa `Ajallinen kattavuus`.  
+
 
 ### Laatu  
 
