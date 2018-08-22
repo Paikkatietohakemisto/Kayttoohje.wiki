@@ -107,6 +107,8 @@ Jos haluat, että metatietosi harvestoituu eli välittyy automaattisesti Avoinda
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/avoindatafi.PNG">
 
+***
+
 **Muut avainsanat | INSPIRE Priority Datasets -asiasanasto**
 
 Jos kuvailemasi aineisto kuuluu EUn ympäristöraportoinnin piiriin, tulee metatiedoissa antaa vaaditut avainsanat INSPIRE Priority Datasets -asiasanastosta. Lisätäksesi tai muokataksesi Priority Datasets -asiasanoja toimi seuraavasti:
