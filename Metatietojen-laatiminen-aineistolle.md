@@ -51,6 +51,13 @@ Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/dropdownmenu.PNG">  
 
+***
+
+**Resurssin osoite**  (Pakollinen, jos aineistosta on verkossa saatavilla lisätietoja tai sen saatavuuteen liittyviä palveluita)  
+
+Lisää tähän mahdolliset linkit verkkosivuille, joista aineisto on saatavilla, tai joilta löytyy lisätietoa aineistosta. Näitä ovat esimerkiksi katselu- ja latauspalveluiden osoitteet. Voit lisätä lisää kenttiä alla olevasta `+`-napista.  
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/URL_lahde.PNG">
 
 ***
 
@@ -103,14 +110,6 @@ Jos kuvailemasi aineisto kuuluu EUn ympäristöraportoinnin piiriin, tulee metat
 1. Rullaa alaspäin ja "tai valitse tesauruksesta" -painikkeella valitse "INSPIRE priority data set"
 1. Paina "INSPIRE priority data set" -asiasanavalitsimen rataskuvaketta ja valitse avautuvasta valikosta "ankkuri"
 1. Lisää haluamasi INSPIRE Priority Dataset -asiasanat valitsimella ja tallenna dokumentti
-
-### Jakelu  
-
-**Resurssin osoite**  (Pakollinen, jos aineistosta on verkossa saatavilla lisätietoja tai sen saatavuuteen liittyviä palveluita)  
-
-Lisää tähän mahdolliset linkit verkkosivuille, joista aineisto on saatavilla, tai joilta löytyy lisätietoa aineistosta. Näitä ovat esimerkiksi katselu- ja latauspalveluiden osoitteet. Voit lisätä lisää kenttiä alla olevasta `+`-napista.  
-
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/URL_lahde.PNG">  
 
 ### Aikaviite  
 
