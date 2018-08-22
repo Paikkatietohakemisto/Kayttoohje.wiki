@@ -86,6 +86,12 @@ HUOM! Huomaathan, että metatiedon kieltä varten on erikseen oma metatietoeleme
 Valitse pudotusvalikosta projektio.  
 
 ***
+
+**Aineistojen ja palvelujen luokittelu**  (Pakollinen kenttä)  
+
+Valitse sopiva aiheluokka.  
+
+***
  
 **Avainsana | GEMET-INSPIRE Themes** (Pakollinen kenttä) 
   
