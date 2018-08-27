@@ -7,6 +7,7 @@ Syötä isoon tekstikenttään Paikkatietohakemistossa julkaistun metatiedon oso
 ### Validoinnin UKK
 ---
 K: Miten korjaan virheen "_The content "" of element <Date> does not match the required simple type. Value "" does not match any member of union type Date_Type at column…_"? <br>
+Tai "_The content of element <TimePeriod>: The content is incomplete. The following elements would be valid here, all in namespace http://www.opengis.net/gml: endPosition, end. at column [numero], line [numero]_"
  <br>
 V: Metatiedoissa on tyhjä aikaelementti, joka tulee täydentää tai poistaa. Usein tyhjäksi on saattanut jäädä INSPIRE-metatietopohjassa oleva "Ajallinen kattavuus" -elementti (kts. kuva alla). Täydennä tai poista tämä kenttä Paikkatietohakemiston editorilla.
 
@@ -28,3 +29,8 @@ K: Miten korjaan virheen "_The required metadata element "Coordinate Reference S
 V: Täydennä elementti "Projektio" (kts. kuva alla). Syöttämällä alempaan kenttään esim. arvon 3067 löydät EPSG:3067 -koordinaattijärjestelmän tiedot.
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/koordinaattijarjestelma.png">
+
+---
+K: Miten korjaan virheen "_The content "" of element <Integer> does not match the required simple type. Cannot convert empty string to an integer at column [numero], line [numero]_" <br>
+
+V: Kun virheilmoitus osoittaa tietyn rivinumeron, käy tarkistamassa editorin xmlView:n kautta (löytyy oikeasta yläkulmasta Näkymä-painikkeen alta) kyseisen rivinumeron kohdalta, mistä elementistä on kyse. Sen jälkeen voit palata takaisin perusnäkymään ja tarkastaa onko kyseinen elementti jäänyt tyjäksi tai täytetty väärin.
