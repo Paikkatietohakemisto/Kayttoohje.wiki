@@ -8,7 +8,7 @@ Syötä isoon tekstikenttään Paikkatietohakemistossa julkaistun metatiedon oso
 ---
 K: Miten korjaan virheen "_The content "" of element <Date> does not match the required simple type. Value "" does not match any member of union type Date_Type at column…_"? <br>
 Tai "_The content of element <TimePeriod>: The content is incomplete. The following elements would be valid here, all in namespace http://www.opengis.net/gml: endPosition, end. at column [numero], line [numero]_"
- <br>
+
 V: Metatiedoissa on tyhjä aikaelementti, joka tulee täydentää tai poistaa. Usein tyhjäksi on saattanut jäädä INSPIRE-metatietopohjassa oleva "Ajallinen kattavuus" -elementti (kts. kuva alla). Täydennä tai poista tämä kenttä Paikkatietohakemiston editorilla.
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ajallinen_kattavuus.png">
@@ -19,7 +19,7 @@ K: Miten korjaan seuraavanlaiset virheet: <br>
 "_In content of element <DQ_ConformanceResult>: The content is oncomplete. Expected >Q{.../gms}pass>. At column [numero], line [numero]_" <br>
 "_The content model for element <DQ_ConformanceResult> does not allow character content at column [numero], line [numero]_" <br>
  <br>
-V: Metatiedoissa "Sääntöjenmukaisuus" -elementtiin annetut tiedot ovat puutteelliset (kts. kuva alla). Valitse "Sääntöjenmukainen" -kohtaan "Yhteentoimiva", jos aineisto on saatavilla INSPIRE-tietotuotemäärittelyjen mukaisena. Muussa tapauksessa valitse "Ei yhteentoimiva".
+V: Metatiedoissa "Sääntöjenmukaisuus" -elementtiin annetut tiedot ovat puutteelliset (kts. kuva alla). Valitse "Sääntöjenmukainen" -kohtaan "Yhteentoimiva", jos aineisto on saatavilla INSPIRE-tietotuotemäärittelyjen mukaisena. Muussa tapauksessa valitse "Ei yhteentoimiva". Kyse voi olla myös virheestä Otsikko-kentässä.
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/saantojenmukaisuus.png">
 
