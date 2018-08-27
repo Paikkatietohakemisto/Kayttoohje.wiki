@@ -15,14 +15,16 @@ V: Metatiedoissa on tyhjä aikaelementti, joka tulee täydentää tai poistaa. U
 ---
 K: Miten korjaan seuraavanlaiset virheet: <br> 
 "_The content "" of element <Boolean> does not match the required simple type. The string "" cannot be cast to a boolean at column…_"? <br>
-"In content of element <DQ_ConformanceResult>: The content is oncomplete. Expected >Q{.../gms}pass>. At column [numero], line [numero]" <br>
-"The content model for element <DQ_ConformanceResult> does not allow character content at column [numero], line [numero] <br>
+"_In content of element <DQ_ConformanceResult>: The content is oncomplete. Expected >Q{.../gms}pass>. At column [numero], line [numero]_" <br>
+"_The content model for element <DQ_ConformanceResult> does not allow character content at column [numero], line [numero]_" <br>
+ <br>
 V: Metatiedoissa "Sääntöjenmukaisuus" -elementtiin annetut tiedot ovat puutteelliset (kts. kuva alla). Valitse "Sääntöjenmukainen" -kohtaan "Yhteentoimiva", jos aineisto on saatavilla INSPIRE-tietotuotemäärittelyjen mukaisena. Muussa tapauksessa valitse "Ei yhteentoimiva".
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/saantojenmukaisuus.png">
 
 ---
 K: Miten korjaan virheen "_The required metadata element "Coordinate Reference System" is missing._"? <br>
+ <br>
 V: Täydennä elementti "Projektio" (kts. kuva alla). Syöttämällä alempaan kenttään esim. arvon 3067 löydät EPSG:3067 -koordinaattijärjestelmän tiedot.
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/koordinaattijarjestelma.png">
