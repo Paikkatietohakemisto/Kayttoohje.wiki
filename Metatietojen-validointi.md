@@ -33,12 +33,12 @@ V: Täydennä elementti "Projektio" (kts. kuva alla). Syöttämällä alempaan k
 ---
 K: Miten korjaan virheen "_The content "" of element <Integer> does not match the required simple type. Cannot convert empty string to an integer at column [numero], line [numero]_" <br>
 
-V: Kun virheilmoitus osoittaa tietyn rivinumeron, käy tarkistamassa editorin xmlView:n kautta (löytyy oikeasta yläkulmasta Näkymä-painikkeen alta) kyseisen rivinumeron kohdalta, mistä elementistä on kyse. Sen jälkeen voit palata takaisin perusnäkymään ja tarkastaa onko kyseinen elementti jäänyt tyjäksi tai täytetty väärin.
+V: Kun virheilmoitus osoittaa tietyn rivinumeron, käy tarkistamassa editorin xmlView:n kautta (löytyy oikeasta yläkulmasta Näkymä-painikkeen alta) kyseisen rivinumeron kohdalta, mistä elementistä on kyse. Sen jälkeen voit palata takaisin perusnäkymään ja tarkastaa onko kyseinen elementti jäänyt tyhjäksi tai täytetty väärin.
 
 ---
 K: Miten korjaan virheen "_A keyword defining the INSPIRE Spatial Data Theme is required for Spatial Data Sets and Series but it could not be found_" <br>
 
-V: Aineiston metatiedossa on oltava vähintään yksi Inspire-teeman avainsanaa. Lisää sopiva avainsana.
+V: Aineiston metatiedossa on oltava vähintään yksi Inspire-teeman avainsana. Lisää sopiva avainsana.
 
 ---
 K: Miten korjaan virheen: "_A non empty lineage statement is required for Spatial Data Sets  and Spatial Data Set Series but none could be found_" <br>
