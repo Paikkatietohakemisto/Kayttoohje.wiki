@@ -12,7 +12,10 @@ V: Metatiedoissa on tyhjä aikaelementti, joka tulee täydentää tai poistaa. U
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ajallinen_kattavuus.png">
 
 ---
-K: Miten korjaan virheen "_The content "" of element <Boolean> does not match the required simple type. The string "" cannot be cast to a boolean at column…_"? <br>
+K: Miten korjaan seuraavanlaiset virheet: <br> 
+"_The content "" of element <Boolean> does not match the required simple type. The string "" cannot be cast to a boolean at column…_"? <br>
+"In content of element <DQ_ConformanceResult>: The content is oncomplete. Expected >Q{.../gms}pass>. At column [numero], line [numero]" <br>
+"The content model for element <DQ_ConformanceResult> does not allow character content at column [numero], line [numero] <br>
 V: Metatiedoissa "Sääntöjenmukaisuus" -elementtiin annetut tiedot ovat puutteelliset (kts. kuva alla). Valitse "Sääntöjenmukainen" -kohtaan "Yhteentoimiva", jos aineisto on saatavilla INSPIRE-tietotuotemäärittelyjen mukaisena. Muussa tapauksessa valitse "Ei yhteentoimiva".
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/saantojenmukaisuus.png">
