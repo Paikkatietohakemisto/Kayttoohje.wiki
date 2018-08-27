@@ -7,6 +7,7 @@ Syötä isoon tekstikenttään Paikkatietohakemistossa julkaistun metatiedon oso
 ### Validoinnin UKK
 ---
 K: Miten korjaan virheen "_The content "" of element <Date> does not match the required simple type. Value "" does not match any member of union type Date_Type at column…_"? <br>
+ <br>
 V: Metatiedoissa on tyhjä aikaelementti, joka tulee täydentää tai poistaa. Usein tyhjäksi on saattanut jäädä INSPIRE-metatietopohjassa oleva "Ajallinen kattavuus" -elementti (kts. kuva alla). Täydennä tai poista tämä kenttä Paikkatietohakemiston editorilla.
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ajallinen_kattavuus.png">
