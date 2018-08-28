@@ -21,8 +21,6 @@ K: Miten korjaan seuraavanlaiset virheet: <br>
  <br>
 V: Metatiedoissa "Sääntöjenmukaisuus" -elementtiin annetut tiedot ovat puutteelliset (kts. kuva alla). Valitse "Sääntöjenmukainen" -kohtaan "Yhteentoimiva", jos aineisto on saatavilla INSPIRE-tietotuotemäärittelyjen mukaisena. Muussa tapauksessa valitse "Ei yhteentoimiva". Kyse voi olla myös virheestä Otsikko-kentässä.
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/saantojenmukaisuus.png">
-
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/saantojenmukaisuus_uusi.PNG?raw=true">
 
 ---
