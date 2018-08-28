@@ -23,6 +23,8 @@ V: Metatiedoissa "Sääntöjenmukaisuus" -elementtiin annetut tiedot ovat puutte
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/saantojenmukaisuus.png">
 
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/saantojenmukaisuus_uusi.PNG?raw=true"
+
 ---
 K: Miten korjaan virheen "_The required metadata element "Coordinate Reference System" is missing._"? <br>
  <br>
