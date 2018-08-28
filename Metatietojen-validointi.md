@@ -7,7 +7,7 @@ Syötä isoon tekstikenttään Paikkatietohakemistossa julkaistun metatiedon oso
 ### Validoinnin UKK
 ---
 K: Miten korjaan virheen "_The content "" of element <Date> does not match the required simple type. Value "" does not match any member of union type Date_Type at column…_"? <br>
-Tai "_The content of element <TimePeriod>: The content is incomplete. The following elements would be valid here, all in namespace http://www.opengis.net/gml: endPosition, end. at column [numero], line [numero]_"
+Tai "_The content of element TimePeriod: The content is incomplete. The following elements would be valid here, all in namespace http://www.opengis.net/gml: endPosition, end. at column [numero], line [numero]_"
 
 V: Metatiedoissa on tyhjä aikaelementti, joka tulee täydentää tai poistaa. Usein tyhjäksi on saattanut jäädä INSPIRE-metatietopohjassa oleva "Ajallinen kattavuus" -elementti (kts. kuva alla). Täydennä tai poista tämä kenttä Paikkatietohakemiston editorilla.
 
