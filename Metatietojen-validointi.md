@@ -6,8 +6,8 @@ Syötä isoon tekstikenttään Paikkatietohakemistossa julkaistun metatiedon oso
 
 ### Validoinnin UKK
 ---
-K: Miten korjaan virheen "_The content "" of element '<Date>' does not match the required simple type. Value "" does not match any member of union type Date_Type at column…_"? <br>
-Tai "_The content of element 'TimePeriod>': The content is incomplete. The following elements would be valid here, all in namespace http://www.opengis.net/gml: endPosition, end. at column [numero], line [numero]_"
+K: Miten korjaan virheen "_The content "" of element `<Date>` does not match the required simple type. Value "" does not match any member of union type Date_Type at column…_"? <br>
+Tai "_The content of element `<TimePeriod>`: The content is incomplete. The following elements would be valid here, all in namespace http://www.opengis.net/gml: endPosition, end. at column [numero], line [numero]_"
 
 V: Metatiedoissa on tyhjä aikaelementti, joka tulee täydentää tai poistaa. Usein tyhjäksi on saattanut jäädä INSPIRE-metatietopohjassa oleva "Ajallinen kattavuus" -elementti (kts. kuva alla). Täydennä tai poista tämä kenttä Paikkatietohakemiston editorilla.
 
@@ -15,7 +15,7 @@ V: Metatiedoissa on tyhjä aikaelementti, joka tulee täydentää tai poistaa. U
 
 ---
 K: Miten korjaan seuraavanlaiset virheet: <br> 
-"_The content "" of element '<Boolean>' does not match the required simple type. The string "" cannot be cast to a boolean at column…_"? <br>
+"_The content "" of element `<Boolean>` does not match the required simple type. The string "" cannot be cast to a boolean at column…_"? <br>
 "_In content of element <DQ_ConformanceResult>: The content is oncomplete. Expected >Q{.../gms}pass>. At column [numero], line [numero]_" <br>
 "_The content model for element <DQ_ConformanceResult> does not allow character content at column [numero], line [numero]_" <br>
  <br>
@@ -31,7 +31,7 @@ V: Täydennä elementti "Projektio" (kts. kuva alla). Syöttämällä alempaan k
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/koordinaattijarjestelma.png">
 
 ---
-K: Miten korjaan virheen "_The content "" of element '<Integer>' does not match the required simple type. Cannot convert empty string to an integer at column [numero], line [numero]_" <br>
+K: Miten korjaan virheen "_The content "" of element `<Integer>` does not match the required simple type. Cannot convert empty string to an integer at column [numero], line [numero]_" <br>
 
 V: Kun virheilmoitus osoittaa tietyn rivinumeron, käy tarkistamassa editorin xmlView:n kautta (löytyy oikeasta yläkulmasta Näkymä-painikkeen alta) kyseisen rivinumeron kohdalta, mistä elementistä on kyse. Sen jälkeen voit palata takaisin perusnäkymään ja tarkastaa onko kyseinen elementti jäänyt tyhjäksi tai täytetty väärin.
 
