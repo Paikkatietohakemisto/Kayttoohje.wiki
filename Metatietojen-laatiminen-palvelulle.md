@@ -87,7 +87,9 @@ Valitse palvelua kuvaileva avainsana. Yhden avainsanan on oltava [paikkatietopal
 
 **Resurssin osoite** (Pakollinen, jos palveluun on olemassa linkki)
 
-Täytä tähän linkki palveluun. 
+Täytä tähän linkki palveluun.
+
+Mikäli olet tekemässä metatietoja Atom-syötteelle, tulee alasvetovalikosta "Suositellut arvot" valita kohta INSPIRE-ATOM.
 
 ***  
 
