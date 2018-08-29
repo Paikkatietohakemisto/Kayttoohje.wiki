@@ -89,7 +89,7 @@ Valitse palvelua kuvaileva avainsana. Yhden avainsanan on oltava [paikkatietopal
 
 Täytä tähän linkki palveluun.
 
-Mikäli olet tekemässä metatietoja Atom-syötteelle, tulee alasvetovalikosta "Suositellut arvot" valita kohta INSPIRE-ATOM.
+Mikäli olet tekemässä metatietoja Atom-syötteelle, tulee alasvetovalikosta "Suositellut arvot" valita kohta INSPIRE-ATOM. Muiden palveluiden kohdalla tämän valikon voi jättää täyttämättä.
 
 ***  
 
