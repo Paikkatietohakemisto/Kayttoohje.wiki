@@ -1,4 +1,4 @@
-Inspire Geoportal Resource Browserin kautta pääset tarkastelemaan metatietojasi kootusti. Voit selvit-tää, missä metatiedoissa on vielä puutteita ja nähdä tiedot raportilla. Tämä helpottaa työtäsi, kun siirryt korjaamaan metatietoja Paikkatietohakemistoon. <br>
+Inspire Geoportal Resource Browserin kautta pääset tarkastelemaan metatietojasi kootusti. Voit selvittää, missä metatiedoissa on vielä puutteita ja nähdä tiedot raportilla. Tämä helpottaa työtäsi, kun siirryt korjaamaan metatietoja Paikkatietohakemistoon. <br>
 
 Resource Browseriin pääset osoitteessa: <br>
 http://inspire-geoportal.ec.europa.eu/proxybrowser/#q=*%3A*
@@ -12,3 +12,20 @@ Add selection criteria -otsikon alta valitse Country-välilehdeltä ensin Suomen
 
 Nyt pystyt selaamaan oman organisaatiosi metatietoja, joissa on puutteita.
 
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ResourceBrowser_2.PNG?raw=true"> <br>
+
+
+Metatiedon otsikon alla on kolme sinistä linkkiä, joista valitse Evaluation report. Raportissa ensimmäinen viisari osoittaa, miten valmis metatieto on. Kun mittari muuttuu vihreäksi, on metatieto läpäissyt validoinnin.
+
+Vihreällä pohjalla näet kohdat, joita metatiedossa tulee vielä korjata. Näihin saat vinkkejä validoinnin usein kysytyt kysymykset -sivulta.
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/EvaluationReport.PNG?raw=true"> <br>
+
+
+Kun olet valmis siirtymään metatiedon korjaukseen Paikkatietohakemistossa, kelaa evaluointiraporttia alaspäin, kunnes löydät kirkkaamman vihreällä pohjalla olevan .xml-raportin. Klikkaa se auki ensimmäisen rivin alussa olevasta +-merkistä. Kohdan <gco:CharacterString> alla on metatiedon tunniste, jonka avulla voit hakea aineiston suoraan Paikkatietohakemistosta.
+
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ResourceBrowser_metatietolinkki.PNG?raw=true"> <br>
+
+
+Kun olet tehnyt korjaukset Paikkatietohakemistossa, voit käydä validoimassa metatiedon komission metatietovalidaattorilla. Validoinnin tuloksena saamastasi raportista voit tarkistaa, läpäisikö metatietosi validoinnin, vai vieläkö tarvitaan korjauksia.
