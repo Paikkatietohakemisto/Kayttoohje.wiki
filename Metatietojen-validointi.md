@@ -4,6 +4,13 @@ INSPIRE-aineistojen ja -palvelujen metatietojen tulisi täyttää komission aset
 
 Syötä isoon tekstikenttään Paikkatietohakemistossa julkaistun metatiedon osoite muodossa _http://www.paikkatietohakemisto.fi/geonetwork/srv/fin/csw?elementSetName=full&outputSchema=http://www.isotc211.org/2005/gmd&Request=GetRecordById&service=CSW&version=2.0.2&id={METATIEDON_UUID-TIEDOSTOTUNNISTE}_. Jos haluat validoida myös metatietoon linkitetyt verkkopalvelut, valitse _Probe Network Services_. Validointi käynnistetään ``Test Resource`` -painikkeella.
 
+Voit myös avata metatietodokumentin selaimeen ja kopioida osoitteen validaattoriin. Metatiedon voit avata Paikkatietohakemistossa Metatiedon tiedot -otsikon alla olevasta Lataa metatieto -linkistä.
+
+Painettuasi ``Test Resource`` -painiketta avautuu hetken kuluttua validointiraportti. Raportissa ensimmäinen viisari osoittaa, miten valmis metatieto on. Kun mittari muuttuu vihreäksi, on metatieto läpäissyt validoinnin.
+
+Vihreällä pohjalla näet kohdat, joita metatiedossa tulee vielä korjata. Virheilmoitusten korjaamiseen saat vinkkejä validoinnin usein kysytyt kysymykset -sivulta.
+
+
 ### Validoinnin UKK
 ---
 K: Miten korjaan virheen "_The content "" of element `<Date>` does not match the required simple type. Value "" does not match any member of union type Date_Type at column…_"? <br>
