@@ -3,7 +3,7 @@ Inspire Geoportal Resource Browserin kautta pääset tarkastelemaan metatietojas
 Resource Browseriin pääset osoitteessa: <br>
 http://inspire-geoportal.ec.europa.eu/proxybrowser/#q=*%3A*
 
-https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ResourceBrowser.PNG?raw=true
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ResourceBrowser.PNG?raw=true">
 
 Valitse ylhäältä Filter-otsikon alta kohta ”errors”, jolloin hakutuloksiin suodattuvat vain ne aineistot, jotka ovat virheellisiä eivätkä läpäise validointia.
 Valitse myös ”Only metadata resources”, jolloin saat hakutuloksiin ainoastaan metatietodokumentit, etkä esimerkiksi aineistotasoja. <br>
