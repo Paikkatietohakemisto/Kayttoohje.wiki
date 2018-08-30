@@ -10,3 +10,4 @@
 1. [Metatietojen julkaisu](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Tallennetun-metatiedon-julkaisu)
 1. [Metatietojen validointi](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-validointi)  
 8.1 [Resource Browser](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/INSPIRE-Resource-Browser)  
+8.2 [Validoinnin UKK](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoinnin-UKK)
