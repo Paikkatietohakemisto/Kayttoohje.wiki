@@ -8,4 +8,4 @@ Voit myös avata metatietodokumentin selaimeen ja kopioida osoitteen validaattor
 
 Painettuasi ``Test Resource`` -painiketta avautuu hetken kuluttua validointiraportti. Raportissa ensimmäinen viisari osoittaa, miten valmis metatieto on. Kun mittari muuttuu vihreäksi, on metatieto läpäissyt validoinnin.
 
-Vihreällä pohjalla näet kohdat, joita metatiedossa tulee vielä korjata. Virheilmoitusten korjaamiseen saat vinkkejä validoinnin usein kysytyt kysymykset -sivulta.
+Vihreällä pohjalla näet kohdat, joita metatiedossa tulee vielä korjata. Virheilmoitusten korjaamiseen saat vinkkejä [validoinnin usein kysytyt kysymykset (UKK)](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoinnin-UKK) -sivulta.
