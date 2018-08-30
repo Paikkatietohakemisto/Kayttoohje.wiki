@@ -17,7 +17,7 @@ Nyt pystyt selaamaan oman organisaatiosi metatietoja, joissa on puutteita.
 
 Metatiedon otsikon alla on kolme sinistä linkkiä, joista valitse Evaluation report. Raportissa ensimmäinen viisari osoittaa, miten valmis metatieto on. Kun mittari muuttuu vihreäksi, on metatieto läpäissyt validoinnin.
 
-Vihreällä pohjalla näet kohdat, joita metatiedossa tulee vielä korjata. Näihin saat vinkkejä validoinnin usein kysytyt kysymykset -sivulta.
+Vihreällä pohjalla näet kohdat, joita metatiedossa tulee vielä korjata. Näihin saat vinkkejä [validoinnin usein kysytyt kysymykset (UKK)](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoinnin-UKK) -sivulta.
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/EvaluationReport.PNG?raw=true"> <br>
 
