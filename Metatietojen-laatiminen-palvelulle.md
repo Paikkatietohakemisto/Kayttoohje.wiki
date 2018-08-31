@@ -66,22 +66,6 @@ Ilmoita tiivistelmässä myös palvelun erotuskyky (sijainnillinen yksityiskohta
 Valitse pudostusvalikosta tyypiksi `Palvelu`.
 Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "palvelu").
  
-
-
-***
-
-**Palvelutyyppi** (Pakollinen kenttä)  
-
-Valitse palvelun tyyppi oikeanpuoleisesta pudotusvalikosta.  
-
-
-***  
-
-**Avainsana**  (Pakollinen kenttä)  
-
-Valitse palvelua kuvaileva avainsana. Yhden avainsanan on oltava [paikkatietopalvelun luokka](http://www.paikkatietoikkuna.fi/documents/108478/f01db7b1-8669-4836-9474-7c79fb3f779f).  
-
-
 ***
 
 
@@ -91,11 +75,27 @@ Täytä tähän linkki palveluun.
 
 Mikäli olet tekemässä metatietoja Atom-syötteelle, tulee alasvetovalikosta "Suositellut arvot" valita kohta INSPIRE-ATOM. Muiden palveluiden kohdalla tämän valikon voi jättää täyttämättä.
 
+
+***
+
+**Aineistojen ja palvelujen luokittelu** (Pakollinen kenttä)  
+
+Valitse palvelun tyyppi oikeanpuoleisesta pudotusvalikosta.  
+
+
 ***  
 
-**Sijaintia rajaava suorakaide**  (Pakollinen, jos palvelulla on selkeä sijainnillinen kattavuus)
+**Avainsanat**  (Pakollinen kenttä)  
 
-Merkitse palvelun maantieteellinen kattavuus minimisuorakaiteena. Paina `+`-merkkiä dokumentin kohdassa "Maantieteellinen kattavuus", ja saat auki karttanäkymän.
+Valitse palvelua kuvailevat avainsanat. Yhden avainsanan on oltava [paikkatietopalvelun luokka](http://www.paikkatietoikkuna.fi/documents/108478/f01db7b1-8669-4836-9474-7c79fb3f779f).  
+
+
+
+***  
+
+**Maantieteellinen kattavuus**  (Pakollinen, jos palvelulla on selkeä sijainnillinen kattavuus)
+
+Merkitse palvelun maantieteellinen kattavuus minimisuorakaiteena. Paina `+`-merkkiä dokumentin kohdassa "Sijaintia rajaava suorakaide", ja saat auki karttanäkymän.
 
 ***  
 
@@ -106,25 +106,18 @@ Merkitse tähän vähintään yksi seuraavista aikaviitteistä: palvelun `julkai
 
 ***  
 
+**Sääntöjenmukaisuus**  (Pakollinen kenttä)  
+
+Otsikkoa ja päivämäärää ei tule muuttaa, mikäli ne ovat pohjassa valmiina. Mikäli palvelu ei ole Inspire-vaatimusten mukainen, valitse "Ei yhteentoimiva".
 
   
-**Käytön rajoitukset**  (Pakollinen kenttä)  
+**Käyttörajoitteet**  (Pakollinen kenttä)  
 
 Ilmoita palvelun saatavuuteen ja käyttöön liittyvät ehdot ja maksut.  
 
 ***
 
-
-
-**Saatavuuden rajoitteet**  (Pakollinen kenttä)
-
-Ilmoita tässä rajoitteet palvelun julkisessa saatavuudessa ja turvaluokittelu.  
-
-
-***
-
-
-**Resurssin yhteystaho**  (Pakollinen kenttä)
+**Vastuutaho**  (Pakollinen kenttä)
   
 Täytä tähän palvelusta vastaavan organisaation nimi, sähköpostiosoite ja rooli.  
  
@@ -135,7 +128,7 @@ HUOM! Huomioi, että aineiston metatiedoista vastaavan tahon yhteystiedot täyte
   
 ***   
 
-**Metatiedon yhteystaho** (Pakollinen kenttä)  
+**Tietoa metatiedosta** (Pakollinen kenttä)  
 
 Täytä tähän metatietojen ylläpidosta vastaavan organisaation nimi, sähköpostiosoite ja rooli.  
 
