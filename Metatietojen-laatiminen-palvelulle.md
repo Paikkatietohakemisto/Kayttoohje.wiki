@@ -110,6 +110,7 @@ Merkitse tähän vähintään yksi seuraavista aikaviitteistä: palvelun `julkai
 
 Otsikkoa ja päivämäärää ei tule muuttaa, mikäli ne ovat pohjassa valmiina. Mikäli palvelu ei ole Inspire-vaatimusten mukainen, valitse "Ei yhteentoimiva".
 
+***
   
 **Käyttörajoitteet**  (Pakollinen kenttä)  
 
@@ -140,7 +141,6 @@ Täytä tähän metatietojen ylläpidosta vastaavan organisaation nimi, sähköp
 
 Kirjoita kenttään se kieli, jolla metatiedot on kirjoitettu. Jos kirjoituskieli on suomi, valitse kentän arvoksi `fin`. Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin").  
 
-## Metatietojen laatiminen muille palveluille
 
 
 
