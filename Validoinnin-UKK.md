@@ -1,4 +1,4 @@
-### Validoinnin UKK
+### Validoinnin usein kysytyt kysymykset
 ---
 K: Miten korjaan virheen "_The content "" of element `<Date>` does not match the required simple type. Value "" does not match any member of union type Date_Type at column…_"? <br>
 Tai "_The content of element `<TimePeriod>`: The content is incomplete. The following elements would be valid here, all in namespace http://www.opengis.net/gml: endPosition, end. at column [numero], line [numero]_"
