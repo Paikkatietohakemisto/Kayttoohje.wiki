@@ -6,6 +6,6 @@ Syötä isoon tekstikenttään Paikkatietohakemistossa julkaistun metatiedon oso
 
 Voit myös avata metatietodokumentin selaimeen ja kopioida osoitteen validaattoriin. Metatiedon voit avata Paikkatietohakemistossa Metatiedon tiedot -otsikon alla olevasta Lataa metatieto -linkistä.
 
-Painettuasi ``Test Resource`` -painiketta avautuu hetken kuluttua validointiraportti. Raportissa ensimmäinen viisari osoittaa, miten valmis metatieto on. Kun mittari muuttuu vihreäksi, on metatieto läpäissyt validoinnin.
+Painettuasi ``Test Resource`` -painiketta avautuu hetken kuluttua validointiraportti. Raportissa ensimmäinen mittari osoittaa, miten valmis metatieto on. Kun mittari muuttuu vihreäksi, on metatieto läpäissyt validoinnin.
 
 Vihreällä pohjalla näet kohdat, joita metatiedossa tulee vielä korjata. Virheilmoitusten korjaamiseen saat vinkkejä [validoinnin usein kysytyt kysymykset (UKK)](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoinnin-UKK) -sivulta.
