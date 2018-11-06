@@ -28,4 +28,4 @@ Kun olet valmis siirtymään metatiedon korjaukseen Paikkatietohakemistossa, kel
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ResourceBrowser_metatietolinkki.PNG?raw=true"> <br>
 
 
-Kun olet tehnyt korjaukset Paikkatietohakemistossa, voit käydä validoimassa metatiedon komission metatietovalidaattorilla. Validoinnin tuloksena saamastasi raportista voit tarkistaa, läpäisikö metatietosi validoinnin, vai vieläkö tarvitaan korjauksia.
+Kun olet tehnyt korjaukset Paikkatietohakemistossa, voit käydä validoimassa metatiedon komission [metatietovalidaattorilla](http://inspire-geoportal.ec.europa.eu/validator2/ ). Validoinnin tuloksena saamastasi raportista voit tarkistaa, läpäisikö metatietosi validoinnin, vai vieläkö tarvitaan korjauksia.
