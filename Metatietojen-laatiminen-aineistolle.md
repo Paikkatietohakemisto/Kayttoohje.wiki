@@ -71,7 +71,7 @@ Täytä tähän aineiston yksilöivä tunnus. Yksilöivä tunnus on 7-numeroinen
 
 **Resurssin kieli**  (Pakollinen kenttä, jos aineistossa on tekstisisältöä)  
 
-Jos aineisto sisältää tekstiä, vallitse valikosta kieli, jolla aineiston tekstisisältö on kirjoitettu. Klikkaamalla kieltä, täyttyy kenttään kieltä vastaava kolmikirjaiminen koodi. Kielet löytyvät niiden englanninkielisillä nimillä.  
+Jos aineisto sisältää tekstiä, valitse valikosta kieli, jolla aineiston tekstisisältö on kirjoitettu. Klikkaamalla kieltä, täyttyy kenttään kieltä vastaava kolmikirjaiminen koodi. Kielet löytyvät niiden englanninkielisillä nimillä.  
   
 Jos aineiston sisältö on kirjoitettu suomeksi, valitse kentän arvoksi "fin". Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin"). 
 
