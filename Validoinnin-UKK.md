@@ -20,7 +20,7 @@ V: Metatiedoissa "Sääntöjenmukaisuus" -elementtiin annetut tiedot ovat puutte
 ---
 K: Miten korjaan virheen "_The required metadata element "Coordinate Reference System" is missing._"? <br>
  <br>
-V: Täydennä elementti "Projektio" (kts. kuva alla). Syöttämällä alempaan kenttään esim. arvon 3067 löydät EPSG:3067 -koordinaattijärjestelmän tiedot. Jos tarvitsemasi koordinaattijärjestelmä puuttuu luettelosta, ota yhteyttä INSPIRE-sihteeristöön metatieto(at)maanmittauslaitos.fi.
+V: Täydennä elementti "Projektio" (kts. kuva alla). Syöttämällä alempaan kenttään esim. arvon 3067 (ETRS-TM35FIN) löydät EPSG:3067 -koordinaattijärjestelmän tiedot. Jos tarvitsemasi koordinaattijärjestelmä puuttuu luettelosta, ota yhteyttä INSPIRE-sihteeristöön metatieto(at)maanmittauslaitos.fi.
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/koordinaattijarjestelma.png">
 
