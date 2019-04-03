@@ -19,10 +19,14 @@ Paikkatietohakemisto perustuu avoimen lähdekoodin [GeoNetwork-ohjelmistoon](htt
 1. [[Metatietojen luonti|Metatiedon-luonti-editorilla]]  
 4.1. [[ Aineiston metatiedot|Metatietojen-laatiminen-aineistolle]]  
 4.2. [[ Palvelun metatiedot|Metatietojen-laatiminen-palvelulle]] 
+4.3. [[ Monikieliset metatiedot|Metatietojen-täyttökielen-lisääminen]]
+4.4. [[ Kuvan lisääminen metatietoihin|Kuvan-lisääminen-metatietoihin]]
 1. [[Metatietojen harvestointi|Metatietojen-harvestointi]]  
 1. [[Metatietojen muokkaus|Metatiedon-editointi]] 
 1. [[Metatietojen julkaisu|Tallennetun-metatiedon-julkaisu]]
 1. [[Metatietojen validointi|Metatietojen-validointi]]  
+8.1.[[Resource Browser|INSPIRE-Resource-Browser]]
+8.2.[[UKK|Validoinnin-UKK]]
 
 ***
 
