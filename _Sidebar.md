@@ -5,6 +5,7 @@
 4.1. [Aineiston metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-aineistolle)  
 4.2. [Palvelun metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle)  
 4.3. [Monikieliset metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-t%C3%A4ytt%C3%B6kielen-lis%C3%A4%C3%A4minen)
+4.4 [Kuvan lisääminen metatietoihin](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Kuvan-lis%C3%A4%C3%A4minen-metatietoihin)
 1. [Metatietojen harvestointi](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-harvestointi)
 1. [Metatietojen muokkaus](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-editointi)
 1. [Metatietojen julkaisu](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Tallennetun-metatiedon-julkaisu)
