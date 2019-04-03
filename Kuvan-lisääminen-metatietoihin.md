@@ -1,5 +1,11 @@
 Kirjaudu Paikkatietohakemistoon ja luo uusi tietue/valitse aiemmin luomasi metatieto ja siirry editointitilaan. Editointitilassa valitse oikealla yläreunassa `Liittyvät resurssit` > `Lisää` > `Linkki online-lähteeseen`
 
+![](https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/linkkiOnlineLahteeseen.png)
+
+Avautuvassa ikkunassa valitse `Lisää näytekuva`.
+
+![](https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/lisaaNaytekuva.png)
+
 Lisää kuva joko linkittämällä (esim. WMS-palvelusta) tai lataamalla tiedosto oikealla puolella olevaan metatietotiedostopankkiin. 
 
 ## Kuvan lisääminen tietostolatauksen kautta
