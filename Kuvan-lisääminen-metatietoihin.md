@@ -1,0 +1,9 @@
+Kirjaudu Paikkatietohakemistoon ja luo uusi tietue/valitse aiemmin luomasi metatieto ja siirry editointitilaan. Editointitilassa valitse oikealla yläreunassa `Liittyvät resurssit` > `Lisää` > `Linkki online-lähteeseen`
+
+Lisää kuva joko linkittämällä (esim. WMS-palvelusta) tai lataamalla tiedosto oikealla puolella olevaan metatietotiedostopankkiin. 
+
+## Kuvan lisääminen tietostolatauksen kautta
+ 
+`Klikkaa kuvalinkkiä` joka ilmestyy tiedostopankkiin, jolloin esikatselu kuvasta ilmestyy ja lisäkenttiä vasempaan reunaan. Paina lopuksi `lisää online-lähde` -nappia. 
+
+Nyt kuvan pitäisi ilmestyä näkyviin oikeaan yläreunaan Liittyvät resurssit -osion alle. Lopuksi `tallenna muutokset` metatietoihin. 
