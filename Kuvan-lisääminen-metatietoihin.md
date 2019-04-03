@@ -10,6 +10,8 @@ Lisää kuva joko linkittämällä (esim. WMS-palvelusta) tai lataamalla tiedost
 
 ## Kuvan lisääminen tietostolatauksen kautta
  
-`Klikkaa kuvalinkkiä` joka ilmestyy tiedostopankkiin, jolloin esikatselu kuvasta ilmestyy ja lisäkenttiä vasempaan reunaan. Paina lopuksi `lisää online-lähde` -nappia. 
+Lataa kuva tietokoneelta painamalla `valitse tai pudota resurssi tähän`-painiketta. Kuvan latauduttua klikkaa tiedostopankkiin ilmestyvää `tiedoston nimeä`, jolloin esikatselu kuvasta ilmestyy ja lisäkenttiä vasempaan reunaan. Paina lopuksi `lisää online-lähde` -nappia. 
+
+![](https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/kuvaLatautunutTiedostopankkiin.PNG)
 
 Nyt kuvan pitäisi ilmestyä näkyviin oikeaan yläreunaan Liittyvät resurssit -osion alle. Lopuksi `tallenna muutokset` metatietoihin. 
