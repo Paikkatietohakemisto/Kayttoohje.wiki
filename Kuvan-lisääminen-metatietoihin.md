@@ -10,7 +10,7 @@ Lisää kuva joko linkittämällä (esim. WMS-palvelusta) tai lataamalla tiedost
 
 ## Kuvan lisääminen tietostolatauksen kautta
  
-Lataa kuva tietokoneelta painamalla `valitse tai pudota resurssi tähän`-painiketta. Kuvan latauduttua klikkaa tiedostopankkiin ilmestyvää `tiedoston nimeä`, jolloin esikatselu kuvasta ilmestyy ja lisäkenttiä vasempaan reunaan. Paina lopuksi `lisää online-lähde` -nappia. 
+Lataa kuva tietokoneelta painamalla `valitse tai pudota resurssi tähän`-painiketta. Kuvan latauduttua klikkaa tiedostopankkiin ilmestyvää tiedoston nimeä, jolloin esikatselu kuvasta ilmestyy ja lisäkenttiä vasempaan reunaan. Lisää halutessasi kuvalle kuvaus ja paina lopuksi `lisää online-lähde` -nappia. 
 
 ![](https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/kuvaLatautunutTiedostopankkiin.PNG)
 
