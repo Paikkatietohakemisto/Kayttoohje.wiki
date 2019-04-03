@@ -6,7 +6,7 @@ Avautuvassa ikkunassa valitse `Lisää näytekuva`.
 
 ![](https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/lisaaNaytekuva.png)
 
-Lisää kuva joko linkittämällä (esim. WMS-palvelusta) tai lataamalla tiedosto oikealla puolella olevaan metatietotiedostopankkiin. 
+Voi lisätä kuvan joko lataamalla tiedoston oikealla puolella olevaan metatietotiedostopankkiin tai linkittämällä kuvan verkkosivulta. 
 
 ## Kuvan lisääminen tietostolatauksen kautta
  
