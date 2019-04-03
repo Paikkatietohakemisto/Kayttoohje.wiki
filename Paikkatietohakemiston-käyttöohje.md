@@ -39,5 +39,4 @@ Ota yhteyttä metatieto[at]nls.fi
 Tulossa olevia ohjeita:
 
 - OpenSearch
-- Metatietodokumentin monistus ja mallidokumentin tallenn
-- Kuvan lisääminen us
+- Metatietodokumentin monistus ja mallidokumentin tallennus
