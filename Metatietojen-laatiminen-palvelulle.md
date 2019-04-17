@@ -84,7 +84,18 @@ Valitse palvelun tyyppi oikeanpuoleisesta pudotusvalikosta.
 
 
 ***  
+**Liitännäisresurssi (operatesOn)** (Pakollinen kenttä)
 
+Lisää linkki kunkin palvelusta saatavilla olevan aineiston metatietoihin. 
+
+Esimerkki:
+http://www.paikkatietohakemisto.fi/geonetwork/srv/en/csw?service=CSW&Request=GetRecordById&version=2.0.2&outputSchema=http://www.isotc211.org/2005/gmd&elementSetName=full&id=704a1a62-1072-4a10-9ab2-70faf230cb6d 
+
+Esimerkki 2: http://www.paikkatiedot.fi/so/1000018
+
+Jos palvelussa on useita aineistoja, lisää kullekin oma linkkinsä. 
+
+***
 **Avainsanat**  (Pakollinen kenttä)  
 
 Valitse palvelua kuvailevat avainsanat. Yhden avainsanan on oltava [paikkatietopalvelun luokka](http://www.paikkatietoikkuna.fi/documents/108478/f01db7b1-8669-4836-9474-7c79fb3f779f).  
