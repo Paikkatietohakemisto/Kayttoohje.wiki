@@ -109,13 +109,30 @@ Jos haluat, että metatietosi harvestoituu eli välittyy automaattisesti Avoinda
 
 ***
 
+**Muut avainsanat | Alueellinen laajuus -asiasanasto**
+
+INSPIRE-aineistojen metatiedoissa tulee antaa aineiston alueellista laajuutta kuvaava avainsana Alueellinen laajuus -asiasanastosta. Koko maan kattaville aineistoille tulee valita "Kansallinen" ja pienemmän alueen (kuten esim. kunnan tai maakunnan) kattaville "Alueellinen". Lisätäksesi tai muokataksesi Alueellinen laajuus -asiasanoja toimi seuraavasti:
+1. Paina kohdasta Muut avainsanat "tai valitse tesauruksesta" -painiketta ja valitse "Alueellinen laajuus"
+1. Paina "Alueellinen laajuus" -asiasanavalitsimen rataskuvaketta ja valitse avautuvasta valikosta "ankkuri"
+1. Lisää haluamasi Alueellinen laajuus -asiasanat (Kansallinen tai Alueellinen) valitsimella ja tallenna dokumentti
+
+***
+
 **Muut avainsanat | INSPIRE Priority Datasets -asiasanasto**
 
 Jos kuvailemasi aineisto kuuluu EUn ympäristöraportoinnin piiriin, tulee metatiedoissa antaa vaaditut avainsanat INSPIRE Priority Datasets -asiasanastosta. Lisätäksesi tai muokataksesi Priority Datasets -asiasanoja toimi seuraavasti:
-1. Vaihda editorin oikean yläkulman silmäkuvakkeesta "Kaikki JHS158/ISO19139 -elementit" -näkymään 
-1. Rullaa alaspäin ja "tai valitse tesauruksesta" -painikkeella valitse "INSPIRE priority data set"
+1. Paina kohdasta Muut avainsanat "tai valitse tesauruksesta" -painiketta ja valitse "INSPIRE priority data set"
 1. Paina "INSPIRE priority data set" -asiasanavalitsimen rataskuvaketta ja valitse avautuvasta valikosta "ankkuri"
 1. Lisää haluamasi INSPIRE Priority Dataset -asiasanat valitsimella ja tallenna dokumentti
+
+***
+
+**Muut avainsanat | Hallinnolliset yksiköt -asiasanasto**
+
+Jos haluat kuvata aineiston kattavuutta tarkemmin avainsanalla (esim. kunnan tai maakunnan nimi) ja hyödyntää avainsanaa Sijaintia rajaava suorakaide -tiedon määrittelyssä, voit lisätä metatietoihin yhden tai useampia asiasanoja Hallinnolliset yksiköt -asiasanastosta. Lisätäksesi tai muokataksesi Hallinnolliset yksiköt -asiasanoja toimi seuraavasti:
+1. Paina kohdasta Muut avainsanat "tai valitse tesauruksesta" -painiketta ja valitse "Hallinnolliset yksiköt"
+1. Lisää haluamasi Hallinnolliset yksiköt -asiasanat valitsimella ja tallenna dokumentti
+1. Jos haluat muodostaa Sijaintia rajaava suorakaide -elementin sisällön valitsemiesi avainsanojen mukaisesti, paina "Tuo kattavuus avainsanoista". Rullaa näkymää vähän alaspäin, niin näet muodostetut suorakaiteet "Sijaintia rajaava suorakaide" -elementeissä.
 
 ### Maantieteellinen kattavuus  
 
