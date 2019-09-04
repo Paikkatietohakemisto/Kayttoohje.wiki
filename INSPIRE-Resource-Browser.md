@@ -28,4 +28,4 @@ Kun olet valmis siirtymään metatiedon korjaukseen Paikkatietohakemistossa, kel
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/ResourceBrowser_metatietolinkki.PNG?raw=true"> <br>
 
 
-Kun olet tehnyt korjaukset Paikkatietohakemistossa, voit käydä validoimassa metatiedon Paikkatietoalustan [metatietovalidaattorilla](http://www.paikkatietoalusta.fi/tiedontuottajille/validointipalvelu ). Validoinnin tuloksena saamastasi raportista voit tarkistaa, läpäisikö metatietosi validoinnin, vai vieläkö tarvitaan korjauksia.
+Kun olet tehnyt korjaukset Paikkatietohakemistossa, validointiraportit eivät päivity heti, vaan raportin päivitys edellyttää koko Paikkatietohakemiston sisällön harvestoinnin uudelleen Geoportaaliin. Harvestointi ajetaan säännöllisesti, mutta jos haluat nopeuttaa harvestointia, niin ota yhteyttä INSPIRE-sihteeristöön. Jos haluat heti käydä validoimassa metatiedon, voit tehdä sen Paikkatietoalustan [metatietovalidaattorilla](http://www.paikkatietoalusta.fi/tiedontuottajille/validointipalvelu ). Validoinnin tuloksena saamastasi raportista voit tarkistaa, läpäisikö metatietosi validoinnin, vai vieläkö tarvitaan korjauksia.
