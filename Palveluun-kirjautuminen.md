@@ -13,4 +13,4 @@
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/kirjautuminen.PNG">
 
   
-Seuraavaksi: [[Metatiedon luonti editorilla]]
+Seuraavaksi: [[Metatietojen haku]]
