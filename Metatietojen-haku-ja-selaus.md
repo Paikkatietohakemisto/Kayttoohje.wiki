@@ -20,10 +20,10 @@ Voit suodattaa hakutuoloksia sivun vasemmassa reunassa olevien kategorioiden per
 
 Etusivulta pääset suoraan tarkastelemaan metatietoja myös INSPIRE-teemojen tai muiden valmiiden aiheluokkien (esim. liikenne) mukaan. Luokkaan kuuluvien metatietojen määrä on ilmoitettu numeroin. 
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/selailuryhma_topics.PNG">
-
 Voit myös valita tarkasteluun pelkät aineistot, aineistosarjat tai palvelut klikkaammalla etusivun oikeassa reunassa olevia kuvakkeita tai suodattamalla hakutuloksia resurssin tyypin mukaan hakutulosnäkymässä.
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/Paikkatietohakemisto_selailuryhmat_2020.PNG">
 
 Sivun alareunassa näet Paikkatietohakemistoon viimeksi lisätyt sekä katsoituimmat metatiedot. Klikkaamalla kuvakkeita pääset tarkastelemaan metatietoja tarkemmin.
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/uusimmat.PNG">
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/Paikkatietohakemisto_aineistot_2020.PNG">
