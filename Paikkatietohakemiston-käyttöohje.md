@@ -8,6 +8,8 @@ Paikkatietohakemisto perustuu avoimen lähdekoodin [GeoNetwork-ohjelmistoon](htt
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/etusivu.PNG">  
 
+![Paikkatietohakemiston_etusivu_2020](T:\FGI\FGI-OSASTOT\FGI-PAIKKA\Paikkatietohakemisto_etusivu_2020.PNG)
+
 ***
 
    
