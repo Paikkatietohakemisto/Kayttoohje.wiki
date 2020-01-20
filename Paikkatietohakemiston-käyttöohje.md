@@ -6,7 +6,7 @@
 
 Paikkatietohakemisto perustuu avoimen lähdekoodin [GeoNetwork-ohjelmistoon](https://geonetwork-opensource.org/docs.html). 
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/etusivu.PNG">  
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/Paikkatietohakemisto_etusivu_2020.PNG">  
 
 
 ***
