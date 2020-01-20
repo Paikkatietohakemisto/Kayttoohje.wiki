@@ -1,4 +1,3 @@
-## Metatietojen haku ja selaus
 
 Voit etsiä kaikkia Paikkatietohakemistossa julkaistuja metatietoja palvelun etusivulla olevalla hakutoiminnolla. Voit hakea metatietoja niin aineiston/palvelun kuin sen tuottajan nimellä. 
 
