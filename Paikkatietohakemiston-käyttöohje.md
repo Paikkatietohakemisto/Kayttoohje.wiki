@@ -31,7 +31,7 @@ Paikkatietohakemisto perustuu avoimen lähdekoodin [GeoNetwork-ohjelmistoon](htt
 ***
 
 ### Kysyttävää?  
-Ota yhteyttä [metatieto@maanmittauslaitos.fi] (metatieto@maanmittauslaitos.fi)
+Ota yhteyttä metatieto@maanmittauslaitos.fi
   
 
 ***
