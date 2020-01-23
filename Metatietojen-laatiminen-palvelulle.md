@@ -153,7 +153,10 @@ Täytä tähän metatietojen ylläpidosta vastaavan organisaation nimi, sähköp
 Kirjoita kenttään se kieli, jolla metatiedot on kirjoitettu. Jos kirjoituskieli on suomi, valitse kentän arvoksi `fin`. Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin").  
 
 
+## Metatietojen tallentaminen
 
+Muista laadittuasi metatiedot tallentaa ne klikkaamalla 'Tallenna metatieto' -painiketta. Klikkaammalla alaspäin olevaa nuolta voit myös valita tallentaa pohjan mallidokumenttina. Lisäksi, jos et halua pienestä muutoksesta metatietoon aikaleimaa, niin laita ruksi 'Pieni muutos' -kohtaan. 
 
+![](https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/Paikkatietohakemisto_tallenna_2020.PNG)
 
-
+Palvelu ei tallenna muutoksia automaattisesti. Tehdessäsi muutoksia metatietoon, muista aina tallentaa ne, jotta muutokset säilyvät ja tulevat näkyviin. Huomaa myös, että palvelu katkaisee kirjautumisen, jos et käytä sitä hetkeen. Silloin tallentamatta jääneet muutokset saattavat hävitä.
