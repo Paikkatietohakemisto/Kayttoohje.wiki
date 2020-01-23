@@ -14,11 +14,8 @@
   * Voit suodattaa vaihtoehtoja hakukentän avulla. Esimerkiksi kuntien INSPIRE-aineistojen pohjat löytyvät hakusanalla ``"Kunnan"``
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/pohjan_haku.PNG" width="350">
 
-* Lopuksi paina sivun oikeassa laidassa olevaa``"Luo"``-painiketta
+* Lopuksi paina sivun oikeassa laidassa olevaa``"Luo"``-painiketta. Siirryt täyttämään metatietoja valittuun pohjaan.
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/luo.PNG" width="130">
 
-* Siirryt täyttämään metatietoja valittuun pohjaan. Katso lisäohjeet metatietojen täydentämisestä:
-
-* Aineiston metatiedot
-* Palvelun metatiedot
+* Katso lisäohjeet metatietojen täydentämisestä: [Aineiston metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle) tai [Palvelun metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle)
  
