@@ -63,7 +63,7 @@ Lisää tähän mahdolliset linkit verkkosivuille, joista aineisto on saatavilla
 
 **Yksilöivä resurssitunniste**  (Pakollinen kenttä)  
  
-Täytä tähän aineiston yksilöivä tunnus. Yksilöivä tunnus on 7-numeroinen merkkijono (esimerkiksi "1234567"), jonka saat INSPIRE-sihteeristöltä. Jos sinulla ei vielä ole yksilöivää tunnusta, pyydä tunnus osoitteesta metatieto[at]nls.fi. 
+Täytä tähän aineiston yksilöivä tunnus. Yksilöivä tunnus on 7-numeroinen merkkijono (esimerkiksi "1234567"), jonka saat INSPIRE-sihteeristöltä. Jos sinulla ei vielä ole yksilöivää tunnusta, pyydä tunnus osoitteesta metatieto[at]maanmittauslaitos.fi. 
  
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/Resurssitunniste.PNG">
 
