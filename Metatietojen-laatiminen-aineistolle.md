@@ -232,3 +232,12 @@ Kirjoita kenttään se kieli, jolla metatiedot on kirjoitettu. Jos metatiedot on
 
 * Varmista, että käytössäsi on `Ei-INSPIRE`-avainsana. Voit tarkistaa tämän kohdassa "Avainsanat".
 * Tutustu paikkatiedon metatietoja koskevaan kansalliseen suositukseen ([JHS 158 Paikkatiedon metatiedot](http://www.jhs-suositukset.fi/suomi/jhs158))  
+
+## Metatietojen tallentaminen
+
+* Muista laadittuasi metatiedot tallentaa ne klikkaamalla 'Tallenna metatieto' -painiketta. Klikkaammalla alaspäin olevaa nuolta voit myös valita tallentaa pohjan mallidokumenttina. Lisäksi, jos et halua pienestä muutoksesta metatietoon aikaleimaa, niin laita ruksi 'Pieni muutos' -kohtaan. 
+
+![](https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/Paikkatietohakemisto_tallenna_2020.PNG)
+
+Palvelu ei tallenna muutoksia automaattisesti. Tehdessäsi muutoksia metatietoon, muista aina tallentaa ne, jotta muutokset säilyvät ja tulevat näkyviin. Huomaa myös, että palvelu katkaisee kirjautumisen, jos et käytä sitä hetkeen. Silloin tallentamatta jääneet muutokset saattavat hävitä.
+
