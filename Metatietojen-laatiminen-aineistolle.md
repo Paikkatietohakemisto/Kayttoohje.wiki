@@ -35,7 +35,10 @@ Täytä tähän paikkatietoaineiston nimi, esimerkiksi "Helsingin kaupungin ajan
 
 **Palvelun tiivistelmä**  (Pakollinen kenttä)  
 
-Täytä tähän tiivistelmä aineiston sisällöstä.  
+Täytä tähän tiivistelmä aineiston sisällöstä. Laatimisohjeita:
+* Tiivistelmä on ytimekäs ja kuvaileva tiivistelmä resurssin sisällöstä.
+* Tiivistelmässä voidaan kuvata tärkeimmät yksityiskohdat, kattavuus, tärkeimmät ominaisuustiedot, tietolähteet, lakiviittaukset ja resurssin merkitys.
+* Jos tiivistelmässä on käytetty lyhenteitä, ne on selitettävä. 
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/PalvelunTiivistelma.PNG">
 
