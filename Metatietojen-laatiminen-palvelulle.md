@@ -155,7 +155,7 @@ Kirjoita kenttään se kieli, jolla metatiedot on kirjoitettu. Jos kirjoituskiel
 
 ## Metatietojen tallentaminen
 
-Muista laadittuasi metatiedot tallentaa ne klikkaamalla 'Tallenna metatieto' -painiketta. Klikkaammalla alaspäin olevaa nuolta voit myös valita tallentaa pohjan mallidokumenttina. Lisäksi, jos et halua pienestä muutoksesta metatietoon aikaleimaa, niin laita ruksi 'Pieni muutos' -kohtaan. 
+Muista laadittuasi metatiedot tallentaa ne klikkaamalla `"Tallenna metatieto"` -painiketta. Klikkaammalla alaspäin olevaa nuolta voit myös valita tallentaa pohjan mallidokumenttina. Lisäksi, jos et halua pienestä muutoksesta metatietoon aikaleimaa, niin laita ruksi 'Pieni muutos' -kohtaan. 
 
 ![](https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/Paikkatietohakemisto_tallenna_2020.PNG)
 
