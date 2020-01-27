@@ -27,7 +27,7 @@ Alla on kuvattu kaikki INSPIRE-direktiivin aineistolle/aineistosarjalle edellytt
 
 **Nimi**  (Pakollinen kenttä)  
   
-Täytä tähän paikkatietoaineiston nimi, esimerkiksi "Helsingin kaupungin ajantasa-asemakaava".  
+Täytä tähän paikkatietoaineiston nimi, esimerkiksi "Helsingin kaupungin ajantasa-asemakaava".  Nimi on kirjoitettava samalla kielellä kuin metatietodokumentti.
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/AineistonNimi.PNG">  
 
@@ -35,10 +35,7 @@ Täytä tähän paikkatietoaineiston nimi, esimerkiksi "Helsingin kaupungin ajan
 
 **Palvelun tiivistelmä**  (Pakollinen kenttä)  
 
-Täytä tähän tiivistelmä aineiston sisällöstä. Laatimisohjeita:
-* Tiivistelmä on ytimekäs ja kuvaileva tiivistelmä resurssin sisällöstä.
-* Tiivistelmässä voidaan kuvata tärkeimmät yksityiskohdat, kattavuus, tärkeimmät ominaisuustiedot, tietolähteet, lakiviittaukset ja resurssin merkitys.
-* Jos tiivistelmässä on käytetty lyhenteitä, ne on selitettävä. 
+Täytä tähän ytimekäs ja kuvaileva tiivistelmä aineiston sisällöstä. Tiivistelmässä voidaan kuvata tärkeimmät yksityiskohdat, ominaisuustiedot, kattavuus, tietolähteet, lakiviittaukset ja resurssin merkitys. Jos tiivistelmässä on käytetty lyhenteitä, ne on selitettävä. 
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/PalvelunTiivistelma.PNG">
 
