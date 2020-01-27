@@ -3,6 +3,8 @@
 * Paina sivun oikeasta reunasta ``"Lisää tietue"`` -painiketta
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/uusi_tietue.PNG" width="270">
 
+* Palveluun on myös mahdollista tuoda metatietoja valmiina XML-tiedostona klikkaamassa ``"Tuo tietue"`` -painiketta. Jos tiedoston tuomisessa on ongelmia ole yhteydessä metatieto(at)maanmittauslaitos.fi.
+
 ### Metatietopohjan valinta
 * Valitse ensin vasemmasta valikosta metatietopohjan tyyppi
   * Jos haluat kuvailla aineiston metatietoja, valitse pohjan tyypiksi ``Tietoaineisto``
