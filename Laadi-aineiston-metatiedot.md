@@ -221,3 +221,21 @@ Sääntöjenmukaisuus kertoo, onko aineisto INSPIRE-vaatimusten mukainen. Elemen
 * **Sääntöjenmukaisuude aste**: Valitse sopiva vaihtoehto sen mukaan, onko aineisto sääntöjen mukainen.
 
 Sääntöjenmukaisuus on pakollinen tieto.
+
+***
+
+#### Saatavuusrajoitteet
+Saatavuusrajoitteet kertovat, onko aineisto julkista saatavuutta rajoitettu. 
+
+Klikkaa tekstikenttää ja valitse sopiva vaihtoehto.
+
+####  Käyttörajoitteet
+Käyttörajoitteet kertovat, onko aineiston käyttöä rajoitettu esimerkiksi lisenssiehdoilla tai muilla sopimuksilla.
+
+Klikkaa tekstikenttää ja valitse sopiva vaihtoehto.
+
+Jos et löydä sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-sihteeristöön metatieto@maanmittauslaitos.fi. Voimme lisätä tarvitsemasi lisenssin tai käyttöehdot vaihtoehtoihin, jos ne ovat julkisesti saatavilla verkkosivuilla. 
+
+#### Oletko tallentanut aikaisemmin käytön ja saatavuuden rajoitteita?
+
+Rajoitteet on kirjattu uudella tavalla keväästä 2020 lähtien. Jos metatietodokumenttiin on tätä ennen tallennettu tietoja rajoitteista, katso tästä videosta, miten saat vanhat tiedot rajoitteista talteen ja tiedot tallennettua uusien vaatimusten mukaisesti.
