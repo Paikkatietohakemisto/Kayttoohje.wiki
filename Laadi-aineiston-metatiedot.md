@@ -62,8 +62,26 @@ Tiivistelmä on pakollinen tieto.
 
 #### Resurssin tyyppi
 
-Valitse valikosta sopivin vaihtoehto. Yleensä se on tietoaineisto, joka on valmiiksi valittuna, jos käytät INSPIRE-metatietopohjaa.
+Valitse valikosta sopivin vaihtoehto. Yleensä se on _tietoaineisto_, joka on valmiiksi valittuna, jos käytät INSPIRE-metatietopohjaa.
 
-Valitse tietoaineistosarja, jos laadit metatietoja kokoelmalle aineistoja, joilla on pääosin samat metatiedot. Tällainen kokoelma on esimerkiksi Salamahavainnot.
+Valitse _tietoaineistosarja_, jos laadit metatietoja kokoelmalle aineistoja, joilla on pääosin samat metatiedot. Tällainen kokoelma on esimerkiksi Salamahavainnot.
 
 Resurssin tyyppi on pakollinen tieto. Jos haluat valita aineistolle useamman resurssin tyypin, klikkaa "+ Hierarkiataso"-painiketta.
+
+#### Resurssin osoite 
+
+Kirjoita tähän verkko-osoite, josta käyttäjä voi saada lisätietoa palvelusta tai ladata aineiston itselleen. Osoite voi olla esimerkiksi linkki katselu- tai latauspalveluun, josta aineisto on saatavilla.
+
+Jos haluat valita aineistolle useamman resurssin osoitteen, klikkaa "+ Resurssin osoite"-painiketta.
+
+Resurssin osoite on pakollinen tieto, jos ainestosta on saatavilla verkkosivuilla lisätietoa tai aineisto on saatavilla verkossa toimivasta palvelusta.
+
+#### Yksilöivä resurssitunniste
+
+Kirjoita tähän aineiston yksilöivä tunnus. Tunnus on 7-numeroinen merkkijono (esimerkiksi 1234567). Se on jokaisella aineistolla erilainen.
+
+Saat tunnuksen INSPIRE-sihteeristöltä lähettämällä sähköpostia osoitteeseen metatieto@maanmittauslaitos.fi.
+
+Yksilöivä resurssitunniste on pakollinen tieto.
+
+**Huom!** Yksilöivä resurssitunniste päivittyy automaattisesti tallennettaessa metatiedot muotoon `http://www.paikkatiedot.fi...`. Älä kirjoita osoitetta itse tekstikenttään, vaan ainoastaan 7-numeroinen merkkijono.
