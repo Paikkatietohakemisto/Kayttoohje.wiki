@@ -158,4 +158,9 @@ Jos aineisto kuuluu Euroopan Unionin ympäristöraportoinnin piiriin, sille on v
 Jos aineisto on saatavilla avoimena aineistona, sille on annettava avainsana "avoindata.fi" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatiedot esitetään [avoindata.fi](http://www.avoindata.fi)-palvelussa.
 
 #### Ei-INSPIRE-aineistot
-Jos aineisto ei ole INSPIRE-aineisto, sille on annettava avainsana "Ei-Inspire" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatietoja ei viedä Euroopan Komission [INSPIRE Geoportal](https://inspire-geoportal.ec.europa.eu/) -palveluun. <<linkki>>
+Jos aineisto ei ole INSPIRE-aineisto, sille on annettava avainsana "Ei-Inspire" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatietoja ei viedä Euroopan Komission [INSPIRE Geoportal](https://inspire-geoportal.ec.europa.eu/) -palveluun.
+
+***
+
+### Maantieteellinen kattavuus
+
