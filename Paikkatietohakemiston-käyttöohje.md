@@ -10,7 +10,7 @@ Metatietojen hakuun ja selailuun suosittelemme käyttämään tiedonhakupalveluj
 
 ### Ohjeita metatietojen laatimiseen
 
-INSPIRE-sivut Maanmittauslaitoksen verkkosivuilla (https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire)
+[INSPIRE-sivut Maanmittauslaitoksen verkkosivuilla](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire)
 * [Mitä ovat metatiedot?](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)
 * [Näin laadit metatiedot: metatietojen laatimisen vaiheet lyhyesti](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/metatiedot/nain-laadit-metatiedot)
 
