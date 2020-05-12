@@ -164,3 +164,13 @@ Jos aineisto ei ole INSPIRE-aineisto, sille on annettava avainsana "Ei-Inspire" 
 
 ### Maantieteellinen kattavuus
 
+Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella.
+
+Voit määritellä maantieteellisen kattavuuden kolmella tavalla:
+* Kirjoita koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
+* Klikkaa "Piirrä kattavuus" ja piirrä kartalle minimisuorakaide maantieteellistä kattavuutta vastaavaan kohtaan.
+* Valitse avainsanaksi hallinnollisen yksikön (esimerkiksi kunnan tai maakunnan) nimi, jolloin minimisuorakaide määritellään automaattisesti sen perusteella.
+
+Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen.
+
+Maantieteellinen kattavuus on pakollinen tieto. Voit valita useampia minimisuorakaiteita, klikkaamalla "+ Maantieteellinen kattavuus (minimisuorakaide)"-painiketta.
