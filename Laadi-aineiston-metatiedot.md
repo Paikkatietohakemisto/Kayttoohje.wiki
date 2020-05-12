@@ -3,7 +3,7 @@ Sisällysluettelo
 1. [Luo uusi metatietodokumentti](#luo-uusi-metatietodokumentti)
 1. [Muokkaa olemassaolevaa metatietodokumenttia](#muokkaa-olemassaolevaa-metatietodokumenttia)
 1. [Täytä metatiedot](#tayta-metatiedot)
-**1. [Yksilöiminen](#yksiloiminen)
+   1. [Yksilöiminen](#yksiloiminen)
      [Luokittelu](#luokittelu)
 1. 3.3. [Maantieteellinen kattavuus](#maantieteellinen-kattavuus)
 1. 3.4. [Aikaviite](#aikaviite)
