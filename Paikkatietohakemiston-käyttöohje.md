@@ -13,7 +13,7 @@ Metatietojen hakuun ja selailuun suosittelemme käyttämään tiedonhakupalveluj
 [Metatiedot](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot) Paikkatietojen yhteentoimivuus -sivustolla (Maanmittauslaitoksen verkkosivuilla)
 * Lue myös [Näin laadit metatiedot](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/metatiedot/nain-laadit-metatiedot), jossa kuvataan lyhyesti metatietojen laatimisen vaiheet Paikkatietohakemistossa.
 
-JHS-suositus: "Paikkatiedon metatiedot"
+[JHS-suositus: "Paikkatiedon metatiedot"](http://www.jhs-suositukset.fi/suomi/jhs158)
 
 YouTube-opastusvideot metatietojen laatimiseen:
 * [Selitetty minuutissa: Kuntien aineistojen metatiedot Paikkatietohakemistoon](https://youtu.be/EYKDK7p0EyM)
