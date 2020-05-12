@@ -1,5 +1,4 @@
 Sisällysluettelo
-* [Tiedostotunniste](#tiedostotunniste)
 
 ***
 
@@ -46,3 +45,25 @@ Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu JHS 158 -suosituksen
 #### Tiedostotunniste
 
 Paikkatietohakemisto luo uudelle metatietodokumentille automaattisesti tiedostotunnisteen, joka koostuu numeroista ja kirjaimista.
+
+#### Nimi
+
+Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi "Helsingin kaupungin ajantasa-asemakaava". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja.
+
+Nimi on pakollinen tieto.
+
+#### Tiivistelmä
+
+Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä aineiston sisällöstä. 
+
+Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä.
+
+Tiivistelmä on pakollinen tieto.
+
+#### Resurssin tyyppi
+
+Valitse valikosta sopivin vaihtoehto. Yleensä se on tietoaineisto, joka on valmiiksi valittuna, jos käytät INSPIRE-metatietopohjaa.
+
+Valitse tietoaineistosarja, jos laadit metatietoja kokoelmalle aineistoja, joilla on pääosin samat metatiedot. Tällainen kokoelma on esimerkiksi Salamahavainnot.
+
+Resurssin tyyppi on pakollinen tieto. Jos haluat valita aineistolle useamman resurssin tyypin, klikkaa "+ Hierarkiataso"-painiketta.
