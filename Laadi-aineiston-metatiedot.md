@@ -2,7 +2,7 @@
 
 1. [Luo uusi metatietodokumentti](#luo-uusi-metatietodokumentti)
 1. [Muokkaa olemassaolevaa metatietodokumenttia](#muokkaa-olemassaolevaa-metatietodokumenttia)
-1. [Täytä metatiedot](#tayta-metatiedot)
+1. [Täytä metatiedot](#täytä-metatiedot)
    * [Yksilöiminen](#yksilöiminen)
    * [Luokittelu](#luokittelu)
    * [Avainsanat](#avainsanat)
@@ -28,7 +28,7 @@ Valitse parhaiten aineistoosi sopiva metatietopohja:
 * Maakuntakaavat: Valitse "[Maakunnan] maakuntakaava."
 * Ei INSPIRE-aineistot: Valitse "Ei-INSPIRE-aineistojen metatiedot".
 
-Klikkaa Uusi ja [täytä metatiedot](#tayta-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
+Klikkaa Uusi ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
 
 ***
 
@@ -41,7 +41,7 @@ Valitse listalta metatietodokumentti, jota haluat muokata. Löydät sen käyttä
 * Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia.
 * Haku hakuehdoilla: Valitse vasemmasta sarakkeesta sopivat hakuehdot.
 
-Klikkaa dokumentin nimen oikealla puolella olevaa kynäkuvaketta ja [täytä metatiedot](#tayta-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
+Klikkaa dokumentin nimen oikealla puolella olevaa kynäkuvaketta ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
 
 ***
 
