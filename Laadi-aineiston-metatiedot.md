@@ -66,21 +66,17 @@ Valitse valikosta sopivin vaihtoehto. Yleensä se on _tietoaineisto_, joka on va
 
 Valitse _tietoaineistosarja_, jos laadit metatietoja kokoelmalle aineistoja, joilla on pääosin samat metatiedot. Tällainen kokoelma on esimerkiksi Salamahavainnot.
 
-Resurssin tyyppi on pakollinen tieto. Jos haluat valita aineistolle useamman resurssin tyypin, klikkaa "+ Hierarkiataso"-painiketta.
+Resurssin tyyppi on pakollinen tieto. Voit lisätä useamman tyypin klikkaamalla "+ Hierarkiataso"-painiketta.
 
 #### Resurssin osoite 
 
 Kirjoita tähän verkko-osoite, josta käyttäjä voi saada lisätietoa palvelusta tai ladata aineiston itselleen. Osoite voi olla esimerkiksi linkki katselu- tai latauspalveluun, josta aineisto on saatavilla.
 
-Jos haluat valita aineistolle useamman resurssin osoitteen, klikkaa "+ Resurssin osoite"-painiketta.
-
-Resurssin osoite on pakollinen tieto, jos ainestosta on saatavilla verkkosivuilla lisätietoa tai aineisto on saatavilla verkossa toimivasta palvelusta.
+Resurssin osoite on pakollinen tieto, jos ainestosta on saatavilla verkkosivuilla lisätietoa tai aineisto on saatavilla verkossa toimivasta palvelusta. Voit lisätä useamman osoitteen klikkaamalla "+ Resurssin osoite"-painiketta.
 
 #### Yksilöivä resurssitunniste
 
-Kirjoita tähän aineiston yksilöivä tunnus. Tunnus on 7-numeroinen merkkijono (esimerkiksi 1234567). Se on jokaisella aineistolla erilainen.
-
-Saat tunnuksen INSPIRE-sihteeristöltä lähettämällä sähköpostia osoitteeseen metatieto@maanmittauslaitos.fi.
+Kirjoita tähän aineiston yksilöivä tunnus. Tunnus on 7-numeroinen merkkijono (esimerkiksi 1234567). Se on jokaisella aineistolla erilainen. Saat tunnuksen INSPIRE-sihteeristöltä lähettämällä sähköpostia osoitteeseen metatieto@maanmittauslaitos.fi.
 
 Yksilöivä resurssitunniste on pakollinen tieto.
 
@@ -90,9 +86,24 @@ Yksilöivä resurssitunniste on pakollinen tieto.
 
 Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. Metatietopohjissa on oletusarvoisesti valittuna suomen kieli "Finnish (fin)" (ruotsinkielistä metatietopohjaa lukuunottamatta).
 
-Jos haluat valita toisen kielen, poista valinta ja ala kirjoittaa haluamasi kielen englanninkielistä nimeä. Vaihtoehdot suodattuvat kirjoittamasi tekstin mukaan.
+Jos haluat vaihtaa kieltä, poista valinta ja ala kirjoittaa haluamasi kielen englanninkielistä nimeä. Vaihtoehdot suodattuvat kirjoittamasi tekstin mukaan.
 
 Resurssin kieli on pakollinen tieto, jos aineistossa on tekstisisältöä.
 
 **Huom!** Metatietodokumentin kieli on eri asia kuin resurssin kieli ja sille on oma elementtinsä metatietodokumentin lopussa.
+
+#### Sijainnin esitystapa
+
+Valitse pudotusvalikosta esitystapa, jolla sijainti esitetään aineistossa. Esitystapa voi olla esimerkiksi vektori tai rasteri.
+
+Sijainnin esitystapa on pakollinen tieto, jos aineisto kuuluu INSPIRE-teemaan "Korkeussijainti". Voit lisätä useamman sijainnin esitystavan klikkaamalla "+ Sijainnin esitystapa"-painiketta.
+
+#### Koodaus
+
+Koodaus määrittele, mitä koodaustapaa aineiston toteutuksessa on käytetty. Koodaustavalle määritellään aina formaatti ja versio. Toimi näin:
+1. Klikkaa "+ Koodaus". 
+2. Valitse sopiva formaatti Suositellut arvot -valikosta. 
+3. Kirjoita version nimi tekstikenttään.
+
+Koodaustapa on pakollinen tieto. Voit lisätä yhden tai useamman koodaustavan "+ Koodaus"-painikkeella.
 
