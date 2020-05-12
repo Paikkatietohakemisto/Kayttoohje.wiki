@@ -6,13 +6,13 @@ Metatietojen hakuun ja selailuun suosittelemme käyttämään [tiedonhakupalvelu
    
 ### Tässä ohjeessa
 
-1. Kirjaudu Paikkatietohakemistoon
-2. Hae ja selaa metatietoja
-3. Laadi aineiston metatiedot
-4. Laadi palvelun metatiedot
-5. Lisää toiminnallisuuksia
-6. Tuo metatiedot omalta palvelimeltasi
-7. Validoi metatiedot
+1. [Kirjaudu Paikkatietohakemistoon](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Palveluun-kirjautuminen)
+1. [Hae ja selaa metatietoja](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-haku-ja-selaus)  
+1. [Laadi aineiston metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-aineistolle)  
+1. [Laadi palvelun metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle)  
+1. [Lisää toiminnallisuuksia](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-editointi)
+1. [Tuo metatiedot omalta palvelimeltasi](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-harvestointi)
+1. [Validoi metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-validointi)  
 
 ***
 
