@@ -1,5 +1,19 @@
 Sisällysluettelo
 
+1. [Luo uusi metatietodokumentti](#luo-uusi-metatietodokumentti)
+1. [Muokkaa olemassaolevaa metatietodokumenttia](#muokkaa-olemassaolevaa-metatietodokumenttia)
+1. [Täytä metatiedot](#tayta-metatiedot)
+3.1. [Yksilöiminen](#yksiloiminen)
+3.2. [Luokittelu](#luokittelu)
+3.3. [Maantieteellinen kattavuus](#maantieteellinen-kattavuus)
+3.4. [Aikaviite](#aikaviite)
+3.5. [Laatu](#laatu)
+3.6. [Sääntöjenmukaisuus](#saantojenmukaisuus)
+3.7. [Saatavuus- ja käyttörajoitteet](#saatavuus-ja-kayttorajoitteet)
+3.8. [Vastuuorganisaatio(t)](#vastuuorganisaatio-t)
+3.9. [Metatiedon metatiedot](#metatietojen-metatiedot)
+1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
+
 ***
 
 
@@ -107,3 +121,16 @@ Koodaus määrittele, mitä koodaustapaa aineiston toteutuksessa on käytetty. K
 
 Koodaustapa on pakollinen tieto. Voit lisätä yhden tai useamman koodaustavan "+ Koodaus"-painikkeella.
 
+***
+
+### Luokittelu
+
+#### Aiheluokka
+
+Klikkaa "Hae..." -tekstiä ja valitse avautuvasta pudotusvalikosta aineiston sisältöä parhaiten kuvaava aiheluokka. 
+
+Voit lisätä useamman aiheluokan klikkaamalla "Hae..."-tekstiä ja poistaa jo valitun aiheluokan klikkaamalla ruksia aiheluokan nimen vieressä. 
+
+***
+
+### 
