@@ -1,5 +1,3 @@
-# Tervetuloa Paikkatietohakemiston käyttöohjeen pariin
-
 [Paikkatietohakemisto](http://www.paikkatietohakemisto.fi/) on metatietopalvelu, jossa käyttäjät voivat laatia ja ylläpitää paikkatietoaineistojen ja -palvelujen metatietoja. Tässä käyttöohjeessa opastamme sinua Paikkatietohakemiston käytössä.
 
 Metatietojen hakuun ja selailuun suosittelemme käyttämään tiedonhakupalveluja, kuten Paikkatietoikkunaa.
