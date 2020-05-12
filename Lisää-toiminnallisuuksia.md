@@ -1,13 +1,15 @@
-1. Toimintoja editorin etusivulla
-   * Järjestä metatiedot
-   * Näytä vain itse laatimani metatiedot
-   * Päivitä metatietoja
-   * Näytä tieto validoinnin onnistumisesta
-   * Muut toiminnot metatiedoille
-1. Liitä lisätietoa metatietoihin
-   * Metatiedot usealla kielellä
-   * Näytekuva metatietoihin
-   * Linkki muualle
+## Sisällysluettelo
+
+1. [Toimintoja editorin etusivulla](#toimintoja-editorin-etusivulla)
+   * [Järjestä metatiedot](#järjestä-metatiedot)
+   * [Näytä vain itse laatimani metatiedot](#näytä-vain-itse-laatimani-metatiedot)
+   * [Päivitä metatietoja](#päivitä-metatietoja)
+   * [Näytä tieto validoinnin onnistumisesta](#näytä-tieto-validoinnin-onnistumisesta)
+   * [Muut toiminnot metatiedoille](#muut-toiminnot-metatiedoille)
+1. [Liitä lisätietoa metatietoihin](#liitä-lisätietoja-metatietoihin)
+   * [Metatiedot usealla kielellä](#metatiedot-usealla-kielellä)
+   * [Näytekuva metatietoihin](#näytekuva-metatietoihin)
+   * [Linkki muualle](#linkki-muualle)
 
 ***
 
