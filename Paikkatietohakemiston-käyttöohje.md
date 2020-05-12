@@ -2,11 +2,7 @@
 
 [Paikkatietohakemisto](http://www.paikkatietohakemisto.fi/) on metatietopalvelu, jossa käyttäjät voivat laatia ja ylläpitää paikkatietoaineistojen ja -palvelujen metatietoja. Tässä käyttöohjeessa opastamme sinua Paikkatietohakemiston käytössä.
 
-Metatiedolla tarkoitetaan (paikka)tietoa kuvailevaa tietoa. Metatiedoille on sovittu kansainvälisesti yhtenäinen rakenne, jotta tietoja oli helppoa hakea ja vertailla. Tämä helpottaa paikkatietojen yhteiskäyttöä ja yhteentoimivuutta kansallisesti ja kansainvälisesti. 
-
-Paikkatietohakemistoon tallennetut metatiedot näytetään hakupalvelurajapinnan (CSW) kautta muissa palveluissa, kuten Paikkatietoikkunassa, Paikkatietoalustan Paikkatietohaussa ja Euroopan komission ylläpitämässä INSPIRE Geoportal -palvelussa. Suosittelemme käyttämään ensisijaisesti näitä palveluja metatietojen hakemiseen, ja laatimiseen ja ylläpitoon Paikkatietohakemistoa.
-
-Metatietojen selailemiseen ja hakemiseen et tarvitse käyttäjätunnusta ja salasanaa. Jos haluat laatia ja ylläpitää metatietoja, ota yhteyttä inspire@maanmittauslaitos.fi. Vastaamme mielellämme myös muihin metatietoihin ja Paikkatietohakemistoon liittyviin kysymyksiin. Vastaamme sähköposteihin kahden arkipäivän kuluessa.
+Metatietojen hakuun ja selailuun suosittelemme käyttämään tiedonhakupalveluja, kuten Paikkatietoikkunaa.
 
 ***
    
