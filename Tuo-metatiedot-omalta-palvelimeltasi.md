@@ -21,6 +21,8 @@ Voit myös tuoda metatiedot XML-tiedostona Paikkatietohakemistoon toisesta paikk
 1. Valitse, haluatko ladata tiedoston omalta koneeltasi, hakea sen URL-osoitteesta, kopioida XML-tiedoston tekstikenttään vai siirtää palvelimelta useita XML-tiedostoja kerralla.
 1. Täytä pyydetyt tiedot ja paina "Tuo metatiedot".
 
+XML-tiedostona tuodut metatiedot eivät päivity automaattisesti, joten muistathan päivittää metatiedot myös Paikkatietohakemistoon, jos päivität niitä omalla palvelimellasi.
+
 Kysy tarvittaessa apua sähköpostitse metatieto@maanmittauslaitos.fi.
 
 
