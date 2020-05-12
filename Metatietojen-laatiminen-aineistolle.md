@@ -1,241 +1,305 @@
-Tässä osiossa on ohjeet aineistojen metatietojen laatimiseen. Ohjeet palvelun metatietojen laatimiseen löytyvät erikseen [täältä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle). 
+Luo uusi metatietodokumentti
+Klikkaa Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -valikosta Uusi metatietodokumentti <<tekstimuutos>>.
 
-* [Metatietojen laatiminen INSPIRE-aineistolle](#metatietojen-laatiminen-inspire-aineistolle)
-* [Metatietojen laatiminen muille paikkatietoaineistoille](#metatietojen-laatiminen-muille-aineistoille)
+Valitse parhaiten aineistoosi sopiva metatietopohja:
 
-## Metatietojen laatiminen INSPIRE-aineistolle  
+Valtakunnalliset INSPIRE-aineistot: Valitse "INSPIRE-metatiedot aineistoille" tai "INSPIRE - metadata för geodatamängd".
+Kunnan aineistot: Valitse kunnan metatietopohjista: ajantasa-asemakaava, kantakartta, osoitteet, rakennukset tai yleiskaava. Kuntien metatietopohjien nimet alkavat sanalla <<kunnan>>.
+Maakuntakaavat: Valitse "<<Maakunnan>> maakuntakaava."
+Ei INSPIRE-aineistot: Valitse "Ei-INSPIRE-aineistojen metatiedot".
+Klikkaa Uusi <<tekstimuutos>> ja täytä metatiedot <<ankkuri>>. Lopuksi tallenna ja julkaise <<ankkuri>> metatietodokumentti .
 
-### Uuden dokumentin luominen ja metatietopohjan valinta
-Luo ensin uusi tietue ja valitse käyttötarkoitukseesi sopiva metatietopohja (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)). 
+Muokkaa olemassaolevaa metatietodokumenttia
+Klikkaa Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -valikosta Muokkaa metatietoja<<tekstimuutos>>.
 
-* Kun laadit metatietoja INSPIRE-aineistolle, valitse pohjaksi "INSPIRE-metatiedot aineistolle". 
-* Kuntien ja maakuntien INSPIRE-aineistoille on erikseen omat pohjansa (käytä hakusanaa "kunnan" tai "maakunnan"). 
+Valitse listalta metatietodokumentti, jota haluat muokata. Löydät sen käyttämällä hakutyökaluja:
 
-Valmiit metatietopohjat helpottavat työtäsi, sillä ne sisältävät osan kentistä valmiiksi täytettynä sekä ohjeistusta metatietojen täyttämiseen.   
+Vain itse tallentamasi metatietodokumentit: Klikkaa "Vain omat dokumenttini" vieressä olevaa valintaruutua ja paina suurennuslasia.
+Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia.
+Haku hakuehdoilla: Valitse vasemmasta sarakkeesta sopivat hakuehdot.
+Klikkaa dokumentin nimen oikealla puolella olevaa kynäkuvaketta, täytä metatiedot <<ankkuri>>, tallenna metatietodokumentti <<ankkuri>> ja julkaise se <<ankkuri>>. 
 
-### Ennen kuin aloitat...  
+Täytä metatiedot
+Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava.
 
-Kun olet valinnut pohjan, pääset täyttämään varsinaisia metatietoja. Tutustu ensin kuitenkin seuraaviin ohjeisiin:  
-* [INSPIRE-metatietojen ohjesivut](http://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)  
-* [JHS 158 Paikkatiedon metatiedot (erityisesti Liite 4 - INSPIRE-metatietoprofiili)](http://www.jhs-suositukset.fi/suomi/jhs158)  
+Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu JHS 158 -suosituksen "Paikkatiedon metatiedot" liitteessä 4. Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään muokkausnäkymän oikeasta yläkulmasta:
 
-### INSPIRE-aineiston metatietoelementit 
 
-Alla on kuvattu kaikki INSPIRE-direktiivin aineistolle/aineistosarjalle edellyttämät metatietoelementit ja ohjeet niiden täyttämiseen Paikkatietohakemistossa.   
 
-#### Yksilöiminen
+Huom! Metatiedot eivät tallennu automaattisesti, joten muista tallentaa <<ankkuri>> tekemäsi muutokset lopuksi (ja tasaisin väliajoin) klikkaamalla "Tallenna metatieto" sivun oikeassa yläkulmassa. Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
 
-**Nimi**  (Pakollinen kenttä)  
-  
-Täytä tähän paikkatietoaineiston nimi, esimerkiksi "Helsingin kaupungin ajantasa-asemakaava".  Nimi on kirjoitettava samalla kielellä kuin metatietodokumentti.
+Yksilöiminen
+Tiedostotunniste
+Paikkatietohakemisto luo uudelle metatietodokumentille automaattisesti tiedostotunnisteen, joka koostuu numeroista ja kirjaimista.
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/AineistonNimi.PNG">  
+Nimi
+Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi "Helsingin kaupungin ajantasa-asemakaava". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja.
 
-***
+Nimi on pakollinen tieto.
 
-**Palvelun tiivistelmä**  (Pakollinen kenttä)  
+Tiivistelmä 
+Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä aineiston sisällöstä. Tiivistelmässä voidaan kuvata tärkeimmät yksityiskohdat, kattavuus, tärkeimmät ominaisuustiedot, tietolähteet, lakiviittaukset ja aineiston merkitys. 
 
-Täytä tähän ytimekäs ja kuvaileva tiivistelmä aineiston sisällöstä. Tiivistelmässä voidaan kuvata tärkeimmät yksityiskohdat, ominaisuustiedot, kattavuus, tietolähteet, lakiviittaukset ja resurssin merkitys. Jos tiivistelmässä on käytetty lyhenteitä, ne on selitettävä. 
+Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä.
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/PalvelunTiivistelma.PNG">
+Tiivistelmä on pakollinen tieto.
 
-***
+Tekstimuutos: Palvelun tiivistelmä >> Tiivistelmä
 
-**Resurssin tyyppi**  (Pakollinen kenttä)  
+Resurssin tyyppi
+Valitse valikosta sopivin vaihtoehto. Yleensä se on tietoaineisto, joka on valmiiksi valittuna, jos käytät INSPIRE-metatietopohjaa.
 
-Valitse pudostusvalikosta sopivin vaihtoehto. INSPIRE-aineistolle mahdolliset vaihtoehdot ovat `Tietoaineisto` ja `Tietoaineistosarja`. Merkitse tyypiksi tietoaineistosarja, jos kyseessä on kokoelma paikkatietoaineistoja, joihin liittyy pääosin sama metatietosisältö (esim. salamahavainnot). Muussa tapauksessa valitse tyypiksi tietoaineisto.  
- 
-Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "Tietoaineisto").
+Valitse tietoaineistosarja, jos laadit metatietoja kokoelmalle aineistoja, joilla on pääosin samat metatiedot. Tällainen kokoelma on esimerkiksi Salamahavainnot.
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/dropdownmenu.PNG">  
+Resurssin tyyppi on pakollinen tieto. Jos haluat valita aineistolle useamman resurssin tyypin, klikkaa "(plus) Hierarkiataso"-painiketta.
 
-***
+Tekstimuutos: Hierarkiataso >> Resurssin tyyppi.
 
-**Resurssin osoite**  (Pakollinen, jos aineistosta on verkossa saatavilla lisätietoja tai sen saatavuuteen liittyviä palveluita)  
+Resurssin osoite 
+Kirjoita tähän verkko-osoite, josta käyttäjä voi saada lisätietoa palvelusta tai ladata aineiston itselleen. Osoite voi olla esimerkiksi linkki katselu- tai latauspalveluun, josta aineisto on saatavilla.
 
-Lisää tähän mahdolliset linkit verkkosivuille, joista aineisto on saatavilla, tai joilta löytyy lisätietoa aineistosta. Näitä ovat esimerkiksi katselu- ja latauspalveluiden osoitteet. Voit lisätä lisää kenttiä alla olevasta `+`-napista.  
+Jos haluat valita aineistolle useamman resurssin osoitteen, klikkaa "(plus) Resurssin osoite"-painiketta.
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/URL_lahde.PNG">
+Resurssin osoite on pakollinen tieto, jos ainestosta on saatavilla verkkosivuilla lisätietoa tai aineisto on saatavilla verkossa toimivasta palvelusta.
 
-***
+Yksilöivä resurssitunniste
+Kirjoita tähän aineiston yksilöivä tunnus. Tunnus on 7-numeroinen merkkijono (esimerkiksi 1234567). Se on jokaisella aineistolla erilainen.
 
-**Yksilöivä resurssitunniste**  (Pakollinen kenttä)  
- 
-Täytä tähän aineiston yksilöivä tunnus. Yksilöivä tunnus on 7-numeroinen merkkijono (esimerkiksi "1234567"), jonka saat INSPIRE-sihteeristöltä. Jos sinulla ei vielä ole yksilöivää tunnusta, pyydä tunnus osoitteesta metatieto[at]maanmittauslaitos.fi. 
- 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/Resurssitunniste.PNG">
+Saat tunnuksen INSPIRE-sihteeristöltä lähettämällä sähköpostia osoitteeseen metatieto@maanmittauslaitos.fi.
 
-***
+Yksilöivä resurssitunniste on pakollinen tieto.
 
-**Resurssin kieli**  (Pakollinen kenttä, jos aineistossa on tekstisisältöä)  
+Huom! Yksilöivä resurssitunniste päivittyy automaattisesti tallennettaessa metatiedot muotoon "http://www.paikkatiedot.fi...". Älä kirjoita osoitetta itse tekstikenttään, vaan ainoastaan 7-numeroinen merkkijono.
 
-Jos aineisto sisältää tekstiä, valitse valikosta kieli, jolla aineiston tekstisisältö on kirjoitettu. Klikkaamalla kieltä, täyttyy kenttään kieltä vastaava kolmikirjaiminen koodi. Kielet löytyvät niiden englanninkielisillä nimillä.  
-  
-Jos aineiston sisältö on kirjoitettu suomeksi, valitse kentän arvoksi "fin". Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin"). 
+Resurssin kieli 
+Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. 
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/kieli.PNG"> 
+INSPIRE-metatietopohjassa on oletusarvoisesti valittuna suomen kieli "Finnish (fin)".
 
-HUOM! Huomaathan, että metatiedon kieltä varten on erikseen oma metatietoelementtinsä dokumentin lopussa. 
+Jos haluat valita toisen kielen, poista valinta ja ala kirjoittaa haluamasi kielen englanninkielistä nimeä. Vaihtoehdot suodattuvat valikossa kirjoittamasi tekstin mukaan.
 
-***
+Resurssin kieli on pakollinen tieto, jos aineistossa on tekstisisältöä.
 
-**Projektio**  (Pakollinen kenttä)  
+Huom! Metatietodokumentin kieli on eri asia kuin resurssin kieli ja sille on oma elementtinsä metatietodokumentin lopussa.
 
-Valitse pudotusvalikosta projektio.  
+>> Miten voi valita useita kieliä samalle aineistolle? Jos on mahdollista helposti, niin lisätään.
 
-***
+Sijainnin esitystapa
+Valitse pudotusvalikosta esitystapa, jolla sijainti esitetään aineistossa. Esitystapa voi olla esimerkiksi vektori tai rasteri.
 
-**Aineistojen ja palvelujen luokittelu**  (Pakollinen kenttä)  
+Jos haluat valita aineistolle useamman koodaustavan, klikkaa "(plus) Sijainnin esitystapa"-painiketta.
 
-Valitse pudotusvalikosta aineiston sisältöä parhaiten kuvaileva aiheluokka.
+Sijainnin esitystapa on pakollinen tieto, jos aineisto kuuluu INSPIRE-teemaan "Korkeussijainti."
 
-***
- 
-**Avainsana | GEMET-INSPIRE Themes** (Pakollinen kenttä) 
-  
-Klikkaa hakukenttää ja lisää pudotusvalikosta avainsanaksi [INSPIRE-teema(t)](http://inspire.ec.europa.eu/theme), johon aineisto kuuluu. 
+Koodaus
+<tekstimuutos> Koodaus → Koodaustapa (jotta vastaava kuin JHS 158:ssa)
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/avainsanatINSPIREteema.PNG">  
+Koodaustapa määrittele, mitä koodaustapaa aineiston toteutuksessa on käytetty. Koodaustavalle määritellään aina formaatti ja versio. 
 
-***
-  
-**Muut avainsanat | Paikkatietohakemiston asiasanasto** 
+Klikkaa "(plus) Koodaus", jolloin lomakkeelle tulee valittavaksi koodaustavan tiedot.
 
-Jos haluat, että metatietosi harvestoituu eli välittyy automaattisesti Avoindata.fi-palveluun, klikkaa hakukenttää, ja lisää avautuvasta pudotusvalikosta avainsanaksi `avoindata.fi`. Aineistolle voi ja kannattaa lisätä useita avainsanoja. Niiden avulla parannat esimerkiksi metatiedon löydettävyyttä.  
+Valitse sopiva formaatti pudotusvalikosta "Suositellut arvot", esimerkiksi ". Jos pudotusvalikosta ei löydy sopivaa vaihtoehtoa, voit kirjoittaa myös oman formaatin.
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/avoindatafi.PNG">
+Kirjoita vapaana tekstinä, mitä formaatin versiota aineiston toteutuksessa on käytetty, esimerkiksi "Versio 3.0".
 
-***
+Jos haluat valita aineistolle useamman koodaustavan, klikkaa "(plus) Koodaustapa"-painiketta.
 
-**Muut avainsanat | Alueellinen laajuus -asiasanasto**
+Koodaustapa on pakollinen tieto.
 
-INSPIRE-aineistojen metatiedoissa tulee antaa aineiston alueellista laajuutta kuvaava avainsana Alueellinen laajuus -asiasanastosta. Koko maan kattaville aineistoille tulee valita "Kansallinen" ja pienemmän alueen (kuten esim. kunnan tai maakunnan) kattaville "Alueellinen". Lisätäksesi tai muokataksesi Alueellinen laajuus -asiasanoja toimi seuraavasti:
-1. Paina kohdasta Muut avainsanat "tai valitse tesauruksesta" -painiketta ja valitse "Alueellinen laajuus"
-1. Paina "Alueellinen laajuus" -asiasanavalitsimen rataskuvaketta ja valitse avautuvasta valikosta "ankkuri"
-1. Lisää haluamasi Alueellinen laajuus -asiasanat (Kansallinen tai Alueellinen) valitsimella ja tallenna dokumentti
+Projektio vai Vertausjärjestelmä vai Koordinaattijärjestelmä
+Projektio: tekstikenttä
 
-***
+Vertausjärjestelmä: pudotusvalikko "Koordinaattijärjestelmä"
 
-**Muut avainsanat | INSPIRE Priority Datasets -asiasanasto**
+1) 
 
-Jos kuvailemasi aineisto kuuluu EUn ympäristöraportoinnin piiriin, tulee metatiedoissa antaa vaaditut avainsanat INSPIRE Priority Datasets -asiasanastosta. Lisätäksesi tai muokataksesi Priority Datasets -asiasanoja toimi seuraavasti:
-1. Paina kohdasta Muut avainsanat "tai valitse tesauruksesta" -painiketta ja valitse "INSPIRE priority data set"
-1. Paina "INSPIRE priority data set" -asiasanavalitsimen rataskuvaketta ja valitse avautuvasta valikosta "ankkuri"
-1. Lisää haluamasi INSPIRE Priority Dataset -asiasanat valitsimella ja tallenna dokumentti
+Kun valitsee koordinaattijärjestelmän → linkki valittuun koordinaattijärjestelmään tulee projektiokohtaan ja vertausjärjestelmä-teksti katoaa kokonaan
 
-***
 
-**Muut avainsanat | Hallinnolliset yksiköt -asiasanasto**
 
-Jos haluat kuvata aineiston kattavuutta tarkemmin avainsanalla (esim. kunnan tai maakunnan nimi) ja hyödyntää avainsanaa Sijaintia rajaava suorakaide -tiedon määrittelyssä, voit lisätä metatietoihin yhden tai useampia asiasanoja Hallinnolliset yksiköt -asiasanastosta. Lisätäksesi tai muokataksesi Hallinnolliset yksiköt -asiasanoja toimi seuraavasti:
-1. Paina kohdasta Muut avainsanat "tai valitse tesauruksesta" -painiketta ja valitse "Hallinnolliset yksiköt"
-1. Lisää haluamasi Hallinnolliset yksiköt -asiasanat valitsimella ja tallenna dokumentti
-1. Jos haluat muodostaa Sijaintia rajaava suorakaide -elementin sisällön valitsemiesi avainsanojen mukaisesti, paina "Tuo kattavuus avainsanoista". Rullaa näkymää vähän alaspäin, niin näet muodostetut suorakaiteet "Sijaintia rajaava suorakaide" -elementeissä.
+2) 
 
-### Maantieteellinen kattavuus  
+Kun valitun projektion poistaa, näkymä palaa alkuperäiseksi.
 
-**Sijaintia rajaava suorakaide** (Pakollinen kenttä)  
+Luokittelu
+Aiheluokka
+Klikkaa "Hae..." -tekstiä ja valitse avautuvasta pudotusvalikosta aineiston sisältöä parhaiten kuvaava aiheluokka.
 
-Merkitse aineiston maantieteellinen kattavuus sitä rajaavalla minimisuorakaiteena, joka muodostuu aineiston länsireunan, itäreunan, eteläreunan ja pohjoisreunan koordinaateista. Ilmoita reunojen koordinaatit WGS 84 -koordinaattijärjestelmässä kahden desimaalin tarkkuudella. Aineistolla voi tarvittaessa olla useampia rajaavia suorakaiteita.  
+Voit poistaa jo valitun aiheluokkaan klikkaamalla ruksia aiheluokan nimen vieressä.
 
-Huomaa, että jos käytät valmista INSPIRE-metatietopohjaa, kattavuus on merkitty valmiiksi kattamaan koko Suomi. Jos aineistosi maantieteellinen kattavuus on koko Suomi, ei sinun tarvitse tehdä muutoksia. Muussa tapauksessa muuta kattavuus. 
+Jos haluat valita aineistolle useamman aiheluokan, klikkaa uudelleen "Hae..."-tekstiä. <tekstimuutos> Haku... → Hae... << Voisiko "(plus) Aiheluokka" -painikkeen piilottaa, koska sillä ei ole merkitystä?
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/BBOX.PNG">  
+<tekstimuutos> Aineistojen ja palvelujen luokkittelu → Luokittelu
 
-### Aikaviite  
+Avainsanat
+Avainsanat on tallennettu eri asiasanastoihin. Jos kyseinen asiasanasto ei ole näkyvissä, valitse asiasanasto "Lisää avainsana asiasanastosta" -pudotusvalikosta, minkä jälkeen voit valita avainsanan asiasanastosta. Klikkaa kyseisen asiasanaston kohdalla "Hae..." -tekstiä ja valitse avautuvasta pudotusvalikosta sopiva avainsana. Voit valita useamman avainsanan samasta asiasanastosta kliikkaamalla uudelleen Hae... -tekstiä.
 
-**Päiväys**  (Pakollinen kenttä)  
-	
-Merkitse tähän vähintään yksi seuraavista aikaviitteistä: aineiston `julkaisupäivä`, `viimeisin päivitysajankohta` tai `luontiajankohta`. Valitse sopiva vaihtoehto pudotusvalikosta ja merkitse päiväys viereiseen kenttään. Ilmoita päivämäärä muodossa yyyy-mm-dd, missä yyyy = vuosi, mm = kuukausi ja dd = päivä. Voit lisätä useamman aikaviitteen painamalla Päiväys-kentän alla olevaa `+`-painiketta. 
+<tekstimuutos> Haku... → Hae... (kaikissa asiasanastoissa)
 
-Aineistolle voidaan lisäksi määritellä ajallinen kattavuus kohdassa `Ajallinen kattavuus`.  
+Alueellinen laajuus
+Aineistolle on annettava avainsanaksi joko "kansallinen" tai "alueellinen". Ne löytyvät Alueellinen laajuus -asiasanastosta.
 
+Jos aineisto kattaa koko Suomen, valitse "kansallinen". Jos aineisto on pienemmältä alueelta (esimerkiksi kunta tai maakunta), valitse "alueellinen".
 
-### Laatu ja käyttökelpoisuus 
+Voit näiden lisäksi käyttää avainsanoja "eurooppalainen", "maailmanlaajuinen" ja "paikallinen" tarvittaessa.
 
-**Historiatieto** (Pakollinen kenttä)  
+Hallinnolliset yksiköt
+Jos haluat kuvata aineiston maantieteellistä kattavuutta tarkemmin avainsanalla, valitse "Hallinnolliset yksiköt" -asiasanastosta esimerkiksi kunnan tai maakunnan nimi.
 
-Kirjoita kenttään vapaamuotoinen kuvaus aineiston luontiprosessista ja laadusta. 
- 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/historiatieto.PNG">  
+Selvitetään: Klikkaa lopuksi "Kattavuus avainsanan perusteella" -painiketta. Tällöin metatietodokumentissa myöhemmin määriteltävä maantieteellinen kattavuus täytetään automaattisesti avainsanan mukaisesti. 
 
-***
+INSPIRE-teema
+Jos aineisto on INSPIRE-aineisto, sille on valittava INSPIRE-teemaa kuvaava avainsana "GEMET - INSPIRE Themes" -asiasanastosta. Avainsanan on vastattava teemaa, johon aineisto kuuluu kansallisessa aineistoluettelossa <<linkki>>.
 
-**Sijaintitiedon erotuskyky**  (Pakollinen jos aineistolle voidaan määritellä mittakaava tai näytetiheys)  
+Ympäristöraportoinnin piiriin kuuluvat aineistot
+Jos aineisto kuuluu Euroopan Unionin ympäristöraportoinnin piiriin, sille on valittava vähintään yksi avainsana INSPIRE Priority Dataset -asiasanastosta.
 
-Ilmoita aineiston sijaintitarkkuus `mittakaava` tai `näytetiheys` kentän avulla, jos sellainen voidaan aineistolle määrittää. Paina `+`-painiketta elementin oikealla puolella avataksesi kenttä tietojen täyttämistä varten. 
+Avoimet aineistot
+Jos aineisto on saatavilla avoimena aineistona, sille on annettava avainsana "avoindata.fi" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatiedot esitetään avoindata.fi-palvelussa. <<linkki>>
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/erotuskyky.PNG">  
-  
-  
-Aineiston mittakaava ilmoitetaan kirjoittamalla kenttään nimittäjän lukema (esim. 1:25000 -> 25000). Voit poimia arvon myös pudotusvalikosta.  
- 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/mittakaava.PNG">  
+Ei-INSPIRE-aineistot
+Jos aineisto ei ole INSPIRE-aineisto, sille on annettava avainsana "Ei-Inspire" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatietoja ei viedä Euroopan Komission INSPIRE Geoportal -palveluun. <<linkki>>
 
-Näytetiheyttä voidaan käyttää esimerkiksi pikselikoon ilmoittamiseen. Merkitse ensimmäiseen kenttään kokonaisluku (esim. 100) ja toiseen kenttään etäisyyden yksikkö (esim. metri). Voit poimia arvon myös pudotusvalikosta.  
+Maantieteellinen kattavuus
+Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella.
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/naytetiheys.PNG"> 
+Voit määritellä maantieteellisen kattavuuden kolmella tavalla:
 
+Kirjoita koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
+Klikkaa "Piirrä kattavuus" ja piirrä kartalle minimisuorakaide maantieteellistä kattavuutta vastaavaan kohtaan.
+Valitse avainsanaksi hallinnollisen yksikön (esimerkiksi kunnan tai maakunnan) nimi, jolloin minimisuorakaide määritellään automaattisesti sen perusteella.
+Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen.
 
-***
+Jos haluat valita aineistolle useampia minimisuorakaiteita, klikkaa "(plus) Maantieteellinen kattavuus (minimisuorakaide)".
 
-**Sääntöjenmukaisuus**  (Pakollinen kenttä)  
+Aikaviite
+Päivämäärä
+Aikaviite on aineiston julkaisupäivä, viimeisin päivitysajankohta tai luontiajankohta.
 
-Ilmoita, onko aineisto INSPIRE-vaatimusten mukainen. Jos aineisto täyttää INSPIRE-vaatimukset, valitse vaihtoehto "yhteentoimiva".  
+Valitse päivämäärälle pudotusvalikosta tyyppi (julkaisu / päivitys / luonti).
+Merkitse päivämäärä viereiseen kenttään tai valitse se kalenterista, joka aukeaa klikkaamalla kentän oikeassa reunassa olevaa nuolta.
+Jos haluat lisätä useamman päivämäärän, klikkaa "(plus) Aikaviite". 
 
+Päivämäärä on pakollinen tieto.
 
-### Käyttörajoitteet   
+Ajallinen kattavuus
+Voi myös määritellä aineistolle ajallisen kattavuuden, joka kertoo, miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä.
 
-**Käyttöehdot** (Pakollinen kenttä)  
+Lisää ajallinen kattavuus klikkaamalla "(plus) Ajallinen kattavuus". Voit lisätä ainoastaan yhden ajallisen kattavuuden.
 
-Ilmoita aineiston saatavuuteen ja käyttöön liittyvät ehdot ja maksut. Jos käytät valmista INSPIRE-metatietopohjaa, kenttään on oletuksena merkitty "Ei rajoituksia".  
+Ajallinen kattavuus ei ole pakollinen tieto.
 
+Laatu
+Historiatieto
+Kirjoita vapaamuotoinen kuvaus aineiston luontiprosessista ja laadusta. Voit kertoa lisäksi muun muassa laadunvarmistuksesta, version virallisuudesta ja aineiston oikeudellisesta merkityksestä.
 
-***
+Jos käytät lyhenteitä, muistathan selittää ne.
 
-**Saatavuuden rajoitteet** (Pakollinen kenttä)    
+Historiatieto on pakollinen tieto.
 
-Ilmoita aineiston julkisen saatavuuden mahdolliset rajoitteet ja turvaluokittelu. Jos käytät valmista INSPIRE-metatietopohjaa, kenttään on oletuksena merkitty "Ei rajoituksia".  
+Sijaintitiedon erotuskyky
+Sijaintitiedon erotuskyky voidaan esittää joko mittakaavan nimittäjänä tai näytetiheytenä. 
 
+Lisää mittakaavan nimittäjä klikkaamalla "(plus) Mittakaavan nimittäjä". Valitse Suositellut arvot -pudotusvalikosta sopiva mittakaava tai kirjoita kenttään mittakaavan nimittäjäluku kokonaislukuna, esimerkiksi "20000".
 
-### Vastuutaho  
-  
-**Resurssin yhteystaho**  (Pakollinen kenttä)
-  
-Täytä tähän aineistosta vastaavan organisaation nimi, sähköpostiosoite ja rooli.  
- 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/resurssinYhteystaho.PNG">  
 
-  
-HUOM! Huomioi, että aineiston metatiedoista vastaavan tahon yhteystiedot täytetään erikseen.  
 
-### Tietoa metatiedosta  
+Lisää näytetiheys klikkaamalla "(plus) Näytetiheys". Valitse Suositellut arvot -pudotusvalikosta sopiva näytetiheys, tai kirjoita ensimmäiseen kenttään arvo kokonaislukuna (esimerkiksi "100") ja toiseen kenttään mittayksikön lyhenne (esimerkiksi "cm").
 
-**Metatiedon yhteystaho** (Pakollinen kenttä)  
 
-Täytä tähän metatietojen ylläpidosta vastaavan organisaation nimi, sähköpostiosoite ja rooli.  
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/metatiedonYhteystaho.PNG">  
+Sijaintitiedon erotuskyky on pakollinen tieto, jos se on määriteltävissä. Voit lisätä aineistolle useamman sijaintitiedon erotuskyvyn.
 
-***
-   
-**Metatiedon kieli**  (Pakollinen kenttä)  
+<<tekstimuutos>> Sijaintitiedon erotuskyky (mittakaava) → Mittakaavan nimittäjä
 
-Kirjoita kenttään se kieli, jolla metatiedot on kirjoitettu. Jos metatiedot on kirjoitettu suomeksi, valitse kentän arvoksi `"fin"`. Jos käytät valmista INSPIRE-metatietopohjaa, on kenttä jo valmiiksi täytetty (oletusarvona "fin").  
- 
-## Metatietojen laatiminen muille aineistoille  
+<<tekstimuutos>> Sijaintitiedon erotuskyky (näytetiheys) → Näytetiheys
 
-* Luo ensin uusi tietue ja valitse käyttötarkoitukseesi sopiva metatietopohja (ks. [ohje täällä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-luonti-editorilla)).
-* Kun laadit metatietoja ei-INSPIRE-aineistolle, valitse pohjaksi "Ei-Inspire-aineiston metatiedot". 
+Sääntöjenmukaisuus
+Sääntöjenmukaisuus kertoo, onko aineisto INSPIRE-vaatimusten mukainen. Elementtiryhmä muodostuu kolmesta elementistä:
 
-* Varmista, että käytössäsi on `Ei-INSPIRE`-avainsana. Voit tarkistaa tämän kohdassa "Avainsanat".
-* Tutustu paikkatiedon metatietoja koskevaan kansalliseen suositukseen ([JHS 158 Paikkatiedon metatiedot](http://www.jhs-suositukset.fi/suomi/jhs158))  
+Otsikko: Kirjoita tähän, minkä tietotuotemäärittelyn vaatimuksiin aineistoa verrataan.
 
-## Metatietojen tallentaminen
+Päivämäärä: Valitse päivämäärä, jolloin tietotuotemäärittely on julkaistu. Tämä on metatietopohjissa valmiina ja sitä ei tarvitse muuttaa.
 
-Muista laadittuasi metatiedot tallentaa ne klikkaamalla `"Tallenna metatieto"` -painiketta. Klikkaammalla alaspäin olevaa nuolta voit myös valita tallentaa pohjan mallidokumenttina. Lisäksi, jos et halua pienestä muutoksesta metatietoon aikaleimaa, niin laita ruksi 'Pieni muutos' -kohtaan. 
+Sääntöjenmukaisuus: Valitse sopiva vaihtoehto sen mukaan, onko aineisto sääntöjen mukainen.
 
-![](https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/Paikkatietohakemisto_tallenna_2020.PNG)
+Sääntöjenmukaisuus on pakollinen tieto.
 
-Palvelu ei tallenna muutoksia automaattisesti. Tehdessäsi muutoksia metatietoon, muista aina tallentaa ne, jotta muutokset säilyvät ja tulevat näkyviin. Huomaa myös, että palvelu katkaisee kirjautumisen, jos et käytä sitä hetkeen. Silloin tallentamatta jääneet muutokset saattavat hävitä.
+<<tekstimuutos>> Sääntöjenmukaisuus: Ei arvioitu / Ei yhteentoimiva / Yhteentoimiva
+
+Saatavuus- ja käyttörajoitteet
+Saatavuusrajoitteet
+Saatavuusrajoitteet kertovat, onko aineisto julkista saatavuutta rajoitettu. 
+
+Klikkaa tekstikenttää ja valitse sopiva vaihtoehto.
+
+Käyttörajoitteet
+Käyttörajoitteet kertovat, onko aineiston käyttöä rajoitettu esimerkiksi lisenssiehdoilla tai muilla sopimuksilla.
+
+Klikkaa tekstikenttää ja valitse sopiva vaihtoehto.
+
+Jos et löydä sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-sihteeristöön metatieto@maanmittauslaitos.fi. Voimme lisätä tarvitsemasi lisenssin tai käyttöehdot vaihtoehtoihin, jos ne ovat julkisesti saatavilla verkkosivuilla. 
+
+Oletko tallentanut aikaisemmin käytön ja saatavuuden rajoitteita?
+Rajoitteet on kirjattu uudella tavalla keväästä 2020 lähtien. Jos metatietodokumenttiin on tätä ennen tallennettu tietoja rajoitteista, katso tästä videosta <<linkki>>, miten saat vanhat tiedot rajoitteista talteen ja tiedot tallennettua uusien vaatimusten mukaisesti.
+
+Vastuuorganisaatio(t)
+Vastuuorganisaatio on aineiston luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
+
+Kerro organisaation nimi, sähköpostiosoite ja rooli.
+
+Sähköpostiosoitteen olisi hyvä olla organisaation yleinen sähköpostiosoite, ei henkilökohtainen osoite. Tällöin sähköpostiosoite toimii edelleen, vaikka organisaatiossa tapahtuisi henkiövaihdoksia.
+
+Vähintään yhden vastuuorganisaation rooli on oltava "haltija".
+
+Vastuuorganisaatio on pakollinen tieto, ja niitä voi olla useampi. Jos haluat lisätä vastuuorganisaation, klikkaa -painiketta.
+
+Huom! Muistathan täyttää myös metatiedosta vastaavan tahon tiedot. 
+
+Metatiedon metatiedot
+Metatiedon metatiedot ovat metatietodokumentista kertovia tietoja, joita ovat metatiedon yhteystahon tiedot, metatiedon päivämäärä ja metatiedon kieli.
+
+Metatiedon metatiedot ovat pakollisia tietoja.
+
+Metatiedon yhteystaho
+Metatiedon yhteystaho on aineiston metatiedoista vastaavan organisaatio.
+
+Kerro organisaation nimi, sähköpostiosoite ja rooli.
+
+Sähköpostiosoitteen olisi hyvä olla organisaation yleinen sähköpostiosoite, ei henkilökohtainen osoite. Tällöin sähköpostiosoite toimii edelleen, vaikka organisaatiossa tapahtuisi henkiövaihdoksia.
+
+Metatiedon yhteystahon rooli on oltava "yhteystaho". Metatietopohjiin tämä on tallennettu automaattisesti.
+
+Huom! Muistathan täyttää myös metatiedosta vastaavan tahon tiedot. 
+
+Metatiedon päivämäärä
+Metatiedon päivämäärä on päivämäärä, jolloin metatietoja on viimeksi päivitetty.
+
+Paikkatietohakemisto päivittää päivämäärän automaattisesti, kun tallennat metatietodokumentin. Valitse tallentaessasi "Pieni muutos", jos et halua muuttaa päivämäärää.
+
+Metatiedon kieli
+Metatiedon kieli on kieli, jolla metatietodokumentti on laadittu.
+
+Jos laadit metatiedot suomeksi, arvo on "fin". Metatietopohjissa kieli on oletusarvoisesti suomi lukuunottamatta ruotsinkielistä metatietopohjaa, jossa kieli on oletusarvoisesti ruotsi ("swe").
+
+Voit myös valita useamman kielen, jos haluat laatia metatiedot monikielisesti (katso ohje <<linkki>>). 
+
+Tallenna ja julkaise metatiedot
+Lopuksi tallenna metatiedot vielä kerran:
+
+Klikkaa sivun oikeassa yläkulmassa:
+
+Tallenna ja sulje: Poistut muokkaustilasta tallennustilan jälkeen.
+Tallenna metatieto: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen.
+Tallenna metatietopohjana <<tekstimuutos>>: Tallena metatietodokumentti metatietopohjaksi, jota voit käyttää pohjana muille metatietodokumenteille.
+Valitse "Pieni muutos", jos kyseessä on pieni muutos metatietoihin ja et halua päivittää Metatiedon päivämäärä <<ankkuri>> -kenttää.
+
+Tallennuksen jälkeen julkaise metatiedot:
+
+Poistu muokkaustilasta klikkaamalla "Tallenna ja sulje".
+Paikkatietohakemistoon aukeaa sivu, jolla on kyseiset metatiedot. Pääset samalla sivulle klikkaamalla metatietodokumentin nimeä metatietolistauksessa hakusivulla tai editorin etusivulla.
+Klikkaa "Hallinnoi metatietoja" <<tekstimuutos>> ja valitse "Julkaise".
+Nyt metatietodokumentti näkyy julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla julkaista muihin tiedonhakupalveluissa <<linkki>>, kuten Paikkatietoikkunassa.
+
+Jos haluat perua metatietodokumentin julkaisun, valitse viimeisessä vaiheessa "Julkaise" sijaan "Peru julkaisu" <<tekstimuutos>>.
 
