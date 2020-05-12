@@ -142,11 +142,7 @@ Klikkaa kyseisen asiasanaston kohdalla "Hae..." -tekstiä ja valitse avautuvasta
 
 #### Alueellinen laajuus
 
-Aineistolle on annettava avainsanaksi joko "kansallinen" tai "alueellinen". Ne löytyvät Alueellinen laajuus -asiasanastosta.
-
-Jos aineisto kattaa koko Suomen, valitse "kansallinen". Jos aineisto on pienemmältä alueelta (esimerkiksi kunta tai maakunta), valitse "alueellinen".
-
-Voit näiden lisäksi käyttää avainsanoja "eurooppalainen", "maailmanlaajuinen" ja "paikallinen" tarvittaessa.
+Aineistolle on annettava avainsanaksi joko "kansallinen" tai "alueellinen". Ne löytyvät Alueellinen laajuus -asiasanastosta. Jos aineisto kattaa koko Suomen, valitse "kansallinen". Jos aineisto on pienemmältä alueelta (esimerkiksi kunta tai maakunta), valitse "alueellinen". Voit näiden lisäksi käyttää avainsanoja "eurooppalainen", "maailmanlaajuinen" ja "paikallinen" tarvittaessa.
 
 #### Hallinnolliset yksiköt
 
