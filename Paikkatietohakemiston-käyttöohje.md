@@ -4,11 +4,11 @@ Metatietojen hakuun ja selailuun suosittelemme käyttämään tiedonhakupalveluj
 
 ***
    
-## Paikkatietohakemiston käyttöohjeen sisältö:
+### Paikkatietohakemiston käyttöohjeen sisältö:
 
 ***
 
-## Ohjeita metatietojen laatimiseen
+### Ohjeita metatietojen laatimiseen
 
 [Metatiedot](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot) Paikkatietojen yhteentoimivuus -sivustolla (Maanmittauslaitoksen verkkosivuilla)
 * Lue myös [Näin laadit metatiedot](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/metatiedot/nain-laadit-metatiedot), jossa kuvataan lyhyesti metatietojen laatimisen vaiheet Paikkatietohakemistossa.
@@ -21,7 +21,7 @@ YouTube-opastusvideot metatietojen laatimiseen:
 
 ***
 
-## Paikkatietohakemiston ylläpito
+### Paikkatietohakemiston ylläpito
 
 INSPIRE-sihteeristö
 Paikkatietokeskus
@@ -33,11 +33,12 @@ Ota yhteyttä. Vastaamme kahden arkipäivän kuluessa.
 
 ***
 
-## Tekniset tiedot
+### Tekniset tiedot
 Paikkatietohakemisto perustuu avoimen lähdekoodin GeoNetwork-ohjelmistoon.
 
 ***
-Tulossa olevia ohjeita:
+
+### Tulossa olevia ohjeita
 
 - OpenSearch
 - Metatietodokumentin monistus ja mallidokumentin tallennus
