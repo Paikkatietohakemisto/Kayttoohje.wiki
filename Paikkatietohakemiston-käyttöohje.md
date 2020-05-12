@@ -6,6 +6,14 @@ Metatietojen hakuun ja selailuun suosittelemme käyttämään [tiedonhakupalvelu
    
 ### Tässä ohjeessa
 
+1. Kirjaudu Paikkatietohakemistoon
+2. Hae ja selaa metatietoja
+3. Laadi aineiston metatiedot
+4. Laadi palvelun metatiedot
+5. Lisää toiminnallisuuksia
+6. Tuo metatiedot omalta palvelimeltasi
+7. Validoi metatiedot
+
 ***
 
 ### Ohjeita metatietojen laatimiseen
