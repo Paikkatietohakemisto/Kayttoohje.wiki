@@ -9,8 +9,8 @@ Sisällysluettelo
    * [Maantieteellinen kattavuus](#maantieteellinen-kattavuus)
    * [Aikaviite](#aikaviite)
    * [Laatu](#laatu)
-   * [Sääntöjenmukaisuus](#saantojenmukaisuus)
-   * [Saatavuus- ja käyttörajoitteet](#saatavuus-ja-kayttorajoitteet)
+   * [Sääntöjenmukaisuus](#sääntojenmukaisuus)
+   * [Saatavuus- ja käyttörajoitteet](#saatavuus-ja-käyttorajoitteet)
    * [Vastuuorganisaatio(t)](#vastuuorganisaatio-t)
    * [Metatiedon metatiedot](#metatietojen-metatiedot)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
@@ -81,13 +81,13 @@ Valitse valikosta sopivin vaihtoehto. Yleensä se on _tietoaineisto_, joka on va
 
 Valitse _tietoaineistosarja_, jos laadit metatietoja kokoelmalle aineistoja, joilla on pääosin samat metatiedot. Tällainen kokoelma on esimerkiksi Salamahavainnot.
 
-Resurssin tyyppi on pakollinen tieto. Voit lisätä useamman tyypin klikkaamalla "+ Hierarkiataso"-painiketta.
+Resurssin tyyppi on pakollinen tieto. Voit lisätä useamman tyypin "+ Hierarkiataso"-painikkeella.
 
 #### Resurssin osoite 
 
 Kirjoita tähän verkko-osoite, josta käyttäjä voi saada lisätietoa palvelusta tai ladata aineiston itselleen. Osoite voi olla esimerkiksi linkki katselu- tai latauspalveluun, josta aineisto on saatavilla.
 
-Resurssin osoite on pakollinen tieto, jos ainestosta on saatavilla verkkosivuilla lisätietoa tai aineisto on saatavilla verkossa toimivasta palvelusta. Voit lisätä useamman osoitteen klikkaamalla "+ Resurssin osoite"-painiketta.
+Resurssin osoite on pakollinen tieto, jos ainestosta on saatavilla verkkosivuilla lisätietoa tai aineisto on saatavilla verkossa toimivasta palvelusta. Voit lisätä useamman osoitteen "+ Resurssin osoite"-painikkeella.
 
 #### Yksilöivä resurssitunniste
 
@@ -111,7 +111,7 @@ Resurssin kieli on pakollinen tieto, jos aineistossa on tekstisisältöä.
 
 Valitse pudotusvalikosta esitystapa, jolla sijainti esitetään aineistossa. Esitystapa voi olla esimerkiksi vektori tai rasteri.
 
-Sijainnin esitystapa on pakollinen tieto, jos aineisto kuuluu INSPIRE-teemaan "Korkeussijainti". Voit lisätä useamman sijainnin esitystavan klikkaamalla "+ Sijainnin esitystapa"-painiketta.
+Sijainnin esitystapa on pakollinen tieto, jos aineisto kuuluu INSPIRE-teemaan "Korkeussijainti". Voit lisätä useamman sijainnin esitystavan "+ Sijainnin esitystapa"-painikkeella.
 
 #### Koodaus
 
@@ -166,11 +166,58 @@ Jos aineisto ei ole INSPIRE-aineisto, sille on annettava avainsana "Ei-Inspire" 
 
 Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella.
 
-Voit määritellä maantieteellisen kattavuuden kolmella tavalla:
+Voit määritellä maantieteellisen kattavuuden usealla tavalla:
 * Kirjoita koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
 * Klikkaa "Piirrä kattavuus" ja piirrä kartalle minimisuorakaide maantieteellistä kattavuutta vastaavaan kohtaan.
 * Valitse avainsanaksi hallinnollisen yksikön (esimerkiksi kunnan tai maakunnan) nimi, jolloin minimisuorakaide määritellään automaattisesti sen perusteella.
 
 Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen.
 
-Maantieteellinen kattavuus on pakollinen tieto. Voit valita useampia minimisuorakaiteita, klikkaamalla "+ Maantieteellinen kattavuus (minimisuorakaide)"-painiketta.
+Maantieteellinen kattavuus on pakollinen tieto. Voit valita useampia minimisuorakaiteita "+ Maantieteellinen kattavuus (minimisuorakaide)"-painikkeella.
+
+***
+
+### Aikaviite
+
+Aikaviite on päivämäärä, joka voi olla aineiston julkaisupäivä, viimeisin päivitysajankohta tai luontiajankohta.
+
+Valitse päivämäärälle pudotusvalikosta tyyppi (julkaisu / päivitys / luonti).
+Merkitse päivämäärä viereiseen kenttään tai valitse se kalenterista, joka aukeaa klikkaamalla kentän oikeassa reunassa olevaa nuolta.
+Jos haluat lisätä useamman päivämäärän, klikkaa "(plus) Aikaviite". 
+
+Päivämäärä on pakollinen tieto. Voit lisätä useamman päivämäärän "+ Aikaviite"-painikkeella.
+
+Päivämäärän lisäksi voit määritellä ajallisen kattavuuden. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden "+ Ajallinen kattavuus"-painikkeella.
+
+***
+
+### Laatu
+
+#### Historiatieto
+
+Kirjoita vapaamuotoinen kuvaus aineiston luontiprosessista ja laadusta. Voit kertoa lisäksi muun muassa laadunvarmistuksesta, version virallisuudesta ja aineiston oikeudellisesta merkityksestä. 
+
+Jos käytät lyhenteitä, muistathan selittää ne.
+
+Historiatieto on pakollinen tieto.
+
+#### Sijaintitiedon erotuskyky
+
+Sijaintitiedon erotuskyky voidaan esittää joko mittakaavan nimittäjänä tai näytetiheytenä. 
+
+Lisää mittakaavan nimittäjä klikkaamalla "+ Mittakaavan nimittäjä". Valitse Suositellut arvot -pudotusvalikosta sopiva mittakaava tai kirjoita kenttään mittakaavan nimittäjäluku kokonaislukuna, esimerkiksi "20000".
+
+Lisää näytetiheys klikkaamalla "+ Näytetiheys". Valitse Suositellut arvot -pudotusvalikosta sopiva näytetiheys, tai kirjoita ensimmäiseen kenttään arvo kokonaislukuna (esimerkiksi "100") ja toiseen kenttään mittayksikön lyhenne (esimerkiksi "cm").
+
+Sijaintitiedon erotuskyky on pakollinen tieto, jos se on määriteltävissä. Voit lisätä aineistolle useamman sijaintitiedon erotuskyvyn.
+
+***
+
+### Sääntöjenmukaisuus 
+
+Sääntöjenmukaisuus kertoo, onko aineisto INSPIRE-vaatimusten mukainen. Elementtiryhmä muodostuu kolmesta elementistä:
+* **Otsikko**: Kirjoita tähän, minkä tietotuotemäärittelyn vaatimuksiin aineistoa verrataan.
+* **Päivämäärä**: Valitse päivämäärä, jolloin tietotuotemäärittely on julkaistu. Tämä on metatietopohjissa valmiina ja sitä ei tarvitse muuttaa.
+* **Sääntöjenmukaisuude aste**: Valitse sopiva vaihtoehto sen mukaan, onko aineisto sääntöjen mukainen.
+
+Sääntöjenmukaisuus on pakollinen tieto.
