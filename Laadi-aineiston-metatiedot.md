@@ -85,3 +85,16 @@ Saat tunnuksen INSPIRE-sihteeristöltä lähettämällä sähköpostia osoittees
 Yksilöivä resurssitunniste on pakollinen tieto.
 
 **Huom!** Yksilöivä resurssitunniste päivittyy automaattisesti tallennettaessa metatiedot muotoon `http://www.paikkatiedot.fi...`. Älä kirjoita osoitetta itse tekstikenttään, vaan ainoastaan 7-numeroinen merkkijono.
+
+#### Resurssin kieli 
+
+Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. 
+
+INSPIRE-metatietopohjassa on oletusarvoisesti valittuna suomen kieli "Finnish (fin)".
+
+Jos haluat valita toisen kielen, poista valinta ja ala kirjoittaa haluamasi kielen englanninkielistä nimeä. Vaihtoehdot suodattuvat kirjoittamasi tekstin mukaan.
+
+Resurssin kieli on pakollinen tieto, jos aineistossa on tekstisisältöä.
+
+**Huom!** Metatietodokumentin kieli on eri asia kuin resurssin kieli ja sille on oma elementtinsä metatietodokumentin lopussa.
+
