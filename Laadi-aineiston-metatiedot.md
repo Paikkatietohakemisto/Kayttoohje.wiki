@@ -10,7 +10,7 @@ Sisällysluettelo
    * [Aikaviite](#aikaviite)
    * [Laatu](#laatu)
    * [Sääntöjenmukaisuus](#sääntojenmukaisuus)
-   * [Saatavuus- ja käyttörajoitteet](#saatavuus-ja-käyttörajoitteet)
+   * [Saatavuus- ja käyttörajoitteet](#saatavuus--ja-käyttörajoitteet)
    * [Vastuuorganisaatio(t)](#vastuuorganisaatio-t)
    * [Metatiedon metatiedot](#metatietojen-metatiedot)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
