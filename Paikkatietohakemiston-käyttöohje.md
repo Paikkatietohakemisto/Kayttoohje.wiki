@@ -34,7 +34,7 @@ Ota yhteyttä. Vastaamme kahden arkipäivän kuluessa.
 ***
 
 ### Tekniset tiedot
-Paikkatietohakemisto perustuu avoimen lähdekoodin GeoNetwork-ohjelmistoon.
+Paikkatietohakemisto perustuu avoimen lähdekoodin [GeoNetwork-ohjelmistoon](https://geonetwork-opensource.org/docs.html).
 
 ***
 
