@@ -88,9 +88,7 @@ Yksilöivä resurssitunniste on pakollinen tieto.
 
 #### Resurssin kieli 
 
-Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. 
-
-INSPIRE-metatietopohjassa on oletusarvoisesti valittuna suomen kieli "Finnish (fin)".
+Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. Metatietopohjissa on oletusarvoisesti valittuna suomen kieli "Finnish (fin)" (ruotsinkielistä metatietopohjaa lukuunottamatta).
 
 Jos haluat valita toisen kielen, poista valinta ja ala kirjoittaa haluamasi kielen englanninkielistä nimeä. Vaihtoehdot suodattuvat kirjoittamasi tekstin mukaan.
 
