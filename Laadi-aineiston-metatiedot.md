@@ -1,3 +1,9 @@
+Sisällysluettelo
+* [Tiedostotunniste](#tiedostotunniste)
+
+***
+
+
 ## Luo uusi metatietodokumentti
 
 Klikkaa Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -valikosta Uusi metatietodokumentti.
@@ -32,3 +38,11 @@ Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu 
 Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu JHS 158 -suosituksen "Paikkatiedon metatiedot" liitteessä 4. Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta.
 
 **Huom!** Metatiedot eivät tallennu automaattisesti, joten muista tallentaa <<ankkuri>> tekemäsi muutokset lopuksi (ja tasaisin väliajoin) klikkaamalla "Tallenna metatieto" sivun oikeassa yläkulmassa. Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
+
+***
+
+### Yksilöiminen
+
+#### Tiedostotunniste
+
+Paikkatietohakemisto luo uudelle metatietodokumentille automaattisesti tiedostotunnisteen, joka koostuu numeroista ja kirjaimista.
