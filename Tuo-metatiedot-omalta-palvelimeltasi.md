@@ -16,27 +16,10 @@ Jos haluat ylläpitää metatietoja organisaatiosi omalla palvelimella, ota yhte
 
 ## Tuo metatiedot XML-tiedostona
 
-Voit myös tuoda metatiedot XML-tiedostona Paikkatietohakemistoon toisesta paikkatietosovelluksesta.
-
-Klikkaa Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -valikosta Tuo metatietoja tai metatietoeditorissa painiketta Tuo metatietoja.
-
-Valitse tapa, jolla haluat tuoda XML-tiedoston:
-* Lataa tiedosto omalta koneeltasi
-* Lataa tiedosto URL-osoitteesta
-* Kopioi XML-tiedosto tekstikenttään
-* Lataa useita XML-tiedostoja palvelimelta
-
-Täytä pyydetyt tekstikentät:
-* Tietueen tyyppi: Valitse tyypiksi metatietodokumentti.
-* Metatiedon sisältö: Jos lataat tiedoston URL-osoitteesta, kirjoita tähän linkki tiedostoon. Jos kopioit tiedoston tekstikenttään, kopioi teksti tähän
-* Resurssitunniste: Jos olet luomassa uutta metatietodokumenttia, valitse "Luo uusi resurssitunniste". Jos olet päivittämässä olemassaolevaa metatietodokumenttia, valitse "Korvaa metatietodokumentti, jolla sama resurssitunniste" . 
-* XSLT-muunnos: Valitse XSLT-muunnos, jolla XML-tiedosto muunnetaan alkuperäisestä muodostaan Paikkatietohakemistossa käytettyyn muotoon.
-* Validoi metatiedot: Valitse tämä metatietodokumentin oikeellisuuden tarkistamiseksi. Näin saat heti tietoa, täyttääkö metatietodokumentti esimerkiksi INSPIRE-direktiivin vaatimukset vai onko siinä jotain korjattavaa.
-* Julkaise metatiedot: Valitse tämä, jotta metatietodokumentti näkyy hakupalveluissa muille käyttäjille. Vaatimus metatietojen laatimisesta täyttyy vasta, kun metatiedot ovat saatavilla julkisesti.
-* Tallenna Paikkatietohakemistoon: Tämä on automaattisesti valittuna, jotta metatietodokumentti tallennetaan Paikkatietohakemistoon.
-* Tiedontuottaja: Tässä on automaattisesti valittuna oma organisaatiosi.
-* Kategoria: Valitse listalta metatietodokumenttia kuvaava kategoria.
-
+Voit myös tuoda metatiedot XML-tiedostona Paikkatietohakemistoon toisesta paikkatietosovelluksesta:
+1. Klikkaa Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -valikosta Tuo metatietoja tai metatietoeditorissa painiketta Tuo metatietoja.
+1. Valitse, haluatko ladata tiedoston omalta koneeltasi, hakea sen URL-osoitteesta, kopioida XML-tiedoston tekstikenttään vai siirtää palvelimelta useita XML-tiedostoja kerralla.
+1. Täytä pyydetyt tiedot ja paina "Tuo metatiedot".
 Kysy tarvittaessa apua sähköpostitse metatieto@maanmittauslaitos.fi.
 
 
