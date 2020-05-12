@@ -11,7 +11,7 @@ Sisällysluettelo
    * [Laatu](#laatu)
    * [Sääntöjenmukaisuus](#sääntojenmukaisuus)
    * [Saatavuus- ja käyttörajoitteet](#saatavuus--ja-käyttörajoitteet)
-   * [Vastuuorganisaatio(t)](#vastuuorganisaatio)
+   * [Vastuuorganisaatio](#vastuuorganisaatio)
    * [Metatiedon metatiedot](#metatietojen-metatiedot)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
 
@@ -244,7 +244,7 @@ Rajoitteet on kirjattu uudella tavalla keväästä 2020 lähtien. Jos metatietod
 
 ***
 
-### Vastuuorganisaatio(t)
+### Vastuuorganisaatio
 
 Vastuuorganisaatio on aineiston luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
 
