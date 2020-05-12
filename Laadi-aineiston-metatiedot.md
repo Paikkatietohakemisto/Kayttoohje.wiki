@@ -241,3 +241,19 @@ Jos et löydä sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-sihteeristöön metati
 #### Oletko tallentanut aikaisemmin käytön ja saatavuuden rajoitteita?
 
 Rajoitteet on kirjattu uudella tavalla keväästä 2020 lähtien. Jos metatietodokumenttiin on tätä ennen tallennettu tietoja rajoitteista, katso tästä videosta, miten saat vanhat tiedot rajoitteista talteen ja tiedot tallennettua uusien vaatimusten mukaisesti.
+
+***
+
+### Vastuuorganisaatio(t)
+
+Vastuuorganisaatio on aineiston luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
+
+Kerro organisaation nimi, sähköpostiosoite ja rooli.
+
+Sähköpostiosoitteen olisi hyvä olla organisaation yleinen sähköpostiosoite, ei henkilökohtainen osoite. Tällöin sähköpostiosoite toimii edelleen, vaikka organisaatiossa tapahtuisi henkiövaihdoksia.
+
+Vähintään yhden vastuuorganisaation rooli on oltava "haltija".
+
+Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation.
+
+Huom! Muistathan täyttää myös metatiedosta vastaavan tahon tiedot. 
