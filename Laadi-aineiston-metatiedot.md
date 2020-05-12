@@ -256,4 +256,34 @@ Vähintään yhden vastuuorganisaation rooli on oltava "haltija".
 
 Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation.
 
-Huom! Muistathan täyttää myös metatiedosta vastaavan tahon tiedot. 
+**Huom!** Muistathan täyttää myös metatiedosta vastaavan tahon tiedot. 
+
+***
+
+### Metatiedon metatiedot
+
+Metatiedon metatiedot ovat metatietodokumentista kertovia tietoja, joita ovat metatiedon yhteystahon tiedot, metatiedon päivämäärä ja metatiedon kieli. Metatiedon metatiedot ovat pakollisia tietoja.
+
+#### Metatiedon yhteystaho
+
+Metatiedon yhteystaho on aineiston metatiedoista vastaavan organisaatio.
+
+Kerro organisaation nimi, sähköpostiosoite ja rooli.
+
+Sähköpostiosoitteen olisi hyvä olla organisaation yleinen sähköpostiosoite, ei henkilökohtainen osoite. Tällöin sähköpostiosoite toimii edelleen, vaikka organisaatiossa tapahtuisi henkiövaihdoksia.
+
+Metatiedon yhteystahon rooli on oltava "yhteystaho". Metatietopohjiin tämä on tallennettu automaattisesti.
+
+**Huom!** Muistathan täyttää myös metatiedosta vastaavan tahon tiedot. 
+
+#### Metatiedon päivämäärä
+Metatiedon päivämäärä on päivämäärä, jolloin metatietoja on viimeksi päivitetty.
+
+Paikkatietohakemisto päivittää päivämäärän automaattisesti, kun tallennat metatietodokumentin. Valitse tallentaessasi "Pieni muutos", jos et halua muuttaa päivämäärää.
+
+#### Metatiedon kieli
+Metatiedon kieli on kieli, jolla metatietodokumentti on laadittu.
+
+Jos laadit metatiedot suomeksi, arvo on "fin". Metatietopohjissa kieli on oletusarvoisesti suomi lukuunottamatta ruotsinkielistä metatietopohjaa, jossa kieli on oletusarvoisesti ruotsi ("swe").
+
+Voit myös valita useamman kielen, jos haluat laatia metatiedot monikielisesti (katso ohje). 
