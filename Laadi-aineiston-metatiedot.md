@@ -156,7 +156,7 @@ Jos haluat kuvata aineiston maantieteellistä kattavuutta tarkemmin avainsanalla
 Jos aineisto on INSPIRE-aineisto, sille on valittava INSPIRE-teemaa kuvaava avainsana "GEMET - INSPIRE Themes" -asiasanastosta. Avainsanan on vastattava teemaa, johon aineisto kuuluu [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo).
 
 #### Ympäristöraportoinnin piiriin kuuluvat aineistot
-Jos aineisto kuuluu Euroopan Unionin ympäristöraportoinnin piiriin, sille on valittava vähintään yksi avainsana [INSPIRE Priority Dataset](http://inspire.ec.europa.eu/metadata-codelist/PriorityDataset/) -asiasanastosta.
+Jos aineisto kuuluu Euroopan Unionin ympäristöraportoinnin piiriin, sille on valittava vähintään yksi avainsana INSPIRE Priority Dataset -asiasanastosta.
 
 #### Avoimet aineistot
 Jos aineisto on saatavilla avoimena aineistona, sille on annettava avainsana "avoindata.fi" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatiedot esitetään [avoindata.fi](http://www.avoindata.fi)-palvelussa.
