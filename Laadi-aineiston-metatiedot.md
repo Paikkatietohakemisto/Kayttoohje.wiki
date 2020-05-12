@@ -5,6 +5,7 @@ Sisällysluettelo
 1. [Täytä metatiedot](#tayta-metatiedot)
    * [Yksilöiminen](#yksilöiminen)
    * [Luokittelu](#luokittelu)
+   * [Avainsanat](#avainsanat)
    * [Maantieteellinen kattavuus](#maantieteellinen-kattavuus)
    * [Aikaviite](#aikaviite)
    * [Laatu](#laatu)
