@@ -8,3 +8,6 @@
 1. [Validoi metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-validointi)  
 8.1. [Resource Browser](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/INSPIRE-Resource-Browser)  
 8.2. [Validoinnin usein kysytyt kysymykset](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoinnin-UKK)
+
+[Ohjeen etusivulle](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Paikkatietohakemiston-k%C3%A4ytt%C3%B6ohje)
+[Paikkatietohakemistoon](http://www.paikkatietohakemisto.fi)
