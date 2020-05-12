@@ -292,13 +292,17 @@ Voit myös valita useamman kielen, jos haluat laatia metatiedot monikielisesti (
 
 ## Tallenna ja julkaise metatiedot
 
-Lopuksi **tallenna metatiedot** vielä kerran:
+### Tallenna metatiedot
+
+Lopuksi tallenna metatiedot vielä kerran:
 
 Klikkaa sivun oikeassa yläkulmassa toista seuraavista painikkeista:
 * Tallenna ja sulje: Poistut muokkaustilasta tallennustilan jälkeen.
 * Tallenna metatieto: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen. Jos et halua muuttaa metatietojen päivitysajankohtaa, valitse "Pieni muutos".
 
-Tallennuksen jälkeen **julkaise metatiedot**:
+### Julkaise metatiedot
+
+Tallennuksen jälkeen julkaise metatiedot:
 1. Poistu muokkaustilasta klikkaamalla "Tallenna ja sulje".
 1. Paikkatietohakemistoon aukeaa sivu, jolla on kyseiset metatiedot. Pääset samalla sivulle klikkaamalla metatietodokumentin nimeä metatietolistauksessa hakusivulla tai editorin etusivulla.
 1. Klikkaa "Hallinnoi metatietoja" ja valitse "Julkaise".
