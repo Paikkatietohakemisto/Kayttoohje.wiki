@@ -22,3 +22,13 @@ Valitse listalta metatietodokumentti, jota haluat muokata. Löydät sen käyttä
 * Haku hakuehdoilla: Valitse vasemmasta sarakkeesta sopivat hakuehdot.
 
 Klikkaa dokumentin nimen oikealla puolella olevaa kynäkuvaketta ja [täytä metatiedot](#tayta-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
+
+***
+
+## Täytä metatiedot
+
+Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava.
+
+Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu JHS 158 -suosituksen "Paikkatiedon metatiedot" liitteessä 4. Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta.
+
+**Huom!** Metatiedot eivät tallennu automaattisesti, joten muista tallentaa <<ankkuri>> tekemäsi muutokset lopuksi (ja tasaisin väliajoin) klikkaamalla "Tallenna metatieto" sivun oikeassa yläkulmassa. Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
