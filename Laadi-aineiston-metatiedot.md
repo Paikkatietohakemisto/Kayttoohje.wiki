@@ -11,7 +11,7 @@ Sisällysluettelo
    * [Laatu](#laatu)
    * [Sääntöjenmukaisuus](#sääntojenmukaisuus)
    * [Saatavuus- ja käyttörajoitteet](#saatavuus--ja-käyttörajoitteet)
-   * [Vastuuorganisaatio(t)](#vastuuorganisaatio(t))
+   * [Vastuuorganisaatio(t)](#vastuuorganisaatio)
    * [Metatiedon metatiedot](#metatietojen-metatiedot)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
 
