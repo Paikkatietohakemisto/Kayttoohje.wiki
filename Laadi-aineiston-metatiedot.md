@@ -133,4 +133,32 @@ Voit lisätä useamman aiheluokan klikkaamalla "Hae..."-tekstiä ja poistaa jo v
 
 ***
 
-### 
+### Avainsanat
+
+Avainsanat on tallennettu eri asiasanastoihin. Jos kyseinen asiasanasto ei ole näkyvissä, valitse asiasanasto "Lisää avainsana asiasanastosta" -pudotusvalikosta, minkä jälkeen voit valita avainsanan asiasanastosta. 
+
+Klikkaa kyseisen asiasanaston kohdalla "Hae..." -tekstiä ja valitse avautuvasta pudotusvalikosta sopiva avainsana. Voit valita useamman avainsanan samasta asiasanastosta kliikkaamalla uudelleen Hae... -tekstiä.
+
+#### Alueellinen laajuus
+
+Aineistolle on annettava avainsanaksi joko "kansallinen" tai "alueellinen". Ne löytyvät Alueellinen laajuus -asiasanastosta.
+
+Jos aineisto kattaa koko Suomen, valitse "kansallinen". Jos aineisto on pienemmältä alueelta (esimerkiksi kunta tai maakunta), valitse "alueellinen".
+
+Voit näiden lisäksi käyttää avainsanoja "eurooppalainen", "maailmanlaajuinen" ja "paikallinen" tarvittaessa.
+
+#### Hallinnolliset yksiköt
+
+Jos haluat kuvata aineiston maantieteellistä kattavuutta tarkemmin avainsanalla, valitse "Hallinnolliset yksiköt" -asiasanastosta esimerkiksi kunnan tai maakunnan nimi.
+
+#### INSPIRE-teema
+Jos aineisto on INSPIRE-aineisto, sille on valittava INSPIRE-teemaa kuvaava avainsana "GEMET - INSPIRE Themes" -asiasanastosta. Avainsanan on vastattava teemaa, johon aineisto kuuluu [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo).
+
+#### Ympäristöraportoinnin piiriin kuuluvat aineistot
+Jos aineisto kuuluu Euroopan Unionin ympäristöraportoinnin piiriin, sille on valittava vähintään yksi avainsana [INSPIRE Priority Dataset](http://inspire.ec.europa.eu/metadata-codelist/PriorityDataset/) -asiasanastosta.
+
+#### Avoimet aineistot
+Jos aineisto on saatavilla avoimena aineistona, sille on annettava avainsana "avoindata.fi" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatiedot esitetään [avoindata.fi](http://www.avoindata.fi)-palvelussa.
+
+#### Ei-INSPIRE-aineistot
+Jos aineisto ei ole INSPIRE-aineisto, sille on annettava avainsana "Ei-Inspire" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatietoja ei viedä Euroopan Komission [INSPIRE Geoportal](https://inspire-geoportal.ec.europa.eu/) -palveluun. <<linkki>>
