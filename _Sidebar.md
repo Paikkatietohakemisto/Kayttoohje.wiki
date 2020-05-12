@@ -1,5 +1,5 @@
 1. [Käyttöohjeen etusivu](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Paikkatietohakemiston-k%C3%A4ytt%C3%B6ohje)
-1. [Kirjaudu palveluun](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Palveluun-kirjautuminen)
+1. [Kirjaudu palveluun](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Kirjaudu-Paikkatietohakemistoon)
 1. [Hae ja selaa metatietoja](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-haku-ja-selaus)  
 1. [Laadi aineiston metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-aineistolle)  
 1. [Laadi palvelun metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle)  
