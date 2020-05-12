@@ -224,6 +224,8 @@ Sääntöjenmukaisuus on pakollinen tieto.
 
 ***
 
+### Saatavuus- ja käyttörajoitteet
+
 #### Saatavuusrajoitteet
 Saatavuusrajoitteet kertovat, onko aineisto julkista saatavuutta rajoitettu. 
 
