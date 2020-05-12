@@ -1,42 +1,48 @@
-### Tervetuloa Paikkatietohakemiston käyttöohjeen pariin
+# Tervetuloa Paikkatietohakemiston käyttöohjeen pariin
 
-[Paikkatietohakemisto](http://www.paikkatietohakemisto.fi/) on Maanmittauslaitoksen ylläpitämä valtakunnallinen metatietopalvelu, jonka avulla käyttäjä voi hakea ja ylläpitää paikkatietoaineistojen sekä -palvelujen metatietoja. Tämän käyttöohjeen lisäksi opastusta Paikkatietohakemiston käyttöön löytyy Youtube-videoista:
+[Paikkatietohakemisto](http://www.paikkatietohakemisto.fi/) on metatietopalvelu, jossa käyttäjät voivat laatia ja ylläpitää paikkatietoaineistojen ja -palvelujen metatietoja. Tässä käyttöohjeessa opastamme sinua Paikkatietohakemiston käytössä.
+
+Metatiedolla tarkoitetaan (paikka)tietoa kuvailevaa tietoa. Metatiedoille on sovittu kansainvälisesti yhtenäinen rakenne, jotta tietoja oli helppoa hakea ja vertailla. Tämä helpottaa paikkatietojen yhteiskäyttöä ja yhteentoimivuutta kansallisesti ja kansainvälisesti. 
+
+Paikkatietohakemistoon tallennetut metatiedot näytetään hakupalvelurajapinnan (CSW) kautta muissa palveluissa, kuten Paikkatietoikkunassa, Paikkatietoalustan Paikkatietohaussa ja Euroopan komission ylläpitämässä INSPIRE Geoportal -palvelussa. Suosittelemme käyttämään ensisijaisesti näitä palveluja metatietojen hakemiseen, ja laatimiseen ja ylläpitoon Paikkatietohakemistoa.
+
+Metatietojen selailemiseen ja hakemiseen et tarvitse käyttäjätunnusta ja salasanaa. Jos haluat laatia ja ylläpitää metatietoja, ota yhteyttä inspire@maanmittauslaitos.fi. Vastaamme mielellämme myös muihin metatietoihin ja Paikkatietohakemistoon liittyviin kysymyksiin. Vastaamme sähköposteihin kahden arkipäivän kuluessa.
+
+***
+   
+## Paikkatietohakemiston käyttöohjeen sisältö:
+
+***
+
+## Ohjeita metatietojen laatimiseen
+
+[Metatiedot](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot) Paikkatietojen yhteentoimivuus -sivustolla (Maanmittauslaitoksen verkkosivuilla)
+* Lue myös [Näin laadit metatiedot](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/metatiedot/nain-laadit-metatiedot), jossa kuvataan lyhyesti metatietojen laatimisen vaiheet Paikkatietohakemistossa.
+
+JHS-suositus: "Paikkatiedon metatiedot"
+
+YouTube-opastusvideot metatietojen laatimiseen:
 * [Selitetty minuutissa: Kuntien aineistojen metatiedot Paikkatietohakemistoon](https://youtu.be/EYKDK7p0EyM)
 * [Näin opit käyttämään Paikkatietohakemistoa 10 minuutissa](https://www.youtube.com/watch?v=0PfwsjCP8EY&t=16s)
 
-Paikkatietohakemisto perustuu avoimen lähdekoodin [GeoNetwork-ohjelmistoon](https://geonetwork-opensource.org/docs.html). 
+***
 
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/Paikkatietohakemisto_etusivu_2020.PNG">  
+## Paikkatietohakemiston ylläpito
 
+INSPIRE-sihteeristö
+Paikkatietokeskus
+Maanmittauslaitos
+inspire@maanmittauslaitos.fi 
+Twitter: [www.twitter.com/geoportal_fi](www.twitter.com/geoportal_fi) 
+
+Ota yhteyttä. Vastaamme kahden arkipäivän kuluessa.
 
 ***
 
-   
-### Paikkatietohakemiston käyttöohjeen sisältö:
-
-1. [[Käyttöohjeen etusivu|Paikkatietohakemiston-käyttöohje]]
-1. [[Paikkatietohakemistoon kirjautuminen|Palveluun-kirjautuminen]] 
-1. [[Metatietojen haku|Paikkatietohakemiston-pikaopas]] 
-1. [[Metatietojen luonti|Metatiedon-luonti-editorilla]]  
-4.1. [[ Aineiston metatiedot|Metatietojen-laatiminen-aineistolle]]  
-4.2. [[ Palvelun metatiedot|Metatietojen-laatiminen-palvelulle]]   
-4.3. [[ Monikieliset metatiedot|Metatietojen-täyttökielen-lisääminen]]  
-4.4. [[ Kuvan lisääminen metatietoihin|Kuvan-lisääminen-metatietoihin]]  
-1. [[Metatietojen harvestointi|Metatietojen-harvestointi]]  
-1. [[Metatietojen muokkaus|Metatiedon-editointi]] 
-1. [[Metatietojen julkaisu|Tallennetun-metatiedon-julkaisu]]
-1. [[Metatietojen validointi|Metatietojen-validointi]]  
-8.1.[[Resource Browser|INSPIRE-Resource-Browser]]  
-8.2.[[Validoinnin usein kysytyt kysymykset|Validoinnin-UKK]]  
+## Tekniset tiedot
+Paikkatietohakemisto perustuu avoimen lähdekoodin GeoNetwork-ohjelmistoon.
 
 ***
-
-### Kysyttävää?  
-Ota yhteyttä metatieto@maanmittauslaitos.fi
-  
-
-***
-
 Tulossa olevia ohjeita:
 
 - OpenSearch
