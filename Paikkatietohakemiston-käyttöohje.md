@@ -4,7 +4,7 @@ Metatietojen hakuun ja selailuun suosittelemme käyttämään tiedonhakupalveluj
 
 ***
    
-### Paikkatietohakemiston käyttöohjeen sisältö:
+### Tässä ohjeessa
 
 ***
 
