@@ -12,7 +12,7 @@ Sisällysluettelo
    * [Sääntöjenmukaisuus](#sääntojenmukaisuus)
    * [Saatavuus- ja käyttörajoitteet](#saatavuus--ja-käyttörajoitteet)
    * [Vastuuorganisaatio](#vastuuorganisaatio)
-   * [Metatiedon metatiedot](#metatietojen-metatiedot)
+   * [Metatiedon metatiedot](#metatiedon-metatiedot)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
 
 ***
