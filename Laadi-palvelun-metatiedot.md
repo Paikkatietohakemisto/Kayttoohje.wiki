@@ -29,6 +29,7 @@ Valitse parhaiten palveluusi sopiva metatietopohja:
 > * Julkinen ja yleishyödyllinen palvelu
 > * Sisältää INSPIRE-aineistoja
 > * Ei ole INSPIRE-rajapintapalvelu
+> 
 > Se voi olla esimerkiksi Helsingin karttapalvelu tai Karttapaikka.
 
 Jos haluat laatia palvelun metatiedot ruotsiksi, valitse "INSPIRE - metadata för geodatatjänster".
