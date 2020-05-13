@@ -6,7 +6,7 @@
 1. [Lisää toiminnallisuuksia](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia)
 1. [Tuo metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Tuo-metatiedot-omalta-palvelimeltasi)
 1. [Validoi metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-validointi)   
-8.2. [Validoinnin usein kysytyt kysymykset](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoinnin-UKK)
+   1. [Validoinnin usein kysytyt kysymykset](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoinnin-UKK)
 
 [Ohjeen etusivulle](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Paikkatietohakemiston-k%C3%A4ytt%C3%B6ohje)
 [Paikkatietohakemistoon](http://www.paikkatietohakemisto.fi)
