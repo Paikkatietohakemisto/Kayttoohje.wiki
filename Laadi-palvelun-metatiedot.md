@@ -102,52 +102,41 @@ Avainsanat on tallennettu eri asiasanastoihin. Jos kyseinen asiasanasto ei ole n
 Paikkatietopalvelujen luokittelu
 Palveluille on valittava paikkatietopalvelun luokka "INSPIRE Service taxonomy"-asiasanastosta. 
 
-Lisäksi palvelulle on kirjattava paikkatietopalvelun luokka "Classification of Spatial Data Services"-asiasanastosta. Valitse asiasana sanastosta (pdf) <<linkki>> ja kirjoita se tekstikenttään.
+Lisäksi palvelulle on kirjattava paikkatietopalvelun luokka "Classification of Spatial Data Services"-asiasanastosta. Valitse asiasana [sanastosta (pdf)](https://www.paikkatietoikkuna.fi/documents/108478/f01db7b1-8669-4836-9474-7c79fb3f779f) ja kirjoita se tekstikenttään.
 
-<< Muokkaa asiasanaston ulkoasua ja tallenna se muualle kuin muinaiseen Paikkatietoikkunaan. >>
+#### Avoimet aineistot
 
-Avoimet aineistot
-Jos aineisto on saatavilla avoimena aineistona, sille on annettava avainsana "avoindata.fi" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatiedot esitetään avoindata.fi-palvelussa. <<linkki>>
+Jos palvelu on avoimesti saatavilla, sille on annettava avainsana "avoindata.fi" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatiedot esitetään [avoindata.fi](http://www.avoindata.fi)-palvelussa.
 
-Ei-INSPIRE-aineistot
-Jos aineisto ei ole INSPIRE-aineisto, sille on annettava avainsana "Ei-Inspire" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatietoja ei viedä Euroopan Komission INSPIRE Geoportal -palveluun. <<linkki>>
+#### Ei-INSPIRE-aineistot
 
-Maantieteellinen kattavuus
+Jos palvelu ei ole INSPIRE-palvelu, , sille on annettava avainsana "Ei-Inspire" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatietoja ei viedä Euroopan Komission [INSPIRE Geoportal](https://inspire-geoportal.ec.europa.eu/) -palveluun.
+
+***
+
+### Maantieteellinen kattavuus
+
 Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella.
 
-Voit määritellä maantieteellisen kattavuuden kolmella tavalla:
+Voit määritellä maantieteellisen kattavuuden usealla tavalla:
+* Kirjoita koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
+* Klikkaa "Piirrä kattavuus" ja piirrä kartalle minimisuorakaide maantieteellistä kattavuutta vastaavaan kohtaan.
+* Valitse avainsanaksi hallinnollisen yksikön (esimerkiksi kunnan tai maakunnan) nimi, jolloin minimisuorakaide määritellään automaattisesti sen perusteella.
 
-Kirjoita koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
-Klikkaa "Piirrä kattavuus" ja piirrä kartalle minimisuorakaide maantieteellistä kattavuutta vastaavaan kohtaan.
-Valitse avainsanaksi hallinnollisen yksikön (esimerkiksi kunnan tai maakunnan) nimi, jolloin minimisuorakaide määritellään automaattisesti sen perusteella.
 Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen.
 
-Jos haluat valita aineistolle useampia minimisuorakaiteita, klikkaa "(plus) Maantieteellinen kattavuus (minimisuorakaide)".
+Maantieteellinen kattavuus on pakollinen tieto, joille voidaan määritellä maantieteellinen kattavuus. Voit valita useampia minimisuorakaiteita "+ Maantieteellinen kattavuus (minimisuorakaide)"-painikkeella.
 
-Maantieteellinen kattavuus on pakollinen tieto palveluille, joille voidaan määritellä maantieteellinen kattavuus.
-
-Uusi kuva, jossa ei näy "Valitse alue".
-
-
-
-
+***
 
 Aikaviite
-Päivämäärä
-Aikaviite on palvelun julkaisupäivä, viimeisin päivitysajankohta tai luontiajankohta.
+Aikaviite on päivämäärä, joka voi olla palvelun julkaisupäivä, viimeisin päivitysajankohta tai luontiajankohta.
 
-Valitse päivämäärälle pudotusvalikosta tyyppi (julkaisu / päivitys / luonti).
-Merkitse päivämäärä viereiseen kenttään tai valitse se kalenterista, joka aukeaa klikkaamalla kentän oikeassa reunassa olevaa nuolta.
-Jos haluat lisätä useamman päivämäärän, klikkaa "(plus) Aikaviite". 
+Valitse päivämäärälle pudotusvalikosta tyyppi (julkaisu / päivitys / luonti). Merkitse päivämäärä viereiseen kenttään tai valitse se kalenterista, joka aukeaa klikkaamalla kentän oikeassa reunassa olevaa nuolta. Jos haluat lisätä useamman päivämäärän, klikkaa "(plus) Aikaviite".
 
-Päivämäärä on pakollinen tieto.
+Päivämäärä on pakollinen tieto. Voit lisätä useamman päivämäärän "+ Aikaviite"-painikkeella.
 
-Ajallinen kattavuus
-Voi myös määritellä palvelulle ajallisen kattavuuden, joka kertoo, miltä ajanjaksolta palvelussa olevat tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä.
-
-Lisää ajallinen kattavuus klikkaamalla "(plus) Ajallinen kattavuus". Voit lisätä ainoastaan yhden ajallisen kattavuuden.
-
-Ajallinen kattavuus ei ole pakollinen tieto.
+Päivämäärän lisäksi voit määritellä ajallisen kattavuuden. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden "+ Ajallinen kattavuus"-painikkeella.
 
 ***
 
