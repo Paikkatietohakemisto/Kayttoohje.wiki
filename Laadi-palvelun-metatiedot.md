@@ -1,105 +1,120 @@
-Luo uusi metatietodokumentti
-Muokkaa olemassaolevaa metatietodokumenttia
-Täytä metatiedot
-Yksilöiminen
-Luokittelu
-Avainsanat
-Maantieteellinen kattavuus
-Aikaviite
-Sääntöjenmukaisuus
-Saatavuus- ja käyttörajoitteet
-Vastuuorganisaatio(t)
-Metatiedon metatiedot
-Tallenna ja julkaise metatiedot
-Luo uusi metatietodokumentti
+## Sisällysluettelo
+
+1. [Luo uusi metatietodokumentti](#luo-uusi-metatietodokumentti)
+1. [Muokkaa olemassaolevaa metatietodokumenttia](#muokkaa-olemassaolevaa-metatietodokumenttia)
+1. [Täytä metatiedot](#täytä-metatiedot)
+   * [Yksilöiminen](#yksilöiminen)
+   * [Luokittelu](#luokittelu)
+   * [Avainsanat](#avainsanat)
+   * [Maantieteellinen kattavuus](#maantieteellinen-kattavuus)
+   * [Aikaviite](#aikaviite)
+   * [Laatu](#laatu)
+   * [Sääntöjenmukaisuus](#sääntojenmukaisuus)
+   * [Saatavuus- ja käyttörajoitteet](#saatavuus--ja-käyttörajoitteet)
+   * [Vastuuorganisaatio](#vastuuorganisaatio)
+   * [Metatiedon metatiedot](#metatiedon-metatiedot)
+1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
+
+***
+
+## Luo uusi metatietodokumentti
+
 Klikkaa Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -valikosta Uusi metatietodokumentti.
 
-Valitse metatietopohjan sen mukaan, minkä tyyppinen palvelu on kyseessä:
-
-INSPIRE-katselupalvelu: Valitse "INSPIRE - metatiedot WMS-palvelulle".
-INSPIRE-latauspalvelu: Valitse "INSPIRE - metatiedot WFS-palvelulle" tai "INSPIRE - metatiedot Atom-syötteelle".
-INSPIRE-paikkatietopalvelu: Valitse "INSPIRE - metatiedot SDS-palvelulle". 
-Mikä on INSPIRE-paikkatietopalvelu?
-
-Julkinen ja yleishyödyllinen palvelu
-Sisältää INSPIRE-aineistoja
-Ei ole INSPIRE-rajapintapalvelu
-INSPIRE-paikkatietopalvelu voi olla esimerkiksi Helsingin karttapalvelu tai Karttapaikka.
+Valitse parhaiten palveluusi sopiva metatietopohja:
+* INSPIRE-katselupalvelu: Valitse "INSPIRE - metatiedot WMS-palvelulle".
+* INSPIRE-latauspalvelu: Valitse "INSPIRE - metatiedot WFS-palvelulle" tai "INSPIRE - metatiedot Atom-syötteelle".
+* INSPIRE-paikkatietopalvelu: Valitse "INSPIRE - metatiedot SDS-palvelulle". 
+> INSPIRE-paikkatietopalvelu täyttää seuraavat ehdot:
+> * Julkinen ja yleishyödyllinen palvelu
+> * Sisältää INSPIRE-aineistoja
+> * Ei ole INSPIRE-rajapintapalvelu
+> Se voi olla esimerkiksi Helsingin karttapalvelu tai Karttapaikka.
 
 Jos halaut laatia palvelun metatiedot ruotsiksi, valitse "INSPIRE - metadata för geodatatjänster".
 
-Klikkaa Uusi ja täytä metatiedot <<ankkuri>>. Lopuksi tallenna ja julkaise <<ankkuri>> metatietodokumentti.
+Klikkaa Uusi ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
 
-Muokkaa olemassaolevaa metatietodokumenttia
+***
+
+## Muokkaa olemassaolevaa metatietodokumenttia
+
 Klikkaa Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -valikosta Muokkaa metatietoja.
 
 Valitse listalta metatietodokumentti, jota haluat muokata. Löydät sen käyttämällä hakutyökaluja:
+* Vain itse tallentamasi metatietodokumentit: Klikkaa "Vain omat dokumenttini" vieressä olevaa valintaruutua ja paina suurennuslasia.
+* Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia.
+* Haku hakuehdoilla: Valitse vasemmasta sarakkeesta sopivat hakuehdot.
 
-Vain itse tallentamasi metatietodokumentit: Klikkaa "Vain omat dokumenttini" vieressä olevaa valintaruutua ja paina suurennuslasia.
-Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia.
-Haku hakuehdoilla: Valitse vasemmasta sarakkeesta sopivat hakuehdot.
-Klikkaa dokumentin nimen oikealla puolella olevaa kynäkuvaketta, täytä metatiedot <<ankkuri>>, tallenna metatietodokumentti <<ankkuri>> ja julkaise se <<ankkuri>>. 
+Klikkaa dokumentin nimen oikealla puolella olevaa kynäkuvaketta ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
 
-Täytä metatiedot
-Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava.
+***
 
-Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu JHS 158 -suosituksen "Paikkatiedon metatiedot" liitteessä 4. Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään muokkausnäkymän oikeasta yläkulmasta:
+## Täytä metatiedot
 
+Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka palveluille on INSPIRE-vaatimusten mukaisesti tallennettava.
 
+Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](http://www.jhs-suositukset.fi/suomi/jhs158) liitteessä 4. Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta.
 
-Huom! Metatiedot eivät tallennu automaattisesti, joten muista tallentaa <<ankkuri>> tekemäsi muutokset lopuksi (ja tasaisin väliajoin) klikkaamalla "Tallenna metatieto" sivun oikeassa yläkulmassa. Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
+**Huom!** Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](#tallenna-ja-julkaise-metatiedot) tekemäsi muutokset lopuksi (ja tasaisin väliajoin). Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
 
-Yksilöiminen
-Tiedostotunniste
+### Yksilöiminen
+
+#### Tiedostotunniste
+
 Paikkatietohakemisto luo uudelle metatietodokumentille automaattisesti tiedostotunnisteen, joka koostuu numeroista ja kirjaimista.
 
-Nimi
+#### Nimi
+
 Kirjoita tähän paikkatietopalvelun nimi. Se voi olla esimerkiksi "Helsingin kaupungin WMS-palvelu". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja.
 
 Nimi on pakollinen tieto.
 
-Tiivistelmä 
+#### Tiivistelmä 
+
 Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä palvelun sisällöstä. Kuvaa myös palvelun erotuskyky eli sijainnillinen yksityiskohtaisuus, jos erotuskykyä on rajoitettu.
 
 Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä.
 
 Tiivistelmä on pakollinen tieto.
 
-Resurssin tyyppi
-Valitse valikosta "palvelu". Jos käytössäsi on metatietopohja, palvelu on valittuna oletusarvoisesti.
+#### Resurssin tyyppi
+
+Valitse valikosta "palvelu". Palvelujen metatietopohjissa "palvelu" on valittuna automaattisesti.
 
 Resurssin tyyppi on pakollinen tieto.
 
-Resurssin osoite 
+#### Resurssin osoite 
+
 Resurssin osoite on linkki palveluun. Kirjoita linkki tekstikenttään.
 
 Jos laadit metatietoja ATOM-syötteelle, valitse Suositellut arvot -valikosta "INSPIRE-ATOM". Muiden palveluiden kohdalla voit jättää tämän tyhjäksi.
 
-Jos haluat lisätä useamman linkin, klikkaa "(plus) Resurssin osoite"-painiketta.
+Resurssin osoite on pakollinen tieto. Voit lisätä useamman linkin "+ Resurssin osoite"-painikkeella.
 
-Resurssin osoite on pakollinen tieto.
-
-Liitännäisresurssi
-Tämä pitäisi siirtää käyttöliittymässä luokittelun alta yksilöimisen alle. Koistinen Kai
+#### Liitännäisresurssi
 
 Liitännäisresurssi on linkki palvelun kautta saatavilla olevan aineiston metatietoihin.
+1. Klikkaa "+ Liitännäisresurssi".
+1. Kirjoita aukenevaan tekstikenttään linkki aineiston metatietoihin. 
 
-Klikkaa "(plus) Liitännäisresurssi". <<tekstimuutos>>
-Kirjoita aukenevaan tekstikenttään linkki aineiston metatietoihin. 
 Voit lisätä linkin yhden tai useamman palvelun metatietoihin.
 
-Liitännäisresurssi  on pakollinen tieto, jos aineistoille on laadittu metatiedot.
+Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedot.
 
-Luokittelu
-Paikkatietopalvelun tyyppi
+### Luokittelu
+
+#### Paikkatietopalvelun tyyppi
+
 Valitse palvelun tyyppi Suositellut arvot -valikosta.
 
 Paikkatietopalvelun tyyppi on pakollinen tieto.
 
-Avainsanat
+### Avainsanat
+
 Avainsanat on tallennettu eri asiasanastoihin. Jos kyseinen asiasanasto ei ole näkyvissä, valitse asiasanasto "Lisää avainsana asiasanastosta" -pudotusvalikosta, minkä jälkeen voit valita avainsanan asiasanastosta. Klikkaa kyseisen asiasanaston kohdalla "Hae..." -tekstiä ja valitse avautuvasta pudotusvalikosta sopiva avainsana. Voit valita useamman avainsanan samasta asiasanastosta kliikkaamalla uudelleen Hae... -tekstiä.
 
-Paikkatietopalvelujen luokittelu
+#### Paikkatietopalvelujen luokittelu
 Palveluille on valittava paikkatietopalvelun luokka "INSPIRE Service taxonomy"-asiasanastosta. 
 
 Lisäksi palvelulle on kirjattava paikkatietopalvelun luokka "Classification of Spatial Data Services"-asiasanastosta. Valitse asiasana [sanastosta (pdf)](https://www.paikkatietoikkuna.fi/documents/108478/f01db7b1-8669-4836-9474-7c79fb3f779f) ja kirjoita se tekstikenttään.
