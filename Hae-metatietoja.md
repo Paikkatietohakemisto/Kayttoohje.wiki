@@ -2,7 +2,7 @@ Metatiedot toimivat hakuehtoina etsittäessä paikkatietoaineistoja ja -palveluj
 
 Voit hakea paikkatietoaineistoja ja -palveluja Paikkatietohakemiston hakusivulla, jonne pääset ylälaidan suurennuslasin kautta. Hakusivulla voit myös selailla metatietoja.
 
-Paikkatietohakemiston pääasiallinen käyttötarkoitus on kuitenkin metatietojen laatiminen. Siksi suosittelemme käyttämään muita tiedonhakupalveluja  <<LINKKI PYK-sivuille>> paikkatietojen hakemiseen.
+Paikkatietohakemiston pääasiallinen käyttötarkoitus on kuitenkin metatietojen laatiminen. Siksi suosittelemme käyttämään muita [tiedonhakupalveluja](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunaa](http://www.paikkatietoikkuna.fi), paikkatietojen hakemiseen.
 
 ### Hae hakusanalla
 Kirjoita etusivulla olevaan hakukenttään sana, jolla haluat hakea. Haku kohdistuu aineiston tai palvelun nimeen, tiivistelmään, avainsanoihin tai organisaation nimeen.
