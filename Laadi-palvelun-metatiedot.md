@@ -149,16 +149,17 @@ Lisää ajallinen kattavuus klikkaamalla "(plus) Ajallinen kattavuus". Voit lis�
 
 Ajallinen kattavuus ei ole pakollinen tieto.
 
-Sääntöjenmukaisuus
-Sääntöjenmukaisuus kertoo, onko palvelu INSPIRE-vaatimusten mukainen. Elementtiryhmä muodostuu kolmesta elementistä:
+***
 
-Otsikko ja päivämäärä: INSPIRE-vaatimukset palvelulle määrittelevän asetuksen otsikko ja päivämäärä. Jos käytät metatietopohjaa, nämä on täydennetty automaattisesti.
+### Sääntöjenmukaisuus
 
-Sääntöjenmukaisuus: Valitse sopiva vaihtoehto sen mukaan, onko aineisto sääntöjen mukainen.
+Sääntöjenmukaisuus kertoo, onko palvelu INSPIRE-vaatimusten mukainen. Elementtiryhmä muodostuu kolmesta elementistä: otsikosta, päivämäärästä ja sääntöjenmukaisuuden asteesta. 
+
+Otsikko on sen Euroopan komission asetuksen, jossa määritellään INSPIRE-vaatimukset kyseiselle palvelutyypille, nimi. Päivämäärä on asetuksen julkaisupäivämäärä. Otsikko ja päivämäärä ovat metatietopohjissa valmiina ja niitä ei tarvitse muuttaa.
+
+Sääntöjenmukaisuuden aste kertoo, onko palvelu vaatimusten mukainen, jos sääntöjenmukaisuutta on arvioitu. Valitse sopiva vaihtoehto. 
 
 Sääntöjenmukaisuus on pakollinen tieto.
-
-<<tekstimuutos>> Sääntöjenmukaisuus: Ei arvioitu / Ei yhteentoimiva / Yhteentoimiva
 
 ***
 
