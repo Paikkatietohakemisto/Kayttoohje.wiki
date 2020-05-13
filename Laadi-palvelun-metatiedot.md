@@ -145,7 +145,8 @@ Maantieteellinen kattavuus on pakollinen tieto, joille voidaan määritellä maa
 
 ***
 
-Aikaviite
+### Aikaviite
+
 Aikaviite on päivämäärä, joka voi olla palvelun julkaisupäivä, viimeisin päivitysajankohta tai luontiajankohta.
 
 Valitse päivämäärälle pudotusvalikosta tyyppi (julkaisu / päivitys / luonti). Merkitse päivämäärä viereiseen kenttään tai valitse se kalenterista, joka aukeaa klikkaamalla kentän oikeassa reunassa olevaa nuolta. Jos haluat lisätä useamman päivämäärän, klikkaa "(plus) Aikaviite".
