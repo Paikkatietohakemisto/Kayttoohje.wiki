@@ -256,7 +256,7 @@ Vähintään yhden vastuuorganisaation rooli on oltava "haltija".
 
 Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation.
 
-**Huom!** Muistathan täyttää myös metatiedosta vastaavan tahon tiedot. 
+**Huom!** Muistathan täyttää myös [metatiedosta vastaavan tahon](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-yhteystaho) tiedot. 
 
 ***
 
