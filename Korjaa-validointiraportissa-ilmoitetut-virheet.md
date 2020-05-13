@@ -10,17 +10,17 @@ Jos ohjekaan ei auta, älä hakkaa päätäsi seinään, vaan lähetä meille s�
 
 ### General requirements (Yleiset vaatimukset)
 
-**Kohta: md common req C.1: XML Schema**
+Kohta: md common req C.1: XML Schema
 
-**Kohta: md common req C.2: Root Element**
+Kohta: md common req C.2: Root Element
 
-**Kohta: md common req c.5: Language Code** <br/>
+Kohta: md common req c.5: Language Code <br/>
 Ohje: Tarkista, että [metatiedon kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-kieli) ja [resurssin kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#resurssin-kieli) on ilmoitettu oikein.
 
-**Kohta: md common req C.6: Metadata Point of Contact** <br/>
+Kohta: md common req C.6: Metadata Point of Contact <br/>
 Ohje: Tarkista, että [metatiedon yhteystaho](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-yhteystaho) on ilmoitettu oikein.
 
-**Kohta: md common req C.6: Metadata Date** <br/>
+Kohta: md common req C.6: Metadata Date <br/>
 Ohje: Tarkista, että [metatiedon päivämäärä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-päivämäärä) on ilmoitettu oikein.
 
 #### Identification (Yksilöiminen)
@@ -127,13 +127,13 @@ Kohta: md isdss 2.3: Temporal Reference Systems
 
 Kohta: md isdss 2.4: Spatial Representation Type
 
-**Kohta: md isdss 2.5: Character Encoding** <br/>
+Kohta: md isdss 2.5: Character Encoding <br/>
 Ohje: Tarkista, että [koodaus](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#koodaus) on ilmoitettu oikein.
 
 **Kohta: md isdss 2.6: Data Encoding**
 
 ### Data Quality (Laatu)
 
-**Kohta: md isdss 2.7: Topological Consistency Quantitative Results**
+Kohta: md isdss 2.7: Topological Consistency Quantitative Results
 
-**Kohta: md isdss 2.7: Topological Consistency Descriptive Results**
+Kohta: md isdss 2.7: Topological Consistency Descriptive Results
