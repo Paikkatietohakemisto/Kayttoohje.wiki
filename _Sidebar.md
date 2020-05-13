@@ -1,4 +1,5 @@
-1. [Käyttöohjeen etusivu](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Paikkatietohakemiston-k%C3%A4ytt%C3%B6ohje)
+[Ohjeen etusivulle](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Paikkatietohakemiston-k%C3%A4ytt%C3%B6ohje)
+
 1. [Kirjaudu palveluun](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Kirjaudu-Paikkatietohakemistoon)
 1. [Hae metatietoja](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Hae-metatietoja)  
 1. [Laadi aineiston metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot)  
@@ -8,5 +9,4 @@
 1. [Validoi metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-validointi)   
    1. [Validoinnin usein kysytyt kysymykset](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoinnin-UKK)
 
-[Ohjeen etusivulle](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Paikkatietohakemiston-k%C3%A4ytt%C3%B6ohje)
 [Paikkatietohakemistoon](http://www.paikkatietohakemisto.fi)
