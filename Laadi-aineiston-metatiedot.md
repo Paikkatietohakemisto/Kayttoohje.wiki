@@ -85,7 +85,7 @@ Resurssin tyyppi on pakollinen tieto. Voit lisätä useamman tyypin "+ Hierarkia
 
 #### Resurssin osoite 
 
-Kirjoita tähän verkko-osoite, josta käyttäjä voi saada lisätietoa palvelusta tai ladata aineiston itselleen. Osoite voi olla esimerkiksi linkki katselu- tai latauspalveluun, josta aineisto on saatavilla.
+Kirjoita tähän verkko-osoite, josta käyttäjä voi saada lisätietoa aineistosta tai ladata aineiston itselleen. Osoite voi olla esimerkiksi linkki katselu- tai latauspalveluun, josta aineisto on saatavilla.
 
 Resurssin osoite on pakollinen tieto, jos ainestosta on saatavilla verkkosivuilla lisätietoa tai aineisto on saatavilla verkossa toimivasta palvelusta. Voit lisätä useamman osoitteen "+ Resurssin osoite"-painikkeella.
 
