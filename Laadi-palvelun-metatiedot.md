@@ -31,7 +31,7 @@ Valitse parhaiten palveluusi sopiva metatietopohja:
 > * Ei ole INSPIRE-rajapintapalvelu
 > Se voi olla esimerkiksi Helsingin karttapalvelu tai Karttapaikka.
 
-Jos halaut laatia palvelun metatiedot ruotsiksi, valitse "INSPIRE - metadata för geodatatjänster".
+Jos haluat laatia palvelun metatiedot ruotsiksi, valitse "INSPIRE - metadata för geodatatjänster".
 
 Klikkaa Uusi ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
 
