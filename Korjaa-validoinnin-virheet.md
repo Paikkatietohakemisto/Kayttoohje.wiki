@@ -1,0 +1,139 @@
+Paikkatietohakemiston validointityökalu tuottaa validointiraportin, jossa on vihreällä pohjalla kuvattu virheettömät metatiedot ja punaisella pohjalla virheelliset metatiedot.
+
+Alla on käyty läpi validointiraportti kohta kohdalta. Jokaiseen kohtaan on liitetty linkki tämän käyttöohjeen kohtaan, josta voit tarkistaa, miten kyseinen metatietoelementti pitäisi olla ilmoitettu. 
+
+Jos ohjekaan ei auta, älä hakkaa päätäsi seinään, vaan lähetä meille sähköpostia metatieto@maanmittauslaitos.fi. Autamme mielellämme.
+
+*** 
+
+## Common requirements for ISO/TC 19139:2007 based INSPIRE metadata records
+
+### General requirements (Yleiset vaatimukset)
+
+Kohta: md common req C.1: XML Schema
+
+Kohta: md common req C.2: Root Element
+
+Kohta: md common req c.5: Language Code
+Ohje: Tarkista, että [metatiedon kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-kieli) ja [resurssin kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#resurssin-kieli) on ilmoitettu oikein.
+
+Kohta: md common req C.6: Metadata Point of Contact
+Ohje: Tarkista, että [metatiedon yhteystaho](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-yhteystaho) on ilmoitettu oikein.
+
+Kohta: md common req C.6: Metadata Date
+Ohje: Tarkista, että [metatiedon päivämäärä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-päivämäärä) on ilmoitettu oikein.
+
+#### Identification (Yksilöiminen)
+
+Kohta: md common req C.8: Resource Title
+Ohje: Tarkista, että [resurssin nimi](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#nimi) ei ole tyhjä.
+
+Kohta: md common req C.9: Resource Abstract
+Ohje: Tarkista, että [resurssin tiivistelmä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#resurssin-tiivistelma) ei ole tyhjä.
+
+Kohta: md common req C.10: Responsible Organisation
+Ohje: Tarkista, että [vastuuorganisaation tiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vastuuorganisaatio) on ilmoitettu oikein.
+
+Kohta: md common req C.11: Temporal Reference
+Ohje: Tarkista, että [aikaviite](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#aikaviite) on ilmoitettu oikein.
+
+Kohta: md common req C.12: Max One Date of Creation
+Ohje: Tarkista, että metatietodokumentissa on määritelty enintään yksi luontipäivä.[Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#aikaviite).
+
+Kohta: md common req C.13: Not more than one Date of Last Revision
+Ohje: Tarkista, että metatietodokumentissa on määritelty enintään yksi viimeisin päivitysajankohta.[Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#aikaviite).
+
+Kohta: md common req C.14: Temporal Reference
+Ohje: Tarkista, että ajallinen kattavuus on ilmoitettu oikein. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#aikaviite).
+
+Kohta: md common req C.15: Keyword Originating CV
+Ohje: Tarkista, että on liitetty asiasanaston tiedot oikein. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#avainsanat).
+
+Kohta: md common req C.16: Group Keywords by CV
+Ohje: Tarkista, että samasta asiasanastosta peräisin olevat avainsanat on ryhmitelty saman asiasanaston alle. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#avainsanat).
+
+Kohta: md common req C.17: Limitations on Public Access  
+Ohje: Tarkista, että julkisen saatavuuden rajoitteet on ilmoitettu oikein. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#saatavuuden-ja-käytön-rajoitteet).
+
+Kohta: md common req C.17: Limitations on Public Access  
+Ohje: Tarkista, että käytön rajoitteet on ilmoitettu oikein. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#saatavuuden-ja-käytön-rajoitteet).
+
+Kohta: md common req C.19: Geographical Bounding Box
+Ohje: Tarkista, että maantieteellinen kattavuus on ilmoitettu minimisuorakaiteena. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#maantieteellinen-kattavuus).
+
+### Data Quality (Laatu)
+
+Kohta: md common req C.20: Dataset Conformity
+Ohje: Tarkista, että metatietodokumentissa on ilmoitettu [sääntöjenmukaisuus](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#sääntöjenmukaisuus).
+
+Kohta: md common req C.20: Dataset Conformity Specifications
+Ohje: Tarkista, että sääntöjenmukaisuudelle on määritelty viittaus INSPIRE-asetukseen, ja että viittauksessa on määritelty asetuksen otsikko ja päivämäärä. Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#sääntöjenmukaisuus).
+
+Kohta: md common req C.20: Dataset Conformity Degree
+Ohje: Tarkista, että sääntöjenmukaisuudelle on määritelty aste. Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#sääntöjenmukaisuus).
+
+## Conformance Class 1: INSPIRE datasets and data set series baseline metadata
+
+### General metadata (Yleiset metatiedot)
+
+Kohta: md datasets-and-series 1.1: Resource Type
+Ohje: Tarkista, että [resurssin tyyppi](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#resurssin-tyyppi) on tietoaineisto tai tietoaineistosarja.
+
+### Identification (Yksilöiminen)
+
+Kohta: md datasets-and-series 1.2: Only One Data Identification
+
+Kohta: md datasets-and-series 1.3: Dataset UUID
+Ohje: Tarkista, että aineiston [yksilöivä resurssitunniste](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#resurssin-tyyppi) on ilmoitettu oikein. Voit varmistaa sähköpostitse osoitteesta metatieto@maanmittauslaitos.fi, että numerosarja on oikein. 
+
+Kohta: md datasets-and-series 1.4: INSPIRE Theme Keyword
+Ohje: Tarkista, että yksi avainsana on INSPIRE-teema. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#avainsanat).
+
+Kohta: md datasets-and-series 1.5: Spatial Resolution
+Ohje: Tarkista, että sijaintitiedon erotuskyky on ilmoitettu joko mittakaavan nimittäjänä tai näytetiheytenä. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#sijaintitiedon-erotuskyky).
+
+Kohta: md datasets-and-series 1.6: Resource Language
+Ohje: Tarkista, että [resurssin kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#resurssin-kieli) on ilmoitettu oikein.
+
+Kohta: md datasets-and-series 1.7: Topic Category
+Ohje: Tarkista, että aineistolle on määritelty vähintään yksi [aiheluokka](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#aiheluokka).
+
+### Distribution (Jakelutiedot)
+
+Kohta: md datasets-and-series 1.8: Resource Locator
+Ohje: Tarkista, että [resurssin osoite](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#resurssin-osoite) on ilmoitettu oikein.
+
+Kohta: md datasets-and-series 1.9: Data Quality Info Section
+
+Kohta: md datasets-and-series 1.9: Dataset Conformity
+Ohje: Tarkista, että [sääntöjenmukaisuus](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#sääntöjenmukaisuus) on ilmoitettu oikein. 
+
+Kohta: md datasets-and-series 1.10: Lineage
+Ohje: Tarkista, että [historiatieto](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#historiatieto) on ilmoitettu oikein.
+
+## Conformance Class 2: INSPIRE data sets and sata set series interoperability metadata
+
+### General metadata (Yleiset metatiedot)
+
+Kohta: md isdss 2.1: Coordinate Reference System
+Ohje: Tarkista, että [vertausjärjestelmä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vertausjärjestelmä) on ilmoitettu oikein.
+
+Kohta: md isdss 2.2: Coordinate Reference System Identifiers
+Ohje: Tarkista, että vertausjärjestelmän tunniste on standardin mukainen. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vertausjärjestelmä).
+
+Kohta: md isdss 2.3: Temporal Reference Systems
+
+### Identification (Yksilöiminen)
+
+Kohta: md isdss 2.4: Spatial Representation Type
+
+Kohta: md isdss 2.5: Character Encoding
+Ohje: Tarkista, että [koodaus](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#koodaus) on ilmoitettu oikein.
+
+Kohta: md isdss 2.6: Data Encoding
+
+### Data Quality (Laatu)
+
+Kohta: md isdss 2.7: Topological Consistency Quantitative Results
+
+Kohta: md isdss 2.7: Topological Consistency Descriptive Results
