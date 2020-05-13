@@ -67,10 +67,10 @@ Kohta: md common req C.20: Dataset Conformity <br/>
 Ohje: Tarkista, että metatietodokumentissa on ilmoitettu [sääntöjenmukaisuus](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#sääntöjenmukaisuus).
 
 Kohta: md common req C.20: Dataset Conformity Specifications <br/>
-Ohje: Tarkista, että sääntöjenmukaisuudelle on määritelty viittaus INSPIRE-asetukseen, ja että viittauksessa on määritelty asetuksen otsikko ja päivämäärä. Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#sääntöjenmukaisuus).
+Ohje: Tarkista, että sääntöjenmukaisuudelle on määritelty viittaus INSPIRE-asetukseen, ja että viittauksessa on määritelty asetuksen otsikko ja päivämäärä. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#sääntöjenmukaisuus).
 
 Kohta: md common req C.20: Dataset Conformity Degree <br/>
-Ohje: Tarkista, että sääntöjenmukaisuudelle on määritelty aste. Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#sääntöjenmukaisuus).
+Ohje: Tarkista, että sääntöjenmukaisuudelle on määritelty aste. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#sääntöjenmukaisuus).
 
 ## Conformance Class 1: INSPIRE datasets and data set series baseline metadata
 
