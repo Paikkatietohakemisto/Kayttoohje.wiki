@@ -274,7 +274,7 @@ Sähköpostiosoitteen olisi hyvä olla organisaation yleinen sähköpostiosoite,
 
 Metatiedon yhteystahon rooli on oltava "yhteystaho". Metatietopohjiin tämä on tallennettu automaattisesti.
 
-**Huom!** Muistathan täyttää myös [aineistosta vastaavan tahon](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vastuuorganisaatio) tiedot. 
+**Huom!** Muistathan täyttää myös [vastuuorganisaation](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vastuuorganisaatio) tiedot. 
 
 #### Metatiedon päivämäärä
 Metatiedon päivämäärä on päivämäärä, jolloin metatietoja on viimeksi päivitetty.
