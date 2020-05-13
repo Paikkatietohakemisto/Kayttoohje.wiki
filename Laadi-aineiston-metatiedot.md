@@ -286,7 +286,7 @@ Metatiedon kieli on kieli, jolla metatietodokumentti on laadittu.
 
 Jos laadit metatiedot suomeksi, arvo on "fin". Metatietopohjissa kieli on oletusarvoisesti suomi lukuunottamatta ruotsinkielistä metatietopohjaa, jossa kieli on oletusarvoisesti ruotsi ("swe").
 
-Voit myös valita useamman kielen, jos haluat laatia metatiedot monikielisesti ( [katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia#metatiedot-useilla-kielillä) ). 
+Voit myös valita useamman kielen, jos haluat laatia metatiedot monikielisesti ( [katso ohje]https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia#metatiedot-useilla-kielillä) ). 
 
 ***
 
