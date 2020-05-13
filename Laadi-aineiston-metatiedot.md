@@ -286,7 +286,7 @@ Metatiedon kieli on kieli, jolla metatietodokumentti on laadittu.
 
 Jos laadit metatiedot suomeksi, arvo on "fin". Metatietopohjissa kieli on oletusarvoisesti suomi lukuunottamatta ruotsinkielistä metatietopohjaa, jossa kieli on oletusarvoisesti ruotsi ("swe").
 
-Voit myös valita useamman kielen, jos haluat laatia metatiedot monikielisesti (katso ohje). 
+Voit myös valita useamman kielen, jos haluat laatia metatiedot monikielisesti ( [katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia#metatiedot-useilla-kielillä) ). 
 
 ***
 
@@ -298,7 +298,7 @@ Lopuksi tallenna metatiedot vielä kerran:
 
 Klikkaa sivun oikeassa yläkulmassa toista seuraavista painikkeista:
 * Tallenna ja sulje: Poistut muokkaustilasta tallennustilan jälkeen.
-* Tallenna metatieto: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen. Jos et halua muuttaa metatietojen päivitysajankohtaa, valitse "Pieni muutos".
+* Tallenna metatieto: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen. Jos et halua muuttaa metatiedon päivämäärää](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle#metatiedon-päivämäärä), valitse "Pieni muutos".
 
 ### Julkaise metatiedot
 
@@ -307,6 +307,6 @@ Tallennuksen jälkeen julkaise metatiedot:
 1. Paikkatietohakemistoon aukeaa sivu, jolla on kyseiset metatiedot. Pääset samalla sivulle klikkaamalla metatietodokumentin nimeä metatietolistauksessa hakusivulla tai editorin etusivulla.
 1. Klikkaa "Hallinnoi metatietoja" ja valitse "Julkaise".
 
-Nyt metatietodokumentti näkyy julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla julkaista muihin tiedonhakupalveluissa, kuten Paikkatietoikkunassa.
+Nyt metatietodokumentti näkyy julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla julkaista muissa [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunassa](http://www.paikkatietoikkuna.fi).
 
 Jos haluat perua metatietodokumentin julkaisun, valitse viimeisessä vaiheessa "Julkaise" sijaan "Peru julkaisu".
