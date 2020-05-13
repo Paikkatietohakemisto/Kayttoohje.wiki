@@ -67,7 +67,7 @@ Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi "Helsingin k
 
 Nimi on pakollinen tieto.
 
-#### Tiivistelmä
+#### Resurssin tiivistelmä
 
 Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä aineiston sisällöstä. 
 
