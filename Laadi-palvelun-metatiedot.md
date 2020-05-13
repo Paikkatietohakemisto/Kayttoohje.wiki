@@ -59,6 +59,8 @@ Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suositukse
 
 **Huom!** Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](#tallenna-ja-julkaise-metatiedot) tekemäsi muutokset lopuksi (ja tasaisin väliajoin). Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
 
+***
+
 ### Yksilöiminen
 
 #### Tiedostotunniste
@@ -103,6 +105,8 @@ Voit lisätä linkin yhden tai useamman palvelun metatietoihin.
 
 Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedot.
 
+***
+
 ### Luokittelu
 
 #### Paikkatietopalvelun tyyppi
@@ -110,6 +114,8 @@ Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedo
 Valitse palvelun tyyppi Suositellut arvot -valikosta.
 
 Paikkatietopalvelun tyyppi on pakollinen tieto.
+
+***
 
 ### Avainsanat
 
