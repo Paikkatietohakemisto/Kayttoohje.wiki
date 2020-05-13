@@ -160,24 +160,31 @@ Sääntöjenmukaisuus on pakollinen tieto.
 
 <<tekstimuutos>> Sääntöjenmukaisuus: Ei arvioitu / Ei yhteentoimiva / Yhteentoimiva
 
-Saatavuus- ja käyttörajoitteet
-Saatavuusrajoitteet
-Saatavuusrajoitteet kertovat, onko palvelun julkista saatavuutta rajoitettu. 
+***
+
+### Saatavuus- ja käyttörajoitteet
+
+#### Saatavuusrajoitteet
+Saatavuusrajoitteet kertovat, onko aineisto julkista saatavuutta rajoitettu. 
 
 Klikkaa tekstikenttää ja valitse sopiva vaihtoehto.
 
-Käyttörajoitteet
-Käyttörajoitteet kertovat, onko palvelun käyttöä rajoitettu esimerkiksi lisenssiehdoilla tai muilla sopimuksilla.
+####  Käyttörajoitteet
+Käyttörajoitteet kertovat, onko aineiston käyttöä rajoitettu esimerkiksi lisenssiehdoilla tai muilla sopimuksilla.
 
 Klikkaa tekstikenttää ja valitse sopiva vaihtoehto.
 
 Jos et löydä sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-sihteeristöön metatieto@maanmittauslaitos.fi. Voimme lisätä tarvitsemasi lisenssin tai käyttöehdot vaihtoehtoihin, jos ne ovat julkisesti saatavilla verkkosivuilla. 
 
-Oletko tallentanut aikaisemmin käytön ja saatavuuden rajoitteita?
-Rajoitteet on kirjattu uudella tavalla keväästä 2020 lähtien. Jos metatietodokumenttiin on tätä ennen tallennettu tietoja rajoitteista, katso tästä videosta <<linkki>>, miten saat vanhat tiedot rajoitteista talteen ja tiedot tallennettua uusien vaatimusten mukaisesti.
+#### Oletko tallentanut aikaisemmin käytön ja saatavuuden rajoitteita?
 
-Vastuuorganisaatio(t)
-Vastuuorganisaatio on palvelun luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
+Rajoitteet on kirjattu uudella tavalla keväästä 2020 lähtien. Jos metatietodokumenttiin on tätä ennen tallennettu tietoja rajoitteista, katso tästä [videosta](https://youtu.be/EEcL4KtTNok), miten saat vanhat tiedot rajoitteista talteen ja tiedot tallennettua uusien vaatimusten mukaisesti.
+
+***
+
+### Vastuuorganisaatio
+
+Vastuuorganisaatio on aineiston luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
 
 Kerro organisaation nimi, sähköpostiosoite ja rooli.
 
@@ -185,9 +192,9 @@ Sähköpostiosoitteen olisi hyvä olla organisaation yleinen sähköpostiosoite,
 
 Vähintään yhden vastuuorganisaation rooli on oltava "haltija".
 
-Vastuuorganisaatio on pakollinen tieto, ja niitä voi olla useampi. Jos haluat lisätä vastuuorganisaation, klikkaa -painiketta.
+Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation.
 
-Huom! Muistathan täyttää myös metatiedosta vastaavan tahon tiedot. 
+**Huom!** Muistathan täyttää myös [metatiedosta vastaavan tahon](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-yhteystaho) tiedot. 
 
 ***
 
@@ -205,7 +212,7 @@ Sähköpostiosoitteen olisi hyvä olla organisaation yleinen sähköpostiosoite,
 
 Metatiedon yhteystahon rooli on oltava "yhteystaho". Metatietopohjiin tämä on tallennettu automaattisesti.
 
-**Huom!** Muistathan täyttää myös metatiedosta vastaavan tahon tiedot. 
+**Huom!** Muistathan täyttää myös [vastuuorganisaation](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vastuuorganisaatio) tiedot. 
 
 #### Metatiedon päivämäärä
 Metatiedon päivämäärä on päivämäärä, jolloin metatietoja on viimeksi päivitetty.
@@ -217,7 +224,7 @@ Metatiedon kieli on kieli, jolla metatietodokumentti on laadittu.
 
 Jos laadit metatiedot suomeksi, arvo on "fin". Metatietopohjissa kieli on oletusarvoisesti suomi lukuunottamatta ruotsinkielistä metatietopohjaa, jossa kieli on oletusarvoisesti ruotsi ("swe").
 
-Voit myös valita useamman kielen, jos haluat laatia metatiedot monikielisesti ( [katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia#metatiedot-useilla-kielillä) ). 
+Voit myös valita useamman kielen, jos haluat laatia metatiedot monikielisesti ( [katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia#metatiedot-usealla-kielellä) ). 
 
 ***
 
@@ -229,7 +236,7 @@ Lopuksi tallenna metatiedot vielä kerran:
 
 Klikkaa sivun oikeassa yläkulmassa toista seuraavista painikkeista:
 * Tallenna ja sulje: Poistut muokkaustilasta tallennustilan jälkeen.
-* Tallenna metatieto: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen. Jos et halua muuttaa metatiedon päivämäärää](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle#metatiedon-päivämäärä), valitse "Pieni muutos".
+* Tallenna metatieto: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen. Jos et halua muuttaa [metatiedon päivämäärää](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle#metatiedon-päivämäärä), valitse "Pieni muutos".
 
 ### Julkaise metatiedot
 
