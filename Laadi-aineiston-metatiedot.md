@@ -118,10 +118,18 @@ Sijainnin esitystapa on pakollinen tieto, jos aineisto kuuluu INSPIRE-teemaan "K
 Koodaus määrittele, mitä koodaustapaa aineiston toteutuksessa on käytetty. Koodaustavalle määritellään aina formaatti ja versio. Toimi näin:
 1. Klikkaa "+ Koodaus". 
 2. Valitse sopiva formaatti Suositellut arvot -valikosta. 
-3. Kirjoita version nimi tekstikenttään.
+3. Kirjoita version nimi tekstikenttään. Speifikaatio ei ole pakollinen tieto.
 
 Koodaustapa on pakollinen tieto. Voit lisätä yhden tai useamman koodaustavan "+ Koodaus"-painikkeella.
 
+#### Vertausjärjestelmä
+
+Vertausjärjestelmä määrittelee, missä koordinaattijärjestelmissä aineisto voidaan esittää.
+
+1. Klikkaa "+ Koordinaattijärjestelmä".
+2. Valitse aukenevasta listasta koordinaattijärjestelmä.
+
+Koordinaattijärjestelmä on pakollinen tieto. Voi lisätä aineistolle useamman koordinaattijärjestelmän.
 ***
 
 ### Luokittelu
