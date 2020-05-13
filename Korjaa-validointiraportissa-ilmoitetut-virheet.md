@@ -14,7 +14,8 @@ Kohta: md common req C.1: XML Schema
 
 Kohta: md common req C.2: Root Element
 
-**Kohta: md common req c.5: Language Code**  Ohje: Tarkista, että [metatiedon kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-kieli) ja [resurssin kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#resurssin-kieli) on ilmoitettu oikein.
+**Kohta: md common req c.5: Language Code** <br/>
+Ohje: Tarkista, että [metatiedon kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-kieli) ja [resurssin kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#resurssin-kieli) on ilmoitettu oikein.
 
 **Kohta: md common req C.6: Metadata Point of Contact**
 Ohje: Tarkista, että [metatiedon yhteystaho](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-yhteystaho) on ilmoitettu oikein.
