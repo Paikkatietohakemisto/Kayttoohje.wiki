@@ -3,7 +3,7 @@
 1. [Hae ja selaa metatietoja](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-haku-ja-selaus)  
 1. [Laadi aineiston metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot)  
 1. [Laadi palvelun metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle)  
-1. [Lisää toiminnallisuuksia](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisaa-toiminnallisuuksia)
+1. [Lisää toiminnallisuuksia](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia)
 1. [Tuo metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Tuo-metatiedot-omalta-palvelimeltasi)
 1. [Validoi metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-validointi)  
 8.1. [Resource Browser](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/INSPIRE-Resource-Browser)  
