@@ -10,10 +10,10 @@ Jos ohjekaan ei auta, älä hakkaa päätäsi seinään, vaan lähetä meille s�
 
 ### General requirements (Yleiset vaatimukset)
 
-Kohta: md common req C.1: XML Schema
+Kohta: md common req C.1: XML Schema <br/>
 Ohje: Tarkista, että metatietolomakkeeseen ei ole jäänyt kenttiä täyttämättä. Usein esimerkiksi [aikaviite](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#aikaviite) on saattanut jäädä täydentämättä. Jos et keksi, mistä virheilmoitus johtuu, ota yhteyttä INSPIRE-sihteeristöön.
 
-Kohta: md common req C.2: Root Element
+Kohta: md common req C.2: Root Element <br/>
 Ohje: Tätä virhettä ei pitäisi Paikkatietohakemiston metatiedoilla ilmetä. Jos virheilmoitus kuitenkin on, etkä keksi, mistä virheilmoitus johtuu, ota yhteyttä INSPIRE-sihteeristöön.
 
 Kohta: md common req c.5: Language Code <br/>
