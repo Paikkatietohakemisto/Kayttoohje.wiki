@@ -1,5 +1,5 @@
 
-[![Video: Näin validoit INSPIRE-metatiedot](https://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://www.youtube.com/watch?v=zwM8CRpTZtg "Näin validoit INSPIRE-metatiedot")
+[![Video: Näin validoit INSPIRE-metatiedot](https://i9.ytimg.com/vi/zwM8CRpTZtg/mqdefault.jpg)](https://www.youtube.com/watch?v=zwM8CRpTZtg "Näin validoit INSPIRE-metatiedot")
 
 
 
