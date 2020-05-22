@@ -1,3 +1,8 @@
+
+[![Video: Näin validoit INSPIRE-metatiedot](https://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://www.youtube.com/watch?v=zwM8CRpTZtg "Näin validoit INSPIRE-metatiedot")
+
+
+
 INSPIRE-aineistojen ja -palvelujen metatietojen tulisi täyttää komission asettamat vaatimukset. Metatietojen INSPIRE-vaatimustenmukaisuuden voi testata itse Paikkatietoalustan INSPIRE-validointipalvelulla osoitteessa https://beta.paikkatietoalusta.fi/validointipalvelu/. Ohjeet validointipalvelun käyttöön löydät sivulta https://beta.paikkatietoalusta.fi/ohjeet/PTA-ohjeet-inspire
 
 Kaikki Paikkatietohakemiston metatiedot, joissa ei ole käytetty "Ei-Inspire" -avainsanaa harvestoidaan säännöllisesti komission ylläpitämään INSPIRE-Geoportaaliin: https://inspire-geoportal.ec.europa.eu/. Harvestoinnin yhteydessä metatiedot validoidaan ja validointitulokset julkaistaan INSPIRE Resource Browser -palvelussa. Ohjeet validointiraporttien selailuun Resource Browserilla: https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/INSPIRE-Resource-Browser. HUOM! Proxy Browserin validointiraportit päivittyvät vasta, kun koko Paikkatietohakemiston sisältö harvestoidaan uudelleen Geoportaaliin. Jos haluat nopeuttaa validointiraportin päivittymistä, ota yhteyttä INSPIRE-sihteeristöön.
