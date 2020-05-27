@@ -6,13 +6,14 @@ Metatietojen hakuun ja selailuun suosittelemme käyttämään [tiedonhakupalvelu
    
 ### Tässä ohjeessa
 
-1. [Kirjaudu Paikkatietohakemistoon](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Palveluun-kirjautuminen)
-1. [Hae ja selaa metatietoja](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-haku-ja-selaus)  
-1. [Laadi aineiston metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-aineistolle)  
-1. [Laadi palvelun metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle)  
-1. [Lisää toiminnallisuuksia](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatiedon-editointi)
-1. [Tuo metatiedot omalta palvelimeltasi](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-harvestointi)
-1. [Validoi metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-validointi)  
+1. [Kirjaudu palveluun](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Kirjaudu-Paikkatietohakemistoon)
+1. [Hae metatietoja](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Hae-metatietoja)  
+1. [Laadi aineiston metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot)  
+1. [Laadi palvelun metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-palvelun-metatiedot)  
+1. [Lisää toiminnallisuuksia](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia)
+1. [Tuo metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Tuo-metatiedot-omalta-palvelimeltasi)
+1. [Validoi metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoi-metatiedot)   
+1. [Korjaa virheet](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Korjaa-validointiraportissa-ilmoitetut-virheet)
 
 ***
 
