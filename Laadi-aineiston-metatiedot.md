@@ -9,7 +9,7 @@
    * [Maantieteellinen kattavuus](#maantieteellinen-kattavuus)
    * [Aikaviite](#aikaviite)
    * [Laatu](#laatu)
-   * [Sääntöjenmukaisuus](#sääntojenmukaisuus)
+   * [Sääntöjenmukaisuus](#sääntöjenmukaisuus)
    * [Saatavuus- ja käyttörajoitteet](#saatavuus--ja-käyttörajoitteet)
    * [Vastuuorganisaatio](#vastuuorganisaatio)
    * [Metatiedon metatiedot](#metatiedon-metatiedot)
