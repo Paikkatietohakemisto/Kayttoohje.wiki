@@ -113,7 +113,7 @@ Ohje: Tarkista, että [sääntöjenmukaisuus](https://github.com/Paikkatietohake
 Kohta: md datasets-and-series 1.10: Lineage <br/>
 Ohje: Tarkista, että [historiatieto](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#historiatieto) on ilmoitettu oikein.
 
-## Conformance Class 2: INSPIRE data sets and sata set series interoperability metadata
+## Conformance Class 2: INSPIRE data sets and data set series interoperability metadata
 
 ### General metadata (Yleiset metatiedot)
 
