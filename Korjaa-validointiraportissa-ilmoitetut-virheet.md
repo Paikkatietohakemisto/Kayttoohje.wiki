@@ -40,10 +40,10 @@ Kohta: md common req C.11: Temporal Reference <br/>
 Ohje: Tarkista, että [aikaviite](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#aikaviite) on ilmoitettu oikein.
 
 Kohta: md common req C.12: Max One Date of Creation <br/>
-Ohje: Tarkista, että metatietodokumentissa on määritelty enintään yksi luontipäivä.[Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#aikaviite).
+Ohje: Tarkista, että metatietodokumentissa on määritelty enintään yksi luontipäivä. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#aikaviite).
 
 Kohta: md common req C.13: Not more than one Date of Last Revision <br/>
-Ohje: Tarkista, että metatietodokumentissa on määritelty enintään yksi viimeisin päivitysajankohta.[Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#aikaviite).
+Ohje: Tarkista, että metatietodokumentissa on määritelty enintään yksi viimeisin päivitysajankohta. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#aikaviite).
 
 Kohta: md common req C.14: Temporal Reference <br/>
 Ohje: Tarkista, että ajallinen kattavuus on ilmoitettu oikein. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#aikaviite).
