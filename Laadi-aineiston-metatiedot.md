@@ -223,9 +223,11 @@ Sijaintitiedon erotuskyky on pakollinen tieto, jos se on määriteltävissä. Vo
 
 ### Sääntöjenmukaisuus
 
-Sääntöjenmukaisuus kertoo, onko aineisto INSPIRE-vaatimusten mukainen. Elementtiryhmä muodostuu kolmesta elementistä: otsikosta, päivämäärästä ja sääntöjenmukaisuuden asteesta. 
+Sääntöjenmukaisuus kertoo, onko aineisto INSPIRE-vaatimusten mukainen. Elementtiryhmä muodostuu kolmesta elementistä: otsikosta, päivämäärästä, selityksestä ja sääntöjenmukaisuuden asteesta. 
 
 Otsikko on sen Euroopan komission asetuksen, jossa määritellään INSPIRE-vaatimukset yhteentoimiville aineistoille, nimi. Päivämäärä on asetuksen julkaisupäivämäärä. Otsikko ja päivämäärä ovat metatietopohjissa valmiina ja niitä ei tarvitse muuttaa.
+
+Selitys antaa lisätietoa siitä, millä tavoin aineisto täyttää INSPIRE-vaatimukset. Kerro, onko aineisto laadittu INSPIRE-[tietotuotemäärittelyjen](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tietotuotteet) mukaan, vai onko kyseessä niin sanottu "as is"-aineisto.
 
 Sääntöjenmukaisuuden aste kertoo, onko aineisto vaatimusten mukainen, jos sääntöjenmukaisuutta on arvioitu. Valitse sopiva vaihtoehto. 
 
