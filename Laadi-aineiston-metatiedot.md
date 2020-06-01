@@ -233,6 +233,8 @@ Sääntöjenmukaisuuden aste kertoo, onko aineisto vaatimusten mukainen, jos sä
 
 Sääntöjenmukaisuus on pakollinen tieto.
 
+Huom! Jos metatietodokumenttisi on monikielinen, ei elementtiryhmän tietojen muokkaaminen onnistu INSPIRE-näkymässä. Klikkaa oikean yläkulman silmäkuvaketta ja siirry JHS158 -näkymään. Laatu-välilehdellä pääset muokkaamaan tietoja.
+
 ***
 
 ### Saatavuus- ja käyttörajoitteet
