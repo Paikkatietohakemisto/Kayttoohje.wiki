@@ -225,7 +225,14 @@ Sijaintitiedon erotuskyky on pakollinen tieto, jos se on määriteltävissä. Vo
 
 Sääntöjenmukaisuus kertoo, onko aineisto INSPIRE-vaatimusten mukainen. Elementtiryhmä muodostuu kolmesta elementistä: otsikosta, päivämäärästä, selityksestä ja sääntöjenmukaisuuden asteesta. 
 
-Otsikko on sen Euroopan komission asetuksen, jossa määritellään INSPIRE-vaatimukset yhteentoimiville aineistoille, nimi. Päivämäärä on asetuksen julkaisupäivämäärä. Otsikko ja päivämäärä ovat metatietopohjissa valmiina ja niitä ei tarvitse muuttaa.
+Otsikko on sen Euroopan komission asetuksen, jossa määritellään INSPIRE-vaatimukset yhteentoimiville aineistoille, nimi. Päivämäärä on asetuksen julkaisupäivämäärä. Otsikko ja päivämäärä ovat metatietopohjissa valmiina ja niitä ei uutta metatietoa luodessa tarvitse muuttaa. Jos päivität vanhaa dokumenttia ja arvot puuttuvat, käytä seuraavia:
+
+Päivämäärä: 2010-12-08
+Päivämäärän tyyppi: Julkaisu
+
+Otsikko (suomeksi): KOMISSION ASETUS (EU) N:o 1089/2010, annettu 23 päivänä marraskuuta 2010, Euroopan parlamentin ja neuvoston direktiivin 2007/2/EY täytäntöönpanosta paikkatietoaineistojen ja -palvelujen yhteentoimivuuden osalta
+Otsikko (ruotsiksi): KOMMISSIONENS FÖRORDNING (EU) nr 1089/2010 av den 23 november 2010 om genomförande av Europaparlamentets och rådets direktiv 2007/2/EG vad gäller interoperabilitet för rumsliga datamängder och datatjänster
+Otsikko (englanniksi): COMMISSION REGULATION (EU) No 1089/2010 of 23 November 2010 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services 
 
 Selitys antaa lisätietoa siitä, millä tavoin aineisto täyttää INSPIRE-vaatimukset. Kerro, onko aineisto [INSPIRE-tietotuotemäärittelyjen](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tietotuotteet) mukainen vai onko kyseessä kansallinen aineisto.
 
