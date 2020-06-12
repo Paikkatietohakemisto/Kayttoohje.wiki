@@ -13,7 +13,7 @@ Metatietojen hakuun ja selailuun suosittelemme käyttämään [tiedonhakupalvelu
 1. [Lisää toiminnallisuuksia](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia)
 1. [Tuo metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Tuo-metatiedot-omalta-palvelimeltasi)
 1. [Validoi metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoi-metatiedot)   
-1. [Tulkitse ja korjaa validointiraportissa ilmoitetut virheet](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Korjaa-validointiraportissa-ilmoitetut-virheet)
+1. [Tulkitse validointiraporttia](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Korjaa-validointiraportissa-ilmoitetut-virheet)
 
 ***
 
