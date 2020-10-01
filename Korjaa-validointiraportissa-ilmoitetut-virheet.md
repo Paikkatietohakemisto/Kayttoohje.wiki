@@ -123,7 +123,8 @@ Ohje: Tarkista, että [vertausjärjestelmä](https://github.com/Paikkatietohakem
 Kohta: md isdss 2.2: Coordinate Reference System Identifiers <br/>
 Ohje: Tarkista, että vertausjärjestelmän tunniste on standardin mukainen. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vertausjärjestelmä).
 
-Kohta: md isdss 2.3: Temporal Reference Systems
+Kohta: md isdss 2.3: Temporal Reference Systems <br/>
+Ohje: Tarkista, että [vertausjärjestelmä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vertausjärjestelmä) on ilmoitettu oikein.
 
 ### Identification (Yksilöiminen)
 
