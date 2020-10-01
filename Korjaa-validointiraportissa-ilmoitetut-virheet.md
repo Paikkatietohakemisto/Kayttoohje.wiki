@@ -127,12 +127,13 @@ Kohta: md isdss 2.3: Temporal Reference Systems
 
 ### Identification (Yksilöiminen)
 
-Kohta: md isdss 2.4: Spatial Representation Type
+Kohta: md isdss 2.4: Spatial Representation Type <br/>
+Ohje: Tarkista, että [sijainnin esitystapa](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#sijainnin-esitystapa) on ilmoitettu oikein.
 
-Kohta: md isdss 2.5: Character Encoding <br/>
+Kohta: md isdss 2.5: Character Encoding 
+
+Kohta: md isdss 2.6: Data Encoding <br/>
 Ohje: Tarkista, että [koodaus](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#koodaus) on ilmoitettu oikein.
-
-Kohta: md isdss 2.6: Data Encoding
 
 ### Data Quality (Laatu)
 
