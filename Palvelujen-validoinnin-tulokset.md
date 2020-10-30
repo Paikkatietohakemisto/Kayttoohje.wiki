@@ -47,7 +47,7 @@ Kohta: md common req C.13: Not more than one Date of Last Revision
 Ohje: Tarkista, että [aikaviitteenä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-palvelun-metatiedot#aikaviite) on määritelty enintään yksi viimeisin päivitysajankohta. 
 
 Kohta: md common req C.14: Temporal Extent
-Ohje: Tarkista, että [aikaviitteenä] (https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-palvelun-metatiedot#aikaviite) annettu ajallinen kattavuus on ilmoitettu oikein.
+Ohje: Tarkista, että [aikaviitteenä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-palvelun-metatiedot#aikaviite) annettu ajallinen kattavuus on ilmoitettu oikein.
 
 Kohta: md common req C.15: Keyword Originating CV
 Ohje: Tarkista, että on asiasanaston tiedot on liitetty [avainsanoihin](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-palvelun-metatiedot#avainsanat) oikein.
