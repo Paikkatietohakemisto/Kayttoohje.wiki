@@ -1,0 +1,103 @@
+Paikkatietohakemiston validointityökalu tuottaa validointiraportin. 
+
+Validointiraportissa on vihreällä pohjalla kuvattu virheettömät metatiedot ja punaisella pohjalla virheelliset metatiedot. Keltaisella on kuvattu metatiedot, joita ei voida tarkistaa automaattisesti, vaan tiedontuottajan on itse tarkistettava, että metatieto on laadittu ohjeiden mukaisesti. Validointi menee läpi, vaikka keltaisella kohdalla merkittyjä kohtia ei olisi korjattu. 
+
+Alla on käyty läpi (palvelujen metatietojen)[https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-palvelun-metatiedot] validointiraportti kohta kohdalta. Jokaiseen kohtaan on liitetty linkki käyttöohjeen kohtaan, josta voit tarkistaa, miten kyseinen metatietoelementti pitäisi olla ilmoitettu.
+
+Jos olet validoimassa aineistojen metatietoja, siirry aineistojen metatietojen validointiraportin tulkintaohjeeseen. Validointityökalun käytöstä on erillinen ohje. 
+
+Jos ohjekaan ei auta, älä hakkaa päätäsi seinään, vaan lähetä meille sähköpostia metatieto@maanmittauslaitos.fi. Autamme mielellämme.
+
+Common requirements for ISO/TC 19139:2007 based INSPIRE metadata records
+General requirements (Yleiset vaatimukset)
+Kohta: md common req C.1: XML Schema
+Ohje: Tarkista, että metatietolomakkeeseen ei ole jäänyt kenttiä täyttämättä. Usein esimerkiksi aikaviite on saattanut jäädä täydentämättä. Jos et keksi, mistä virheilmoitus johtuu, ota yhteyttä INSPIRE-sihteeristöön.
+
+Kohta: md common req C.2: Root Element
+Ohje: Tätä virhettä ei pitäisi Paikkatietohakemiston metatiedoilla ilmetä. Jos virheilmoitus kuitenkin on, etkä keksi, mistä virheilmoitus johtuu, ota yhteyttä INSPIRE-sihteeristöön.
+
+Kohta: md common req c.5: Language Code
+Ohje: Tarkista, että metatiedon kieli on ilmoitettu oikein.
+
+Kohta: md common req C.6: Metadata Point of Contact
+Ohje: Tarkista, että metatiedon yhteystaho on ilmoitettu oikein.
+
+Kohta: md common req C.6: Metadata Date
+Ohje: Tarkista, että metatiedon päivämäärä on ilmoitettu oikein.
+
+Identification (Yksilöiminen)
+Kohta: md common req C.8: Resource Title
+Ohje: Tarkista, että resurssin nimi ei ole tyhjä.
+
+Kohta: md common req C.9: Resource Abstract
+Ohje: Tarkista, että resurssin tiivistelmä ei ole tyhjä.
+
+Kohta: md common req C.10: Responsible Organisation
+Ohje: Tarkista, että vastuuorganisaation tiedot on ilmoitettu oikein.
+
+Kohta: md common req C.11: Temporal Reference
+Ohje: Tarkista, että aikaviite on ilmoitettu oikein.
+
+Kohta: md common req C.12: Max One Date of Creation
+Ohje: Tarkista, että aikaviitteenä on määritelty enintään yksi luontipäivä.
+
+Kohta: md common req C.13: Not more than one Date of Last Revision
+Ohje: Tarkista, että aikaviitteenä on määritelty enintään yksi viimeisin päivitysajankohta. 
+
+Kohta: md common req C.14: Temporal Extent
+Ohje: Tarkista, että aikaviite on ilmoitettu oikein.
+
+Kohta: md common req C.15: Keyword Originating CV
+Ohje: Tarkista, että on asiasanaston tiedot on liitetty avainsanoihin oikein.
+
+Kohta: md common req C.16: Group Keywords by CV
+Ohje: Tarkista, että samasta asiasanastosta peräisin olevat avainsanat on ryhmitelty saman asiasanaston alle.
+
+Kohta: md common req C.17: Limitations on Public Access
+Ohje: Tarkista, että saatavuusrajoitteet on ilmoitettu oikein.
+
+Kohta: md common req C.18: Limitations on Public Access
+Ohje: Tarkista, että käyttörajoitteet on ilmoitettu oikein.
+
+Kohta: md common req C.19: Geographical Bounding Box
+Ohje: Tarkista, että maantieteellinen kattavuus on ilmoitettu minimisuorakaiteena. 
+
+Data Quality (Laatu)
+Kohta: md common req C.20: Dataset Conformity
+Ohje: Tarkista, että metatietodokumentissa on ilmoitettu sääntöjenmukaisuus.
+
+Kohta: md common req C.21: Dataset Conformity Specifications
+Ohje: Tarkista, että sääntöjenmukaisuudelle on määritelty viittaus INSPIRE-asetukseen, ja että viittauksessa on määritelty asetuksen otsikko ja päivämäärä.
+
+Kohta: md common req C.22: Dataset Conformity Degree
+Ohje: Tarkista, että sääntöjenmukaisuudelle on määritelty aste.
+
+Conformance Class 3: INSPIRE Spatial Data Service baseline metadata
+General metadata (Yleiset metatiedot)
+Kohta: md datasets-and-series 1.1: Resource Type
+Ohje: Tarkista, että resurssin tyyppi on palvelu.
+
+Identification (Yksilöiminen)
+Kohta: md sds 3.2: Service Identification Element
+Ohje: Tätä virhettä ei pitäisi Paikkatietohakemiston metatiedoilla ilmetä. Jos virheilmoitus kuitenkin ilmenee, ota yhteyttä INSPIRE-sihteeristöön.
+
+Kohta: md sds 3.3: Spatial Resolution
+Ohje: Tämä näytetään yleensä keltaisena. Kyseessä on vain muistutus, että sijaintitiedon erotuskyky on kuvattava resurssin tiivistelmässä, jos erotuskykyä on rajoitettu.
+
+Kohta: md sds 3.4: Spatial Data Service Category
+Ohje: Tarkista, että palvelulle on määritelty vähintään yksi paikkatietopalvelujen luokittelua kuvaava avainsana Classification of Spatial Data Services -asiasanastosta.
+
+Kohta: md sds 3.5: Spatial Data Service Type
+Ohje: Tarkista, että palvelulle on määritelty paikkatietopalvelun tyyppi.
+
+Kohta: md sds 3.6: Coupled Resource
+Ohje: Tarkista, että palvelun metatietoihin on lisätty liitännäisresurssit eli linkit palvelun kautta saatavilla olevien aineistojen metatietoihin. Tarkista, että liitännäisresurssin osoite ei ole tyhjä.
+
+Distribution (Jakelutiedot)
+Kohta: md sds 3.7: Resource Locator
+Ohje: Tarkista, että palvelun metatietoihin on määritelty resurssin osoite eli linkki palveluun. Tarkista, että osoite ei ole tyhjä.
+
+Conformance Class 4: INSPIRE Network Services Metadata
+Identification (Yksilöiminen)
+Kohta: md ns 4.1: Spatial Data Service Type
+Ohje: Tarkista, että paikkatietopalvelun tyyppi on jokin Suositellut arvot -valikossa määritellyistä.
