@@ -2,7 +2,7 @@ Paikkatietohakemiston validointityökalu tuottaa validointiraportin. 
 
 Validointiraportissa on vihreällä pohjalla kuvattu virheettömät metatiedot ja punaisella pohjalla virheelliset metatiedot. Keltaisella on kuvattu metatiedot, joita ei voida tarkistaa automaattisesti, vaan tiedontuottajan on itse tarkistettava, että metatieto on laadittu ohjeiden mukaisesti. Validointi menee läpi, vaikka keltaisella kohdalla merkittyjä kohtia ei olisi korjattu. 
 
-Alla on käyty läpi (palvelujen metatietojen)[https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-palvelun-metatiedot] validointiraportti kohta kohdalta. Jokaiseen kohtaan on liitetty linkki käyttöohjeen kohtaan, josta voit tarkistaa, miten kyseinen metatietoelementti pitäisi olla ilmoitettu.
+Alla on käyty läpi [palvelujen metatietojen](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-palvelun-metatiedot) validointiraportti kohta kohdalta. Jokaiseen kohtaan on liitetty linkki käyttöohjeen kohtaan, josta voit tarkistaa, miten kyseinen metatietoelementti pitäisi olla ilmoitettu.
 
 Jos olet validoimassa aineistojen metatietoja, siirry aineistojen metatietojen validointiraportin tulkintaohjeeseen. Validointityökalun käytöstä on erillinen ohje. 
 
