@@ -95,11 +95,11 @@ Ohje: Tarkista, että palvelulle on määritelty [paikkatietopalvelun tyyppi](ht
 Kohta: md sds 3.6: Coupled Resource
 Ohje: Tarkista, että palvelun metatietoihin on lisätty [liitännäisresurssit](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-palvelun-metatiedot#liit%C3%A4nn%C3%A4isresurssi) eli linkit palvelun kautta saatavilla olevien aineistojen metatietoihin. Tarkista, että liitännäisresurssin osoite ei ole tyhjä.
 
-Distribution (Jakelutiedot)
+## Distribution (Jakelutiedot)
 Kohta: md sds 3.7: Resource Locator
 Ohje: Tarkista, että palvelun metatietoihin on määritelty [resurssin osoite](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-palvelun-metatiedot#resurssin-osoite) eli linkki palveluun. Tarkista, että osoite ei ole tyhjä.
 
-Conformance Class 4: INSPIRE Network Services Metadata
-Identification (Yksilöiminen)
+# Conformance Class 4: INSPIRE Network Services Metadata
+## Identification (Yksilöiminen)
 Kohta: md ns 4.1: Spatial Data Service Type
 Ohje: Tarkista, että [paikkatietopalvelun tyyppi](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-palvelun-metatiedot#paikkatietopalvelun-tyyppi) on jokin Suositellut arvot -valikossa määritellyistä.
