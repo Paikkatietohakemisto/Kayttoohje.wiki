@@ -57,7 +57,7 @@ Ohje: Tarkista, että samasta asiasanastosta peräisin olevat avainsanat on ryhm
 Kohta: md common req C.17: Limitations on Public Access <br/>
 Ohje: Tarkista, että julkisen saatavuuden rajoitteet on ilmoitettu oikein. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#saatavuuden-ja-käytön-rajoitteet).
 
-Kohta: md common req C.17: Limitations on Public Access <br/>
+Kohta: md common req C.18: Limitations on Public Access <br/>
 Ohje: Tarkista, että käytön rajoitteet on ilmoitettu oikein. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#saatavuuden-ja-käytön-rajoitteet).
 
 Kohta: md common req C.19: Geographical Bounding Box <br/>
@@ -68,10 +68,10 @@ Ohje: Tarkista, että maantieteellinen kattavuus on ilmoitettu minimisuorakaitee
 Kohta: md common req C.20: Dataset Conformity <br/>
 Ohje: Tarkista, että metatietodokumentissa on ilmoitettu [sääntöjenmukaisuus](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#sääntöjenmukaisuus).
 
-Kohta: md common req C.20: Dataset Conformity Specifications <br/>
+Kohta: md common req C.21: Dataset Conformity Specifications <br/>
 Ohje: Tarkista, että sääntöjenmukaisuudelle on määritelty viittaus INSPIRE-asetukseen, ja että viittauksessa on määritelty asetuksen otsikko ja päivämäärä. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#sääntöjenmukaisuus).
 
-Kohta: md common req C.20: Dataset Conformity Degree <br/>
+Kohta: md common req C.22: Dataset Conformity Degree <br/>
 Ohje: Tarkista, että sääntöjenmukaisuudelle on määritelty aste. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#sääntöjenmukaisuus).
 
 ## Conformance Class 1: INSPIRE datasets and data set series baseline metadata
