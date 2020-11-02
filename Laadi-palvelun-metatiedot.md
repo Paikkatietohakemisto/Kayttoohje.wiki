@@ -34,16 +34,16 @@ Valitse parhaiten palveluusi sopiva metatietopohja:
 
 Jos haluat laatia palvelun metatiedot ruotsiksi, valitse "INSPIRE - metadata för geodatatjänster".
 
-Klikkaa Uusi ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
+Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
 
 ***
 
 ## Muokkaa olemassaolevaa metatietodokumenttia
 
-Klikkaa Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -valikosta Muokkaa metatietoja.
+Klikkaa Paikkatietohakemiston etusivun ylälaidassa Metatiedon laatijalle -valikosta Muokkaa metatietoja.
 
 Valitse listalta metatietodokumentti, jota haluat muokata. Löydät sen käyttämällä hakutyökaluja:
-* Vain itse tallentamasi metatietodokumentit: Klikkaa "Vain omat dokumenttini" vieressä olevaa valintaruutua ja paina suurennuslasia.
+* Vain itse tallentamasi metatietodokumentit: Klikkaa "Vain käyttäjän omat metatiedot" vieressä olevaa valintaruutua ja paina suurennuslasia.
 * Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia.
 * Haku hakuehdoilla: Valitse vasemmasta sarakkeesta sopivat hakuehdot.
 
