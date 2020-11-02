@@ -115,7 +115,7 @@ Palvelutyyppi on pakollinen tieto.
 
 ### Liitännäisresurssi
 
-Liitännäisresurssi on linkki palvelun kautta saatavilla olevan aineiston metatietoihin.
+Liitännäisresurssi on linkki kuvailtavan palvelun kautta saatavilla olevan aineiston metatietoihin.
 1. Klikkaa "+ Liitännäisresurssi".
 2. Sivun oikeaan reunaan ilmestyy Aineistot -luettelo. Klikkaa luettelon yläpuolella olevaa "+ Lisää" -painiketta.
 3. Linkki aineiston metatietoihin -ikkuna aukeaa. Etsi haluamasi aineiston metatieto hakutoiminnolla, klikkaa aineiston nimeä luettelosta ja paina alareunasta Aineisto muodostaaksesi linkin. _(Jos haluat päivittää myös kyseisen aineiston metatietoon linkin tähän palveluun, valitse "Lisää linkki aineistoon" ennen kuin painat alareunan Aineisto -painiketta. Tämä ei ole pakollista.)_
@@ -128,12 +128,13 @@ Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedo
 
 ### Avainsanat
 
-Avainsanat on tallennettu eri asiasanastoihin. Jos kyseinen asiasanasto ei ole näkyvissä, valitse asiasanasto "Lisää avainsana asiasanastosta" -pudotusvalikosta, minkä jälkeen voit valita avainsanan asiasanastosta. Klikkaa kyseisen asiasanaston kohdalla "Hae..." -tekstiä ja valitse avautuvasta pudotusvalikosta sopiva avainsana. Voit valita useamman avainsanan samasta asiasanastosta kliikkaamalla uudelleen Hae... -tekstiä.
+#### INSPIRE-teema
+Palvelun INSPIRE-teemaa/teemoja kuvaava asiasana on valittava GEMET - INSPIRE themes -asiasanastosta.
 
 #### Paikkatietopalvelujen luokittelu
-Palveluille on valittava paikkatietopalvelun luokka "INSPIRE Service taxonomy"-asiasanastosta. 
+Palveluille on valittava paikkatietopalvelun luokka "INSPIRE Service taxonomy"-asiasanastosta. Esimerkiksi WMS-palvelulle luokka on infoMapAccessService.
 
-Lisäksi palvelulle on kirjattava paikkatietopalvelun luokka "Classification of Spatial Data Services"-asiasanastosta. Valitse asiasana [sanastosta (pdf)](https://www.paikkatietoikkuna.fi/documents/108478/f01db7b1-8669-4836-9474-7c79fb3f779f) ja kirjoita se tekstikenttään.
+Lisäksi paikkatietopalvelun luokan voi tallentaa selkokielisenä valitsemalla palveluluokkaa vastaavan selkokielisen arvon "Classification of Spatial Data Services"-asiasanastosta. Valitse asiasana [sanastosta (pdf)](https://www.paikkatietoikkuna.fi/documents/108478/f01db7b1-8669-4836-9474-7c79fb3f779f) ja kirjoita se tekstikenttään.
 
 #### Avoimet aineistot
 
@@ -141,22 +142,19 @@ Jos palvelu on avoimesti saatavilla, sille on annettava avainsana "avoindata.fi"
 
 #### Ei-INSPIRE-aineistot
 
-Jos palvelu ei ole INSPIRE-palvelu, , sille on annettava avainsana "Ei-Inspire" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatietoja ei viedä Euroopan Komission [INSPIRE Geoportal](https://inspire-geoportal.ec.europa.eu/) -palveluun.
+Jos palvelu ei ole INSPIRE-palvelu, sille on annettava avainsana "Ei-Inspire" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatietoja ei viedä Euroopan Komission [INSPIRE Geoportal](https://inspire-geoportal.ec.europa.eu/) -palveluun.
 
 ***
 
 ### Maantieteellinen kattavuus
 
-Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella.
+Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella. Tieto tulee tallentaa, jos palvelulla on selkeä sijainnillinen kattavuus.
 
 Voit määritellä maantieteellisen kattavuuden usealla tavalla:
 * Kirjoita koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
 * Klikkaa "Piirrä kattavuus" ja piirrä kartalle minimisuorakaide maantieteellistä kattavuutta vastaavaan kohtaan.
-* Valitse avainsanaksi hallinnollisen yksikön (esimerkiksi kunnan tai maakunnan) nimi, jolloin minimisuorakaide määritellään automaattisesti sen perusteella.
 
-Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen.
 
-Maantieteellinen kattavuus on pakollinen tieto, joille voidaan määritellä maantieteellinen kattavuus. Voit valita useampia minimisuorakaiteita "+ Maantieteellinen kattavuus (minimisuorakaide)"-painikkeella.
 
 ***
 
@@ -168,17 +166,17 @@ Valitse päivämäärälle pudotusvalikosta tyyppi (julkaisu / päivitys / luont
 
 Päivämäärä on pakollinen tieto. Voit lisätä useamman päivämäärän "+ Aikaviite"-painikkeella.
 
-Päivämäärän lisäksi voit määritellä ajallisen kattavuuden. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden "+ Ajallinen kattavuus"-painikkeella.
+Päivämäärän lisäksi voit määritellä ajallisen kattavuuden. Se kertoo , miltä ajanjaksolta palvelun tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden "+ Ajallinen kattavuus"-painikkeella.
 
 ***
 
 ### Sääntöjenmukaisuus
 
-Sääntöjenmukaisuus kertoo, onko palvelu INSPIRE-vaatimusten mukainen. Elementtiryhmä muodostuu kolmesta elementistä: otsikosta, päivämäärästä ja sääntöjenmukaisuuden asteesta. 
+Sääntöjenmukaisuus kertoo, onko palvelu INSPIRE-vaatimusten mukainen. Elementtiryhmä muodostuu neljästa elementistä: otsikosta, päivämäärästä, selitteestä ja sääntöjenmukaisuuden asteesta. 
 
 Otsikko on sen Euroopan komission asetuksen, jossa määritellään INSPIRE-vaatimukset kyseiselle palvelutyypille, nimi. Päivämäärä on asetuksen julkaisupäivämäärä. Otsikko ja päivämäärä ovat metatietopohjissa valmiina ja niitä ei tarvitse muuttaa.
 
-Sääntöjenmukaisuuden aste kertoo, onko palvelu vaatimusten mukainen, jos sääntöjenmukaisuutta on arvioitu. Valitse sopiva vaihtoehto. 
+Sääntöjenmukaisuuden aste kertoo, onko palvelu vaatimusten mukainen, jos sääntöjenmukaisuutta on arvioitu. Valitse sopiva vaihtoehto. Lisäksi selitekenttään tulisi kirjoittaa tekstimuotoinen kuvaus esim. "Palvelu ei ole INSPIREn vaatimusten mukainen".
 
 Sääntöjenmukaisuus on pakollinen tieto.
 
@@ -187,12 +185,12 @@ Sääntöjenmukaisuus on pakollinen tieto.
 ### Saatavuus- ja käyttörajoitteet
 
 #### Saatavuusrajoitteet
-Saatavuusrajoitteet kertovat, onko aineisto julkista saatavuutta rajoitettu. 
+Saatavuusrajoitteet kertovat, onko palvelun julkista saatavuutta rajoitettu. 
 
 Klikkaa tekstikenttää ja valitse sopiva vaihtoehto.
 
 ####  Käyttörajoitteet
-Käyttörajoitteet kertovat, onko aineiston käyttöä rajoitettu esimerkiksi lisenssiehdoilla tai muilla sopimuksilla.
+Käyttörajoitteet kertovat, onko palvelun käyttöä rajoitettu esimerkiksi lisenssiehdoilla tai muilla sopimuksilla.
 
 Klikkaa tekstikenttää ja valitse sopiva vaihtoehto.
 
@@ -206,7 +204,7 @@ Rajoitteet on kirjattu uudella tavalla keväästä 2020 lähtien. Jos metatietod
 
 ### Vastuuorganisaatio
 
-Vastuuorganisaatio on aineiston luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
+Vastuuorganisaatio on palvelun luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
 
 Kerro organisaation nimi, sähköpostiosoite ja rooli.
 
@@ -216,8 +214,6 @@ Vähintään yhden vastuuorganisaation rooli on oltava "haltija".
 
 Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation.
 
-**Huom!** Muistathan täyttää myös [metatiedosta vastaavan tahon](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-yhteystaho) tiedot. 
-
 ***
 
 ### Metatiedon metatiedot
@@ -226,7 +222,7 @@ Metatiedon metatiedot ovat metatietodokumentista kertovia tietoja, joita ovat me
 
 #### Metatiedon yhteystaho
 
-Metatiedon yhteystaho on aineiston metatiedoista vastaavan organisaatio.
+Metatiedon yhteystaho on palvelun metatiedoista vastaavan organisaatio.
 
 Kerro organisaation nimi, sähköpostiosoite ja rooli.
 
@@ -234,12 +230,10 @@ Sähköpostiosoitteen olisi hyvä olla organisaation yleinen sähköpostiosoite,
 
 Metatiedon yhteystahon rooli on oltava "yhteystaho". Metatietopohjiin tämä on tallennettu automaattisesti.
 
-**Huom!** Muistathan täyttää myös [vastuuorganisaation](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vastuuorganisaatio) tiedot. 
-
 #### Metatiedon päivämäärä
 Metatiedon päivämäärä on päivämäärä, jolloin metatietoja on viimeksi päivitetty.
 
-Paikkatietohakemisto päivittää päivämäärän automaattisesti, kun tallennat metatietodokumentin. Valitse tallentaessasi "Pieni muutos", jos et halua muuttaa päivämäärää.
+Paikkatietohakemisto päivittää päivämäärän automaattisesti, kun tallennat metatietodokumentin.
 
 #### Metatiedon kieli
 Metatiedon kieli on kieli, jolla metatietodokumentti on laadittu.
