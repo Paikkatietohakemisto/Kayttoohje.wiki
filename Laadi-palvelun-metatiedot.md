@@ -95,15 +95,11 @@ Jos laadit metatietoja ATOM-syötteelle, valitse Suositellut arvot -valikosta "I
 
 Resurssin osoite on pakollinen tieto. Voit lisätä useamman linkin "+ Resurssin osoite"-painikkeella.
 
-#### Liitännäisresurssi
+#### Vertausjärjestelmä
+Vertausjärjestelmä määrittelee, missä koordinaattijärjestelmissä palvelu tarjoaa aineistoja. Koordinaattijärjestelmä ei ole  pakollinen tieto palvelulle. Voit lisätä aineistolle yhden tai useita koordinaattijärjestelmiä, jos tieto on mielestäsi oleellinen.
 
-Liitännäisresurssi on linkki palvelun kautta saatavilla olevan aineiston metatietoihin.
-1. Klikkaa "+ Liitännäisresurssi".
-1. Kirjoita aukenevaan tekstikenttään linkki aineiston metatietoihin. 
-
-Voit lisätä linkin yhden tai useamman palvelun metatietoihin.
-
-Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedot.
+Klikkaa "+ Koordinaattijärjestelmä".
+Valitse aukenevasta listasta koordinaattijärjestelmä.
 
 ***
 
@@ -113,7 +109,20 @@ Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedo
 
 Valitse palvelun tyyppi Suositellut arvot -valikosta.
 
-Paikkatietopalvelun tyyppi on pakollinen tieto.
+Palvelutyyppi on pakollinen tieto.
+
+***
+
+#### Liitännäisresurssi
+
+Liitännäisresurssi on linkki palvelun kautta saatavilla olevan aineiston metatietoihin.
+1. Klikkaa "+ Liitännäisresurssi".
+2. Sivun oikeaan reunaan ilmestyy Aineistot -luettelo. Klikkaa luettelon yläpuolella olevaa "+ Lisää" -painiketta.
+3. Linkki aineiston metatietoihin -ikkuna aukeaa. Etsi haluamasi aineiston metatieto hakutoiminnolla, klikkaa aineiston nimeä luettelosta ja paina alareunasta Aineisto muodostaaksesi linkin. Jos haluat päivittää myös kyseisen aineiston metatietoon linkin tähän palveluun, valitse "Lisää linkki aineistoon" ennen kuin painat alareunan Aineisto -painiketta.
+
+Voit lisätä linkin yhden tai useamman palvelun metatietoihin.
+
+Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedot.
 
 ***
 
