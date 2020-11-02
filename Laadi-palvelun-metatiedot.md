@@ -19,7 +19,7 @@
 
 ## Luo uusi metatietodokumentti
 
-Klikkaa Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -valikosta Uusi metatietodokumentti.
+Klikkaa Paikkatietohakemiston etusivun ylälaidassa Metatiedon laatijalle -valikosta Uusi metatieto.
 
 Valitse parhaiten palveluusi sopiva metatietopohja:
 * INSPIRE-katselupalvelu: Valitse "INSPIRE - metatiedot WMS-palvelulle".
