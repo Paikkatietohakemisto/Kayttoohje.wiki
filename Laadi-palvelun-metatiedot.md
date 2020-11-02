@@ -103,6 +103,16 @@ Valitse aukenevasta listasta koordinaattijärjestelmä.
 
 ***
 
+### Luokittelu
+
+#### Paikkatietopalvelun tyyppi
+
+Valitse palvelun tyyppi Suositellut arvot -valikosta.
+
+Palvelutyyppi on pakollinen tieto.
+
+***
+
 ### Liitännäisresurssi
 
 Liitännäisresurssi on linkki palvelun kautta saatavilla olevan aineiston metatietoihin.
@@ -113,16 +123,6 @@ Liitännäisresurssi on linkki palvelun kautta saatavilla olevan aineiston metat
 Voit lisätä linkin yhden tai useamman aineiston metatietoihin.
 
 Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedot.
-
-***
-
-### Luokittelu
-
-#### Paikkatietopalvelun tyyppi
-
-Valitse palvelun tyyppi Suositellut arvot -valikosta.
-
-Palvelutyyppi on pakollinen tieto.
 
 ***
 
