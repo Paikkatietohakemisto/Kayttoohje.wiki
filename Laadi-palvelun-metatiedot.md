@@ -108,9 +108,10 @@ Valitse aukenevasta listasta koordinaattijärjestelmä.
 Liitännäisresurssi on linkki palvelun kautta saatavilla olevan aineiston metatietoihin.
 1. Klikkaa "+ Liitännäisresurssi".
 2. Sivun oikeaan reunaan ilmestyy Aineistot -luettelo. Klikkaa luettelon yläpuolella olevaa "+ Lisää" -painiketta.
-3. Linkki aineiston metatietoihin -ikkuna aukeaa. Etsi haluamasi aineiston metatieto hakutoiminnolla, klikkaa aineiston nimeä luettelosta ja paina alareunasta Aineisto muodostaaksesi linkin. Jos haluat päivittää myös kyseisen aineiston metatietoon linkin tähän palveluun, valitse "Lisää linkki aineistoon" ennen kuin painat alareunan Aineisto -painiketta.
+3. Linkki aineiston metatietoihin -ikkuna aukeaa. Etsi haluamasi aineiston metatieto hakutoiminnolla, klikkaa aineiston nimeä luettelosta ja paina alareunasta Aineisto muodostaaksesi linkin. 
+* Jos haluat päivittää myös kyseisen aineiston metatietoon linkin tähän palveluun, valitse "Lisää linkki aineistoon" ennen kuin painat alareunan Aineisto -painiketta. Tämä ei ole pakollista.
 
-Voit lisätä linkin yhden tai useamman palvelun metatietoihin.
+Voit lisätä linkin yhden tai useamman aineiston metatietoihin.
 
 Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedot.
 
