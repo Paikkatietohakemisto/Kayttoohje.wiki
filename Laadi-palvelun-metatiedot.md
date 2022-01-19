@@ -132,13 +132,17 @@ Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedo
 Palvelun INSPIRE-teemaa/teemoja kuvaava asiasana on valittava GEMET - INSPIRE themes -asiasanastosta.
 
 #### Paikkatietopalvelujen luokittelu
-Palveluille on valittava paikkatietopalvelun luokka "INSPIRE Service taxonomy"-asiasanastosta. Esimerkiksi WMS-palvelulle luokka on infoMapAccessService.
+Palveluille on valittava paikkatietopalvelun luokka "INSPIRE Service taxonomy"-asiasanastosta. Esimerkiksi WMS-palvelulle luokka on "infoMapAccessService", Atom-syötteelle "infoProductAccessService" ja WFS-palvelulle "infoFeatureAccessService".
 
-Lisäksi paikkatietopalvelun luokan voi tallentaa selkokielisenä valitsemalla palveluluokkaa vastaavan selkokielisen arvon "Classification of Spatial Data Services"-asiasanastosta. Valitse asiasana [sanastosta (pdf)](https://www.paikkatietoikkuna.fi/documents/108478/f01db7b1-8669-4836-9474-7c79fb3f779f) ja kirjoita se tekstikenttään.
+Lisäksi määrittele luokka selkokielisenä valitsemalla palveluluokkaa vastaava avainsana ["Paikkatietopalvelut"-asiasanastosta (pdf)](https://www.paikkatietoikkuna.fi/documents/108478/f01db7b1-8669-4836-9474-7c79fb3f779f). Valitse avainsanaksi WMS-palvelulle "Karttakuvapalvelu", Atom-syötteelle "Tietotuotepalvelu" ja WFS-palvelulle "Tietokohdepalvelu".
 
 #### Avoimet aineistot
 
 Jos palvelu on avoimesti saatavilla, sille on annettava avainsana "avoindata.fi" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatiedot esitetään [avoindata.fi](http://www.avoindata.fi)-palvelussa.
+
+#### Kunnan nimi
+
+Jos kyseessä on kunnan palvelu, lisää kunnan nimi "Hallinnolliset yksiköt" -avainsanastosta. Myöhemmin aineiston maantieteellinen kattavuus voidaan määritellä automaattisesti tämän avainsanan perusteella.
 
 #### Ei-INSPIRE-aineistot
 
