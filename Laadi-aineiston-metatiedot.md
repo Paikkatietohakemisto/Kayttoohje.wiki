@@ -87,7 +87,7 @@ Resurssin tyyppi on pakollinen tieto. Voit lisätä useamman tyypin "+ Hierarkia
 
 Resurssin osoite on linkki lisätietoon aineistosta, katselupalveluun tai latauspalveluun. Kirjoita ensimmäiseen kenttään verkko-osoite ja valitse tämän jälkeen Suositellut arvot -listalta sopiva palvelun tyyppi. Voit tarvittaessa jättää palvelun tyypin tyhjäksi.
 
-Resurssin osoite on pakollinen tieto, jos linkki on saatavilla. Susoittelemme lisäämään linkit kaikkiin niihin katselu- ja latauspalveluihin, joissa aineisto on saatavilla. Voit lisätä useamman osoitteen "+ Resurssin osoite"-painikkeella.
+Resurssin osoite on pakollinen tieto, jos linkki on saatavilla. Suosittelemme lisäämään linkit kaikkiin niihin katselu- ja latauspalveluihin, joissa aineisto on saatavilla. Voit lisätä useamman osoitteen "+ Resurssin osoite"-painikkeella.
 
 #### Yksilöivä resurssitunniste
 
