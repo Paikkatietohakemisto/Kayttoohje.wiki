@@ -1,4 +1,4 @@
-Oletko päivittämässä INSPIRE-metatietoja Paikkatietohakemistoon? Tässä ohjeessa kerromme, mitä puutteita metatiedoissa useimmiten on. Käy tarkistuslista läpi oman organisaatiosi metatietojen osalta ja täydennä tai korjaa niitä tarvittaessa.  
+Oletko päivittämässä INSPIRE-metatietoja [Paikkatietohakemistoon](www.paikkatietohakemisto.fi)? Tässä ohjeessa kerromme, mitä puutteita metatiedoissa useimmiten on. Käy tarkistuslista läpi oman organisaatiosi metatietojen osalta ja täydennä tai korjaa niitä tarvittaessa.  
 
 Muistathan pitää mielessä myös käyttäjän näkökulman! Mitä asioita käyttäjä haluaisi tietää organisaationne aineistoista tai palveluista? Mitkä linkit auttaisivat käyttäjää löytämään paremmin tarvitsemansa tiedot ja palvelut mahdollisimman helposti ja luotettavasti? 
 
