@@ -32,7 +32,7 @@ Tarkista, että aineistolle on määritelty seuraavat avainsanat:
 
 * Alueellinen/Kansallinen: Valitse Alueellinen laajuus -asiasanastosta 'Kansallinen' koko Suomea kattaville aineistoille ja 'Alueellinen' muille aineistoille.
 
-* Ei-Inspire: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä ei ole INSPIREn piiriin kuuluva aineisto. Katso [kuntien INSPRIE-velvoitteet](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/inspire-velvoitetulle#kunnat).
+* Ei-Inspire: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä ei ole INSPIREn piiriin kuuluva aineisto. Katso [kuntien INSPIRIE-velvoitteet](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/inspire-velvoitetulle#kunnat).
 
 * Avoindata.fi: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä on avoin aineisto. Aineisto on avointa, mikäli siihen ei liity saatavuusehtoja ja siihen sovelletaan avoimen datan lisenssiä kuten CC BY 4.0, joka mahdollistaa myös kaupallista käyttöä.
 
