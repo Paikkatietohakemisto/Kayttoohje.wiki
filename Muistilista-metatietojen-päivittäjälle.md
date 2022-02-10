@@ -28,7 +28,7 @@ Tämä on uusi metatietoelementti. Valitse sopiva vaihtoehto alasvetovalikosta. 
 
 Tarkista, että aineistolle on määritelty seuraavat avainsanat: 
 
-* INSPIRE-teema: Valitse 'GEMET - INSPIRE themes, version 1.0' -asiasanastosta avainsana, jo(t)ka vastaa(vat) aineiston teemaa kansallisessa aineistoluettelossa. Käytä apuna kansallista aineistoluetteloa. Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
+* INSPIRE-teema: Valitse 'GEMET - INSPIRE themes, version 1.0' -asiasanastosta avainsana, jo(t)ka parhaiten vastaa(vat) aineiston teemaa kansallisessa aineistoluettelossa. Käytä apuna kansallista aineistoluetteloa tai Paikkatietoikkunan karttatasojen aiheluokituksesta. Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
 
 * Ei-Inspire: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä ei ole INSPIREn piiriin kuuluva aineisto. 
 
@@ -44,7 +44,7 @@ Valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi avainsanaksi. Koordi
 
 **Saatavuus- ja käyttörajoitteet**
 
-Rajoitteiden ilmoittamistapa on muuttunut keväällä 2020. Helpoin tapa saada rajoitteet korjattua on poistaa kaikki nykyiset rajoitteet ja valita sen jälkeen alasvetolaatikoista sopivimmat vaihtoehdot.
+Rajoitteiden ilmoittamistapa on muuttunut keväällä 2020. Helpoin tapa saada rajoitteet korjattua on poistaa kaikki nykyiset rajoitteet ja valita sen jälkeen alasvetovalikosta sopivimmat vaihtoehdot.
 
 Jos on tarpeen säilyttää jokin olemassa oleva tieto, katso tästä [videosta](https://www.youtube.com/watch?v=EEcL4KtTNok), miten saat päivitettyä ko. tiedot uusien vaatimusten mukaisiksi. 
 
@@ -96,7 +96,7 @@ Valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi avainsanaksi. Koordi
 
 **Saatavuus- ja käyttörajoitteet**
 
-Rajoitteiden ilmoittamistapa on muuttunut keväällä 2020. Helpoin tapa saada rajoitteet korjattua on poistaa kaikki nykyiset rajoitteet ja valita sen jälkeen alasvetolaatikoista sopivimmat vaihtoehdot.
+Rajoitteiden ilmoittamistapa on muuttunut keväällä 2020. Helpoin tapa saada rajoitteet korjattua on poistaa kaikki nykyiset rajoitteet ja valita sen jälkeen alasvetovalikoista sopivimmat vaihtoehdot.
 
 Jos on tarpeen säilyttää jokin olemassa oleva tieto, katso tästä [videosta](https://www.youtube.com/watch?v=EEcL4KtTNok), miten saat päivitettyä ko. tiedot uusien vaatimusten mukaisiksi. 
 
