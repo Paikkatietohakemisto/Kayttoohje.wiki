@@ -10,7 +10,7 @@ Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, 
 
 **Resussin osoite**
 
-Tarkista linkit. Korjaa ja täydennä tarvittaessa. Voit halutessasi lisätä useamman linkin. 
+Tarkista linkit. Korjaa ja täydennä tarvittaessa. Voit halutessasi lisätä useamman linkin. Kirjoita mahdollinen linkki aineistoa tarjoavaan rajapintapalveluun Get Capabilities muodossa. Voit myös lisätä linkin palveluun, josta ko. aineisto on saatavilla, vaikka palvelu ei ole oman organisaatiosi ylläpidossa, esimerkiksi opiskelijoille suunnattu Paituli-palvelu.
 
 **Sijainnin esitystapa**
 
@@ -32,7 +32,7 @@ Tarkista, että palvelulle on määritelty seuraavat avainsanat:
 
 * Ei-Inspire: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä ei ole INSPIREn piiriin kuuluva aineisto. 
 
-* Avoindata.fi: Valitse tämä avainsana palvelulle, jos kyseessä on avoin aineisto. 
+* Avoindata.fi: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä on avoin aineisto. Aineisto on avointa, mikäli siihen ei liity saatavuusehtoja ja siihen sovelletaan avoimen datan lisenssiä kuten CC BY 4.0, joka mahdollistaa myös kaupallista käyttöä.
 
 * Kunnan nimi: Jos kyseessä on kunnan tarjoama aineisto, valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi. 
 
@@ -40,24 +40,22 @@ Lisäksi suosituksena on käyttää muita Paikkatietohakemiston asiasanaston ava
 
 **Maantieteellinen kattavuus (koordinaatit)**
 
-Valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi avainsanaksi. Koordinaatit päivittyvät valinnan mukaiseksi seuraavassa Paikkatietohakemiston versionpäivityksessä. 
+Valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi avainsanaksi. Koordinaatit päivittyvät valinnan mukaiseksi seuraavassa Paikkatietohakemiston versionpäivityksessä. Poista mahdolliset muut kunnan nimeen viittaavat avainsanat.
 
-**Saatavuusrajoitteet**
+**Saatavuus- ja käyttörajoitteet**
 
-Rajoitteiden ilmoittamistapa on muuttunut keväällä 2020. Katso tästä [videosta](https://www.youtube.com/watch?v=EEcL4KtTNok), miten saat päivitettyä tiedot uusien vaatimusten mukaisiksi. 
+Rajoitteiden ilmoittamistapa on muuttunut keväällä 2020. Helpoin tapa rajoitteet korjattua, on poistaa kaikki nykyiset rajoitteet, ja valita sen jälkeen
 
-**Käyttörajoitteet**
+Jos on tarpeen säilyttää jokin olemassaoleva tieto, katso tästä [videosta](https://www.youtube.com/watch?v=EEcL4KtTNok), miten saat päivitettyä ko. tiedot uusien vaatimusten mukaisiksi. 
 
-Rajoitteiden ilmoittamistapa on muuttunut keväällä 2020. Katso tästä [videosta](https://www.youtube.com/watch?v=EEcL4KtTNok), miten saat päivitettyä tiedot uusien vaatimusten mukaisiksi.
-
-Jos mikään annetuista vaihtoehdoista ei sovellu aineistolle, lähetä pyyntö lisätä käyttörajoitteen lisäämisestä sähköpostitse Maanmittauslaitokselle osoitteeseen metatieto@maanmittauslaitos.fi. Kerro sähköpostissa, minkä tekstin haluat lisättäväksi vaihtoehtoihin ja mistä www-osoitteesta käyttöehdot löytyvät. Käyttäjä ei voi itse lisätä linkkiä. 
+Jos mikään annetuista käyttövaihtoehdoista ei sovellu aineistolle, lähetä pyyntö käyttörajoitteen lisäämisestä sähköpostitse Maanmittauslaitokselle osoitteeseen metatieto@maanmittauslaitos.fi. Kerro sähköpostissa, minkä tekstin haluat lisättäväksi vaihtoehtoihin ja mistä www-osoitteesta käyttöehdot löytyvät. Käyttäjä ei voi itse lisätä linkkiä. 
 
 **Vastuuorganisaation nimi ja rooli**
 
 Tee seuraavat tarkistukset:
 * Tarkista vastuuorganisaation nimi ja mieti voisiko sitä lyhentää. 
 * Tarkista, että sähköpostiosoite on ajan tasalla ja ei henkilöriippuvainen.
-* Tarkista, että yhden vastuuorganisaation rooli on ’haltija’ (custodian). 
+* Valitse sopivin vaihtoehto vastuuorganisaation roolista ko. aineistoon liittyen. 
 
 **Metatiedoista vastaava organisaatio**
 
@@ -74,7 +72,7 @@ Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, 
 
 **Resussin osoite**
 
-Tarkista linkit. Korjaa ja täydennä tarvittaessa. Voit halutessasi lisätä useamman linkin. Linkki on yleensä rajapintapalvelun (esim. WMS) osoite.
+Tarkista linkit. Korjaa ja täydennä tarvittaessa. Voit halutessasi lisätä useamman linkin. Linkki on yleensä rajapintapalvelun (esim. WMS) osoite Get Capabilities muodossa.
 
 **Avainsanat**
 
@@ -84,7 +82,7 @@ Tarkista, että palvelulle on määritelty seuraavat avainsanat:
 
 * Ei-Inspire: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä ei ole INSPIRE-palvelu (WMS, WFS, Atom-syöte). 
 
-* Avoindata.fi: Valitse tämä avainsana palvelulle, jos kyseessä on avoin palvelu. 
+* Avoindata.fi: Valitse tämä avainsana palvelulle, jos kyseessä on avoin palvelu. Palvelu on avoin, mikäli siihen ei liity saatavuusehtoja ja siihen sovelletaan avoimen datan lisenssiä kuten CC BY 4.0, joka mahdollistaa myös kaupallista käyttöä.
 
 * Kunnan nimi: Jos kyseessä on kunnan tarjoama palvelu, valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi. 
 
