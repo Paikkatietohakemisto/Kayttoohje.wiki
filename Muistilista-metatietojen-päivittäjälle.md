@@ -28,7 +28,9 @@ Tämä on uusi metatietoelementti. Valitse sopiva vaihtoehto alasvetovalikosta. 
 
 Tarkista, että aineistolle on määritelty seuraavat avainsanat: 
 
-* INSPIRE-teema: Valitse 'GEMET - INSPIRE themes, version 1.0' -asiasanastosta avainsana, jo(t)ka parhaiten vastaa(vat) aineiston teemaa kansallisessa aineistoluettelossa. Käytä apuna kansallista aineistoluetteloa tai Paikkatietoikkunan karttatasojen aiheluokituksesta. Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
+* INSPIRE-teema: Valitse GEMET - INSPIRE themes, version 1.0 -asiasanastosta avainsana, jo(t)ka parhaiten vastaa(vat) aineiston teemaa kansallisessa aineistoluettelossa. Käytä apuna kansallista aineistoluetteloa tai Paikkatietoikkunan karttatasojen aiheluokituksesta. Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
+
+* Alueellinen/Kansallinen: Valitse Alueellinen laajuus -asiasanastosta 'Kansallinen' koko Suomea kattaville aineistoille ja 'Alueellinen' muille aineistoille.
 
 * Ei-Inspire: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä ei ole INSPIREn piiriin kuuluva aineisto. 
 
@@ -78,9 +80,11 @@ Tarkista linkit. Korjaa ja täydennä tarvittaessa. Voit halutessasi lisätä us
 
 Tarkista, että palvelulle on määritelty seuraavat avainsanat: 
 
-* Paikkatietopalvelun luokka (INSPIRE Service Taxonomy): Valitse yksi avainsana [INSPIRE-koodiluettelosta](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). Suosituksena on, että valitset jonkin seuraavista vaihtoehdoista palvelun tyypin mukaan: 1) WMS-palvelu: infoMapAccessService (Karttakuvapalvelu), 2) Atom-syöte: infoProductAccessService (Tietotuotepalvelu) ja 3) WFS-palvelu: infoFeatureAccessService (Tietokohdepalvelu). 
+* Paikkatietopalvelujen luokittelu (INSPIRE Service Taxonomy): Valitse yksi avainsana [INSPIRE-koodiluettelosta](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). Suosituksena on, että valitset jonkin seuraavista vaihtoehdoista palvelun tyypin mukaan: 1) WMS-palvelu: infoMapAccessService (Karttakuvapalvelu), 2) Atom-syöte: infoProductAccessService (Tietotuotepalvelu) ja 3) WFS-palvelu: infoFeatureAccessService (Tietokohdepalvelu). 
 
-* INSPIRE-teema: Valitse 'GEMET - INSPIRE themes, version 1.0' -asiasanastosta avainsana, kertoen, minkä INSPRIE-teemojen aineistot ovat saatavilla palvelusta, mikäli palvelu tarjoaa sellaisia. Käytä apuna kansallista aineistoluetteloa. Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
+* Paikkatietopalvelun tyyppi suomeksi: Valitse sopivin vaihtoehto Paikkatietopalvelut -asiasanastosta. Valitse esimerkiksi WMS-palvelun osalta Karttakuvapalvelu, Atom-syötteen osalta Tietotuotepalvelu ja WFS-palvelun osalta Tietokohdepalvelu.
+
+* INSPIRE-teema: Valitse GEMET - INSPIRE themes, version 1.0 -asiasanastosta avainsana, kertoen, minkä INSPRIE-teemojen aineistot ovat saatavilla palvelusta, mikäli palvelu tarjoaa sellaisia. Käytä apuna kansallista aineistoluetteloa. Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
 
 * Ei-Inspire: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä ei ole INSPIRE-palvelu (WMS, WFS, Atom-syöte). 
 
