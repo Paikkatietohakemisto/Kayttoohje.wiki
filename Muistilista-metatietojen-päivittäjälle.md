@@ -6,7 +6,7 @@ Muistathan pitää mielessä myös käyttäjän näkökulman! Mitä asioita käy
 
 **Aineiston nimi**
 
-Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämääriin. Harkitse myös, voisiko aineisto nimi olla vastaava kuin [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). 
+Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämääriin. Harkitse myös, voisiko aineisto nimi olla vastaava kuin [[kansallisessa aineistoluettelossa]((https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo)]. 
 
 **Resurssin osoite**
 
