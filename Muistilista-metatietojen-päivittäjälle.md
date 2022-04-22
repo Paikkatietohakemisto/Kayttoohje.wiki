@@ -8,9 +8,29 @@ Muistathan pitää mielessä myös käyttäjän näkökulman! Mitä asioita käy
 
 Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämääriin. Harkitse myös, voisiko aineisto nimi olla vastaava kuin [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). 
 
+**Resurssin tiivistelmä**
+
+Tarkista, että tiedot ovat ajan tasalla.
+
+**Resurssin tyyppi tyyppi**
+
+Tarkista, että on se on 'Tietoaineisto'
+
 **Resurssin osoite**
 
-Tarkista linkit. Korjaa ja täydennä tarvittaessa. Voit halutessasi lisätä useamman linkin. Kirjoita mahdollinen linkki aineistoa tarjoavaan rajapintapalveluun Get Capabilities muodossa. Voit myös lisätä linkin palveluun, josta ko. aineisto on saatavilla, vaikka palvelu ei ole oman organisaatiosi ylläpidossa, esimerkiksi opiskelijoille suunnattu Paituli-palvelu.
+Tarkista linkit. Korjaa ja täydennä tarvittaessa. Voit halutessasi lisätä useamman linkin helpottaaksesi, että asiakas löytää tarvitsemansa tiedon tai palvelun. 
+
+Kirjoita mahdollinen linkki aineistoa tarjoavaan rajapintapalveluun Get Capabilities muodossa tarvittaessa lisäämällä ?request=GetCapabilities&service=WMS tai ?request=GetCapabilities&service=WFS osoitteen perään. Tarkenna valitsemalla Suositellut arvot-alasvetolaatikosta sopivin vaihtoehto, esim. WMS-palvelun osalta 'WMS-palvelu', WFS-palvelun osalta 'WFS-palvelu', INSPIRE-ATOM-syötteen osalta 'INSPIRE-ATOM' tai karttapalvelun tai muun verkkopalvelun osoitteen osalta 'URL-osoite'.
+
+Voit myös lisätä linkin palveluun, josta ko. aineisto on saatavilla, vaikka palvelu ei ole oman organisaatiosi ylläpidossa, esimerkiksi opiskelijoille suunnattu Paituli-palvelu.
+
+**Tunniste**
+
+Pakollinen tieto. Tiedon tulisi olla muodossa http://paikkatiedot.fi/so/1000000 tai 100000.
+
+**Resurssin kieli**
+
+Pakollinen tieto. Suomenkielisten metatietojen arvo on 'fin'. Kaksikielisten esim. 'fin' ja 'swe'
 
 **Sijainnin esitystapa**
 
@@ -18,9 +38,9 @@ Tämä on uusi metatietoelementti. Valitse sopiva vaihtoehto alasvetovalikosta. 
 
 **Koodaus**
 
-Tämä on uusi metatietoelementti. Valitse sopiva vaihtoehto alasvetovalikosta. Voit valita useamman vaihtoehdon. 
+Tämä on uusi metatietoelementti. Valitse sopiva vaihtoehto alasvetovalikosta. Voit valita useamman vaihtoehdon. Älä syötä käsin tietoa versiosta tai käytetystä spesifikaatiosta.
 
-**Vertausjärjestelmä / Koordinaattijärjestelmä**
+**Koordinaattijärjestelmä**
 
 Tämä on uusi metatietoelementti. Valitse sopiva vaihtoehto alasvetovalikosta. Voit valita useamman vaihtoehdon. 
 
@@ -36,13 +56,27 @@ Tarkista, että aineistolle on määritelty seuraavat avainsanat:
 
 * Avoindata.fi: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä on avoin aineisto. Aineisto on avointa, mikäli siihen ei liity saatavuusehtoja ja siihen sovelletaan avoimen datan lisenssiä kuten CC BY 4.0, joka mahdollistaa myös kaupallista käyttöä.
 
-* Kunnan nimi: Jos kyseessä on kunnan tarjoama aineisto, valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi. 
+* Kunnan nimi: Jos kyseessä on kunnan tarjoama aineisto, valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi. Saat lisättyä ko. asiasanaston JHS-näkymässä silmän kuvasta oikeassa yläkulmassa.
 
 Lisäksi suosituksena on käyttää muita Paikkatietohakemiston asiasanaston avainsanoja tarpeen mukaan. Jos sopivaa avainsanaa ei löydy, pyydä lisäämään se lähettämällä sähköpostia osoitteeseen metatieto@maanmittauslaitos.fi. 
 
 **Maantieteellinen kattavuus (koordinaatit)**
 
 Valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi avainsanaksi. Koordinaatit päivittyvät valinnan mukaiseksi seuraavassa Paikkatietohakemiston versionpäivityksessä. Poista mahdolliset muut kunnan nimeen viittaavat avainsanat.
+
+**Sääntöjenmukaisuus**
+
+Tarkista onko sääntöjenmukaisuustieto olemassa ja ajan tasalla INSPIRE-aineisojen osalta.
+
+Teknisen määrittelyn otsikko tulisi olla: 'KOMISSION ASETUS (EU) N:o 1089/2010, annettu 23 päivänä marraskuuta 2010, Euroopan parlamentin ja neuvoston direktiivin 2007/2/EY täytäntöönpanosta paikkatietoaineistojen ja -palvelujen yhteentoimivuuden osalta'
+
+Teknisen määrittelyn URL tulisi olla: 'http://data.europa.eu/eli/reg/2010/1089'
+
+Päivämäärän tulisi olla: '08.12.2010'
+
+Selitys tulisi olla 'Aineisto ei ole INSPIRE-tietotuotemäärittelyn mukainen' tai 'Aineisto on INSPIRE-tietotuotemäärittelyn mukainen'
+
+Sääntöjenmukainen tulisi olla 'Sääntöjenmukainen' tai 'Ei sääntöjenmukainen'
 
 **Saatavuus- ja käyttörajoitteet**
 
@@ -72,21 +106,37 @@ Tee seuraavat tarkistukset:
 
 Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämääriin.
 
+**Resurssin tiivistelmä**
+
+Tarkista, että tiedot ovat ajan tasalla.
+
+**Resurssin tyyppi**
+
+Tarkista, että se on 'Palvelu'
+
 **Resussin osoite**
 
-Tarkista linkit. Korjaa ja täydennä tarvittaessa. Voit halutessasi lisätä useamman linkin. Linkki on yleensä rajapintapalvelun (esim. WMS) osoite Get Capabilities muodossa.
+Tarkista linkki. Linkki on yleensä rajapintapalvelun (esim. WMS) osoite Get Capabilities muodossa. tarvittaessa lisäämällä ?request=GetCapabilities&service=WMS tai ?request=GetCapabilities&service=WFS osoitteen perään. Tarkenna valitsemalla Suositellut arvot-alasvetolaatikosta sopivin vaihtoehto, esim. WMS-palvelun osalta 'WMS-palvelu', WFS-palvelun osalta 'WFS-palvelu', INSPIRE-ATOM-syötteen osalta 'INSPIRE-ATOM' tai karttapalvelun tai muun verkkopalvelun osoitteen osalta 'URL-osoite'.
+
+**Palvelutyyppi**
+
+Valitse sopiva palvelutyyppi. Esimerkiksi 'INSPIRE katselupalvelu' (WMS, WMTS), 'INSPIRE latauspauspalvelu' (WFS, INSPIRE ATOM) tai 'INSPIRE Muu palvelu' (Karttapalvelu, joka esittää tai tarjoaa INSPIRE-aineistoja). 
+
+**Liitännäisresurssi (operatesOn**
+
+Tarkista, että palvelumetatiedolle on lisätty linkit niiden aineistojen aineistometatiedoille, joka palvelu tarjoaa. Liitännäisresursseja saa lisättyä helpoiten oikealla Lisää resurssit ikkunassa Lisää>Aineistot kirjoittamalla liitettävän aineiston nimen ja klikkaamalla Aineistot-nappia lopuksi.
 
 **Avainsanat**
 
 Tarkista, että palvelulle on määritelty seuraavat avainsanat: 
 
-* Paikkatietopalvelujen luokittelu (INSPIRE Service Taxonomy): Valitse yksi avainsana [INSPIRE-koodiluettelosta](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). Suosituksena on, että valitset jonkin seuraavista vaihtoehdoista palvelun tyypin mukaan: 1) WMS-palvelu: infoMapAccessService (Karttakuvapalvelu), 2) Atom-syöte: infoProductAccessService (Tietotuotepalvelu) ja 3) WFS-palvelu: infoFeatureAccessService (Tietokohdepalvelu). 
+* INSPRIE Service taxonomy: Valitse yksi avainsana [INSPIRE Service taxonomy asiasanastosta](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). Valitse WMS-palvelun osalta infoMapAccessService, INSPIRE Atom-syötteen osalta infoProductAccessService, WFS-palvelu osalta infoFeatureAccessService ja karttapalvelun osalta humanInteractionService. 
 
-* Paikkatietopalvelun tyyppi suomeksi: Valitse sopivin vaihtoehto Paikkatietopalvelut -asiasanastosta. Valitse esimerkiksi WMS-palvelun osalta Karttakuvapalvelu, Atom-syötteen osalta Tietotuotepalvelu ja WFS-palvelun osalta Tietokohdepalvelu.
+* Palikkatietopalvelut: Valitse sopivin vaihtoehto Paikkatietopalvelut -asiasanastosta, jonka arvot saat esiin valitsemalla suomenkielinen versio [INSPIRE Service taxonomy asiasanastosta](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory) oikeassa yläkulmassa. Valitse esimerkiksi WMS-palvelun osalta Karttakuvapalvelu, INSPIRE Atom-syötteen osalta Tietotuotepalvelu, WFS-palvelun osalta Tietokohdepalvelu ja karttapalvelun osalta Käyttöliittymäpalvelut.
 
 * INSPIRE-teema: Valitse GEMET - INSPIRE themes, version 1.0 -asiasanastosta avainsana, kertoen, minkä INSPRIE-teemojen aineistot ovat saatavilla palvelusta, mikäli palvelu tarjoaa sellaisia. Käytä apuna [kansallista aineistoluetteloa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
 
-* Ei-Inspire: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä ei ole INSPIRE-palvelu (WMS, WFS, Atom-syöte) tai jos ko. palvelu ei tarjoa INSPIRE:n piiriin kuuluvia aineistoja. Katso [kuntien INSPIRE-velvoitteet](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/inspire-velvoitetulle#kunnat).
+* Ei-Inspire: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos palvelu ei tarjoa INSPIRE:n piiriin kuuluvia aineistoja. 
 
 * Avoindata.fi: Valitse tämä avainsana palvelulle, jos kyseessä on avoin palvelu. Palvelu on avoin, mikäli siihen ei liity saatavuusehtoja ja siihen sekä sieltä saatavilla olevaan dataan (esim. WMS-palvelusta saatavilla oleva GeoTiff:in osalta) sovelletaan avoimen datan lisenssiä kuten CC BY 4.0, joka mahdollistaa myös kaupallista käyttöä.
 
@@ -111,7 +161,7 @@ Jos mikään annetuista käyttövaihtoehdoista ei sovellu aineistolle, lähetä 
 Tee seuraavat tarkistukset:
 * Tarkista vastuuorganisaation nimi ja mieti voisiko sitä lyhentää. 
 * Tarkista, että sähköpostiosoite on ajan tasalla ja ei henkilöriippuvainen.
-* Tarkista, että vastuuorganisaation rooli on sopiva, esimerkiksi ’yhteystaho’ (pointOfContact). Paikkatietopalvelun (REST, karttapalvelu) osalta vastuuorganisaation rooli on ’haltija’ (custodian). 
+* Tarkista, että vastuuorganisaation rooli on sopiva, esimerkiksi ’yhteystaho’ (pointOfContact). 
 
 **Metatiedoista vastaava organisaatio**
 
