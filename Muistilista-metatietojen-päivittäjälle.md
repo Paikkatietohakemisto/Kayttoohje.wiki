@@ -1,4 +1,4 @@
-Oletko päivittämässä INSPIRE-metatietoja [Paikkatietohakemistoon](www.paikkatietohakemisto.fi)? Tässä ohjeessa kerromme, mitä puutteita metatiedoissa useimmiten on. Käy tarkistuslista läpi oman organisaatiosi metatietojen osalta ja täydennä tai korjaa niitä tarvittaessa.  
+Oletko päivittämässä INSPIRE-metatietoja [Paikkatietohakemistoon](www.paikkatietohakemisto.fi)? Tässä ohjeessa kerromme, mitä puutteita metatiedoissa useimmiten on. Käy tarkistuslista läpi oman organisaatiosi metatietojen osalta ja täydennä tai korjaa niitä tarvittaessa. Alla luetellut tiedot näkyvät, kun laitat metatietosi muokkaustilaan. 
 
 Muistathan pitää mielessä myös käyttäjän näkökulman! Mitä asioita käyttäjä haluaisi tietää organisaationne aineistoista tai palveluista? Mitkä linkit auttaisivat käyttäjää löytämään paremmin tarvitsemansa tiedot ja palvelut mahdollisimman helposti ja luotettavasti? 
 
@@ -56,13 +56,22 @@ Tarkista, että aineistolle on määritelty seuraavat avainsanat:
 
 * Avoindata.fi: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä on avoin aineisto. Aineisto on avointa, mikäli siihen ei liity saatavuusehtoja ja siihen sovelletaan avoimen datan lisenssiä kuten CC BY 4.0, joka mahdollistaa myös kaupallista käyttöä.
 
-* Kunnan nimi: Jos kyseessä on kunnan tarjoama aineisto, valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi. Saat lisättyä ko. asiasanaston JHS-näkymässä silmän kuvasta oikeassa yläkulmassa.
+* Kunnan nimi: Jos kyseessä on kunnan tarjoama aineisto, valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi. 
 
 Lisäksi suosituksena on käyttää muita Paikkatietohakemiston asiasanaston avainsanoja tarpeen mukaan. Jos sopivaa avainsanaa ei löydy, pyydä lisäämään se lähettämällä sähköpostia osoitteeseen metatieto@maanmittauslaitos.fi. 
+
+Saat lisättyä puuttuvia asiasanastoja JHS-näkymässä silmän kuvasta oikeassa yläkulmassa.
 
 **Maantieteellinen kattavuus (koordinaatit)**
 
 Valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi avainsanaksi. Koordinaatit päivittyvät valinnan mukaiseksi seuraavassa Paikkatietohakemiston versionpäivityksessä. Poista mahdolliset muut kunnan nimeen viittaavat avainsanat.
+
+**Aikaviite**
+Tarkista, että aineistolla on päiväys. Aineistolla tulee olla luonti, julkaisu tai päivityspäivämäärä.
+
+**Historiatiedot**
+
+Tarkista, että tämä pakollinen tieto löytyy. Tarvittaessa voit kopioida osan resurssin tiivistelmän tiedoista tänne. 
 
 **Sääntöjenmukaisuus**
 
@@ -114,7 +123,7 @@ Tarkista, että tiedot ovat ajan tasalla.
 
 Tarkista, että se on 'Palvelu'
 
-**Resussin osoite**
+**Resurssin osoite**
 
 Tarkista linkki. Linkki on yleensä rajapintapalvelun (esim. WMS) osoite Get Capabilities muodossa. tarvittaessa lisäämällä ?request=GetCapabilities&service=WMS tai ?request=GetCapabilities&service=WFS osoitteen perään. Tarkenna valitsemalla Suositellut arvot-alasvetolaatikosta sopivin vaihtoehto, esim. WMS-palvelun osalta 'WMS-palvelu', WFS-palvelun osalta 'WFS-palvelu', INSPIRE-ATOM-syötteen osalta 'INSPIRE-ATOM' tai karttapalvelun tai muun verkkopalvelun osoitteen osalta 'URL-osoite'.
 
@@ -122,7 +131,7 @@ Tarkista linkki. Linkki on yleensä rajapintapalvelun (esim. WMS) osoite Get Cap
 
 Valitse sopiva palvelutyyppi. Esimerkiksi 'INSPIRE katselupalvelu' (WMS, WMTS), 'INSPIRE latauspauspalvelu' (WFS, INSPIRE ATOM) tai 'INSPIRE Muu palvelu' (Karttapalvelu, joka esittää tai tarjoaa INSPIRE-aineistoja). 
 
-**Liitännäisresurssi (operatesOn**
+**Liitännäisresurssi (operatesOn)**
 
 Tarkista, että palvelumetatiedolle on lisätty linkit niiden aineistojen aineistometatiedoille, joka palvelu tarjoaa. Liitännäisresursseja saa lisättyä helpoiten oikealla Lisää resurssit ikkunassa Lisää>Aineistot kirjoittamalla liitettävän aineiston nimen ja klikkaamalla Aineistot-nappia lopuksi.
 
@@ -144,9 +153,14 @@ Tarkista, että palvelulle on määritelty seuraavat avainsanat:
 
 Lisäksi suosituksena on käyttää muita Paikkatietohakemiston asiasanaston avainsanoja tarpeen mukaan. Jos sopivaa avainsanaa ei löydy, pyydä lisäämään se lähettämällä sähköpostia osoitteeseen metatieto@maanmittauslaitos.fi. 
 
+Saat lisättyä puuttuvia asiasanastoja JHS-näkymässä silmän kuvasta oikeassa yläkulmassa.
+
 **Maantieteellinen kattavuus (koordinaatit)**
 
-Valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi avainsanaksi. Koordinaatit päivittyvät valinnan mukaiseksi seuraavassa Paikkatietohakemiston versionpäivityksessä. 
+Tarkista, että tämä tieto löytyy. Jos olet kunnan edustaja riittää, että valitset Hallinnolliset yksiköt -asiasanastosta kunnan nimi avainsanaksi. Koordinaatit päivittyvät valinnan mukaiseksi seuraavassa Paikkatietohakemiston versionpäivityksessä. 
+
+**Aikaviite**
+Tarkista, että aineistolla on päiväys. Aineistolla tulee olla luonti, julkaisu tai päivityspäivämäärä.
 
 **Saatavuus- ja käyttörajoitteet**
 
