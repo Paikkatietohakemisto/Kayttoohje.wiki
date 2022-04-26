@@ -4,11 +4,11 @@ Muistathan pitää mielessä myös käyttäjän näkökulman! Mitä asioita käy
 
 ## Aineiston metatiedot
 
-##Aineiston nimi##
+## Aineiston nimi 
 
 Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämääriin. Harkitse myös, voisiko aineisto nimi olla vastaava kuin [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). 
 
-##Aineisto: Resurssin tiivistelmä##
+## Aineisto: Resurssin tiivistelmä##
 
 Tarkista, että tiedot ovat ajan tasalla.
 
