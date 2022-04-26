@@ -12,7 +12,7 @@ Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, 
 
 Tarkista, että tiedot ovat ajan tasalla.
 
-## Aineisto: Resurssin tyyppi tyyppi
+## Aineisto: Resurssin tyyppi
 
 Tarkista, että on se on 'Tietoaineisto'
 
@@ -44,11 +44,11 @@ Tämä on uusi metatietoelementti. Valitse sopiva vaihtoehto alasvetovalikosta. 
 
 Tämä on uusi metatietoelementti. Valitse sopiva vaihtoehto alasvetovalikosta. Voit valita useamman vaihtoehdon. 
 
-## Avainsanat
+## Aineisto: Avainsanat
 
 Tarkista, että aineistolle on määritelty seuraavat avainsanat: 
 
-** INSPIRE-teema** Valitse GEMET - INSPIRE themes, version 1.0 -asiasanastosta avainsana, jo(t)ka parhaiten vastaa(vat) aineiston teemaa kansallisessa aineistoluettelossa. Käytä apuna [kansallista aineistoluetteloa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
+* INSPIRE-teema: Valitse GEMET - INSPIRE themes, version 1.0 -asiasanastosta avainsana, jo(t)ka parhaiten vastaa(vat) aineiston teemaa kansallisessa aineistoluettelossa. Käytä apuna [kansallista aineistoluetteloa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
 
 * Alueellinen/Kansallinen: Valitse Alueellinen laajuus -asiasanastosta 'Kansallinen' koko Suomea kattaville aineistoille ja 'Alueellinen' muille aineistoille.
 
@@ -62,18 +62,18 @@ Lisäksi suosituksena on käyttää muita Paikkatietohakemiston asiasanaston ava
 
 Saat lisättyä puuttuvia asiasanastoja JHS-näkymässä silmän kuvasta oikeassa yläkulmassa.
 
-**Maantieteellinen kattavuus (koordinaatit)**
+## Aineisto: Maantieteellinen kattavuus (koordinaatit)
 
 Valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi avainsanaksi. Koordinaatit päivittyvät valinnan mukaiseksi seuraavassa Paikkatietohakemiston versionpäivityksessä. Poista mahdolliset muut kunnan nimeen viittaavat avainsanat.
 
-**Aikaviite**
+## Aineisto: Aikaviite
 Tarkista, että aineistolla on päiväys. Aineistolla tulee olla luonti, julkaisu tai päivityspäivämäärä.
 
-**Historiatiedot**
+## Aineisto: Historiatiedot
 
 Tarkista, että tämä pakollinen tieto löytyy. Tarvittaessa voit kopioida osan resurssin tiivistelmän tiedoista tänne. 
 
-**Sääntöjenmukaisuus**
+## Aineisto: Sääntöjenmukaisuus
 
 Tarkista onko sääntöjenmukaisuustieto olemassa ja ajan tasalla INSPIRE-aineisojen osalta.
 
@@ -87,7 +87,7 @@ Selitys tulisi olla 'Aineisto ei ole INSPIRE-tietotuotemäärittelyn mukainen' t
 
 Sääntöjenmukainen tulisi olla 'Sääntöjenmukainen' tai 'Ei sääntöjenmukainen'
 
-**Saatavuus- ja käyttörajoitteet**
+## Aineisto: Saatavuus- ja käyttörajoitteet
 
 Rajoitteiden ilmoittamistapa on muuttunut keväällä 2020. Helpoin tapa saada rajoitteet korjattua on poistaa kaikki nykyiset rajoitteet ja valita sen jälkeen alasvetovalikosta sopivimmat vaihtoehdot.
 
@@ -95,47 +95,47 @@ Jos on tarpeen säilyttää jokin olemassa oleva tieto, katso tästä [videost
 
 Jos mikään annetuista käyttövaihtoehdoista ei sovellu aineistolle, lähetä pyyntö käyttörajoitteen lisäämisestä sähköpostitse Maanmittauslaitokselle osoitteeseen metatieto@maanmittauslaitos.fi. Kerro sähköpostissa, minkä tekstin haluat lisättäväksi vaihtoehtoihin ja mistä www-osoitteesta käyttöehdot löytyvät. Käyttäjä ei voi itse lisätä linkkiä. 
 
-**Vastuuorganisaation nimi ja rooli**
+## Aineisto: Vastuuorganisaation nimi ja rooli
 
 Tee seuraavat tarkistukset:
 * Tarkista vastuuorganisaation nimi ja mieti voisiko sitä lyhentää. 
 * Tarkista, että sähköpostiosoite on ajan tasalla ja ei henkilöriippuvainen.
 * Tarkista, että vastuuorganisaation rooli on sopiva, esimerkiksi ’yhteystaho’ (pointOfContact).  
 
-**Metatiedoista vastaava organisaatio**
+## Aineisto: Metatiedoista vastaava organisaatio
 
 Tee seuraavat tarkistukset:
 * Tarkista vastuuorganisaation nimi ja mieti voisiko sitä lyhentää. 
 * Tarkista, että sähköpostiosoite on ajan tasalla ja ei henkilöriippuvainen.
 * Tarkista, että yhden vastuuorganisaation rooli on ’yhteystaho’ (pointOfContact).
 
-## Palvelun metatiedot
+## 2. Palvelun metatiedot
 
-**Palvelun nimi**
+## Palvelun nimi
 
 Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämääriin.
 
-**Resurssin tiivistelmä**
+## Palvelu: Resurssin tiivistelmä
 
 Tarkista, että tiedot ovat ajan tasalla.
 
-**Resurssin tyyppi**
+## Palvelu: Resurssin tyyppi
 
 Tarkista, että se on 'Palvelu'
 
-**Resurssin osoite**
+## Palvelu: Resurssin osoite
 
 Tarkista linkki. Linkki on yleensä rajapintapalvelun (esim. WMS) osoite Get Capabilities muodossa. tarvittaessa lisäämällä ?request=GetCapabilities&service=WMS tai ?request=GetCapabilities&service=WFS osoitteen perään. Tarkenna valitsemalla Suositellut arvot-alasvetolaatikosta sopivin vaihtoehto, esim. WMS-palvelun osalta 'WMS-palvelu', WFS-palvelun osalta 'WFS-palvelu', INSPIRE-ATOM-syötteen osalta 'INSPIRE-ATOM' tai karttapalvelun tai muun verkkopalvelun osoitteen osalta 'URL-osoite'.
 
-**Palvelutyyppi**
+## Palvelu: Palvelutyyppi
 
 Valitse sopiva palvelutyyppi. Esimerkiksi 'INSPIRE katselupalvelu' (WMS, WMTS), 'INSPIRE latauspauspalvelu' (WFS, INSPIRE ATOM) tai 'INSPIRE Muu palvelu' (Karttapalvelu, joka esittää tai tarjoaa INSPIRE-aineistoja). 
 
-**Liitännäisresurssi (operatesOn)**
+## Liitännäisresurssi (operatesOn)
 
 Tarkista, että palvelumetatiedolle on lisätty linkit niiden aineistojen aineistometatiedoille, joka palvelu tarjoaa. Liitännäisresursseja saa lisättyä helpoiten oikealla Lisää resurssit ikkunassa Lisää>Aineistot kirjoittamalla liitettävän aineiston nimen ja klikkaamalla Aineistot-nappia lopuksi.
 
-**Avainsanat**
+## Palvelu: Avainsanat
 
 Tarkista, että palvelulle on määritelty seuraavat avainsanat: 
 
@@ -155,14 +155,14 @@ Lisäksi suosituksena on käyttää muita Paikkatietohakemiston asiasanaston ava
 
 Saat lisättyä puuttuvia asiasanastoja JHS-näkymässä silmän kuvasta oikeassa yläkulmassa.
 
-**Maantieteellinen kattavuus (koordinaatit)**
+## Palvelu: Maantieteellinen kattavuus (koordinaatit)
 
 Tarkista, että tämä tieto löytyy. Jos olet kunnan edustaja riittää, että valitset Hallinnolliset yksiköt -asiasanastosta kunnan nimi avainsanaksi. Koordinaatit päivittyvät valinnan mukaiseksi seuraavassa Paikkatietohakemiston versionpäivityksessä. 
 
-**Aikaviite**
+## Palvelu: Aikaviite
 Tarkista, että aineistolla on päiväys. Aineistolla tulee olla luonti, julkaisu tai päivityspäivämäärä.
 
-**Saatavuus- ja käyttörajoitteet**
+## Palvelu: Saatavuus- ja käyttörajoitteet
 
 Rajoitteiden ilmoittamistapa on muuttunut keväällä 2020. Helpoin tapa saada rajoitteet korjattua on poistaa kaikki nykyiset rajoitteet ja valita sen jälkeen alasvetovalikoista sopivimmat vaihtoehdot.
 
@@ -170,14 +170,14 @@ Jos on tarpeen säilyttää jokin olemassa oleva tieto, katso tästä [videost
 
 Jos mikään annetuista käyttövaihtoehdoista ei sovellu aineistolle, lähetä pyyntö käyttörajoitteen lisäämisestä sähköpostitse Maanmittauslaitokselle osoitteeseen metatieto@maanmittauslaitos.fi. Kerro sähköpostissa, minkä tekstin haluat lisättäväksi vaihtoehtoihin ja mistä www-osoitteesta käyttöehdot löytyvät. Käyttäjä ei voi itse lisätä linkkiä. 
 
-**Vastuuorganisaation nimi ja rooli**
+## Palvelu: Vastuuorganisaation nimi ja rooli
 
 Tee seuraavat tarkistukset:
 * Tarkista vastuuorganisaation nimi ja mieti voisiko sitä lyhentää. 
 * Tarkista, että sähköpostiosoite on ajan tasalla ja ei henkilöriippuvainen.
 * Tarkista, että vastuuorganisaation rooli on sopiva, esimerkiksi ’yhteystaho’ (pointOfContact). 
 
-**Metatiedoista vastaava organisaatio**
+## Palvelu: Metatiedoista vastaava organisaatio
 
 Tee seuraavat tarkistukset:
 * Tarkista vastuuorganisaation nimi ja mieti voisiko sitä lyhentää. 
