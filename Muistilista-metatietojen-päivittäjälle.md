@@ -48,11 +48,11 @@ Tämä on uusi metatietoelementti. Valitse sopiva vaihtoehto alasvetovalikosta. 
 
 Tarkista, että aineistolle on määritelty seuraavat avainsanat: 
 
-* INSPIRE-teema: Valitse GEMET - INSPIRE themes, version 1.0 -asiasanastosta avainsana, jo(t)ka parhaiten vastaa(vat) aineiston teemaa kansallisessa aineistoluettelossa. Käytä apuna [kansallista aineistoluetteloa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
+* INSPIRE-teema: Paikollinen tieto. Valitse GEMET - INSPIRE themes, version 1.0 -asiasanastosta avainsana, jo(t)ka parhaiten vastaa(vat) aineiston teemaa kansallisessa aineistoluettelossa. Käytä apuna [kansallista aineistoluetteloa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
 
-* Alueellinen/Kansallinen: Valitse Alueellinen laajuus -asiasanastosta 'Kansallinen' koko Suomea kattaville aineistoille ja 'Alueellinen' muille aineistoille.
+* Alueellinen/Kansallinen: Pakoillinen tieto. Valitse Alueellinen laajuus -asiasanastosta 'Kansallinen' koko Suomea kattaville aineistoille ja 'Alueellinen' muille aineistoille.
 
-* Ei-Inspire: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä ei ole INSPIREn piiriin kuuluva aineisto. Katso [kuntien INSPIRIE-velvoitteet](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/inspire-velvoitetulle#kunnat).
+* Ei-Inspire: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä ei ole INSPIREn piiriin kuuluva aineisto. Katso [kuntien INSPIRE-velvoitteet](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/inspire-velvoitetulle#kunnat).
 
 * Avoindata.fi: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä on avoin aineisto. Aineisto on avointa, mikäli siihen ei liity saatavuusehtoja ja siihen sovelletaan avoimen datan lisenssiä kuten CC BY 4.0, joka mahdollistaa myös kaupallista käyttöä.
 
@@ -67,7 +67,7 @@ Saat lisättyä puuttuvia asiasanastoja JHS-näkymässä silmän kuvasta oikeass
 Valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi avainsanaksi. Koordinaatit päivittyvät valinnan mukaiseksi seuraavassa Paikkatietohakemiston versionpäivityksessä. Poista mahdolliset muut kunnan nimeen viittaavat avainsanat.
 
 ## Aineisto: Aikaviite
-Tarkista, että aineistolla on päiväys. Aineistolla tulee olla luonti, julkaisu tai päivityspäivämäärä.
+Tarkista, että aineistolla on päiväys, joka on pakollinen tieto. Aineistolla tulee olla luonti, julkaisu tai päivityspäivämäärä. Samaa tyyppiä olevia päivämääriä ei saa olla useita.
 
 ## Aineisto: Historiatiedot
 
@@ -129,21 +129,21 @@ Tarkista linkki. Linkki on yleensä rajapintapalvelun (esim. WMS) osoite Get Cap
 
 ## Palvelu: Palvelutyyppi
 
-Valitse sopiva palvelutyyppi. Esimerkiksi 'INSPIRE katselupalvelu' (WMS, WMTS), 'INSPIRE latauspauspalvelu' (WFS, INSPIRE ATOM) tai 'INSPIRE Muu palvelu' (Karttapalvelu, joka esittää tai tarjoaa INSPIRE-aineistoja). 
+Pakollinen tieto. Valitse sopiva palvelutyyppi. Esimerkiksi 'INSPIRE katselupalvelu' (WMS, WMTS), 'INSPIRE latauspauspalvelu' (WFS, INSPIRE ATOM) tai 'INSPIRE Muu palvelu' (Karttapalvelu, joka esittää tai tarjoaa INSPIRE-aineistoja). 
 
-## Liitännäisresurssi (operatesOn)
+## Palvelu: Liitännäisresurssi (operatesOn)
 
-Tarkista, että palvelumetatiedolle on lisätty linkit niiden aineistojen aineistometatiedoille, joka palvelu tarjoaa. Liitännäisresursseja saa lisättyä helpoiten oikealla Lisää resurssit ikkunassa Lisää>Aineistot kirjoittamalla liitettävän aineiston nimen ja klikkaamalla Aineistot-nappia lopuksi.
+Paikollinen tieto. Tarkista, että palvelumetatiedolle on lisätty linkit niiden aineistojen aineistometatiedoille, joka palvelu tarjoaa. Liitännäisresursseja saa lisättyä helpoiten oikealla Lisää resurssit ikkunassa Lisää>Aineistot kirjoittamalla liitettävän aineiston nimen ja klikkaamalla Aineistot-nappia lopuksi.
 
 ## Palvelu: Avainsanat
 
 Tarkista, että palvelulle on määritelty seuraavat avainsanat: 
 
-* INSPRIE Service taxonomy: Valitse yksi avainsana [INSPIRE Service taxonomy asiasanastosta](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). Valitse WMS-palvelun osalta infoMapAccessService, INSPIRE Atom-syötteen osalta infoProductAccessService, WFS-palvelu osalta infoFeatureAccessService ja karttapalvelun osalta humanInteractionService. 
+* INSPRIE Service taxonomy: Pakollinen tieto. Valitse yksi avainsana [INSPIRE Service taxonomy asiasanastosta](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). Valitse WMS-palvelun osalta infoMapAccessService, INSPIRE Atom-syötteen osalta infoProductAccessService, WFS-palvelu osalta infoFeatureAccessService ja karttapalvelun osalta humanInteractionService. 
 
 * Palikkatietopalvelut: Valitse sopivin vaihtoehto Paikkatietopalvelut -asiasanastosta, jonka arvot saat esiin valitsemalla suomenkielinen versio [INSPIRE Service taxonomy asiasanastosta](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory) oikeassa yläkulmassa. Valitse esimerkiksi WMS-palvelun osalta Karttakuvapalvelu, INSPIRE Atom-syötteen osalta Tietotuotepalvelu, WFS-palvelun osalta Tietokohdepalvelu ja karttapalvelun osalta Käyttöliittymäpalvelut.
 
-* INSPIRE-teema: Valitse GEMET - INSPIRE themes, version 1.0 -asiasanastosta avainsana, kertoen, minkä INSPRIE-teemojen aineistot ovat saatavilla palvelusta, mikäli palvelu tarjoaa sellaisia. Käytä apuna [kansallista aineistoluetteloa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
+* INSPIRE-teema: Pakollinen tieto. Valitse GEMET - INSPIRE themes, version 1.0 -asiasanastosta avainsana, kertoen, minkä INSPRIE-teemojen aineistot ovat saatavilla palvelusta, mikäli palvelu tarjoaa sellaisia. Käytä apuna [kansallista aineistoluetteloa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
 
 * Ei-Inspire: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos palvelu ei tarjoa INSPIRE:n piiriin kuuluvia aineistoja. 
 
@@ -160,7 +160,7 @@ Saat lisättyä puuttuvia asiasanastoja JHS-näkymässä silmän kuvasta oikeass
 Tarkista, että tämä tieto löytyy. Jos olet kunnan edustaja riittää, että valitset Hallinnolliset yksiköt -asiasanastosta kunnan nimi avainsanaksi. Koordinaatit päivittyvät valinnan mukaiseksi seuraavassa Paikkatietohakemiston versionpäivityksessä. 
 
 ## Palvelu: Aikaviite
-Tarkista, että aineistolla on päiväys. Aineistolla tulee olla luonti, julkaisu tai päivityspäivämäärä.
+Tarkista, että palvelulla on päiväys, joka on pakollinen tieto. Palvelulla tulee olla luonti, julkaisu tai päivityspäivämäärä. Samaa tyyppiä olevia päivämääriä ei saa olla useita.
 
 ## Palvelu: Saatavuus- ja käyttörajoitteet
 
