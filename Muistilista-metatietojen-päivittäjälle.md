@@ -26,7 +26,7 @@ Voit myös lisätä linkin palveluun, josta ko. aineisto on saatavilla, vaikka p
 
 ## Aineisto: Tunniste
 
-Pakollinen tieto. Tiedon tulisi olla muodossa http://paikkatiedot.fi/so/1000000 tai 100000.
+Pakollinen tieto. Tiedon tulisi olla muodossa http://paikkatiedot.fi/so/1000000 tai 100000. Jos tarvitset tunnisteen aineistoille, laita viesti osoitteeseen inspire@maanmittauslaitos.fi.
 
 ## Aineisto: Resurssin kieli
 
