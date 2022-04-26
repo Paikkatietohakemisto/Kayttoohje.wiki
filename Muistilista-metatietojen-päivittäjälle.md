@@ -64,7 +64,7 @@ Saat lisättyä puuttuvia asiasanastoja JHS-näkymässä silmän kuvasta oikeass
 
 ## Aineisto: Maantieteellinen kattavuus (koordinaatit)
 
-Valitse Hallinnolliset yksiköt -asiasanastosta kunnan nimi avainsanaksi. Koordinaatit päivittyvät valinnan mukaiseksi seuraavassa Paikkatietohakemiston versionpäivityksessä. Poista mahdolliset muut kunnan nimeen viittaavat avainsanat.
+Lisää tarvittaessa aineiston maantieteellinen kattavuus. 
 
 ## Aineisto: Aikaviite
 Tarkista, että aineistolla on päiväys, joka on pakollinen tieto. Aineistolla tulee olla luonti, julkaisu tai päivityspäivämäärä. Samaa tyyppiä olevia päivämääriä ei saa olla useita.
