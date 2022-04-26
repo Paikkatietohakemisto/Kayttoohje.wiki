@@ -12,11 +12,11 @@ Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, 
 
 Tarkista, että tiedot ovat ajan tasalla.
 
-**Resurssin tyyppi tyyppi**
+## Aineisto: Resurssin tyyppi tyyppi
 
 Tarkista, että on se on 'Tietoaineisto'
 
-**Resurssin osoite**
+## Aineisto: Resurssin osoite
 
 Tarkista linkit. Korjaa ja täydennä tarvittaessa. Voit halutessasi lisätä useamman linkin helpottaaksesi, että asiakas löytää tarvitsemansa tiedon tai palvelun. 
 
@@ -24,31 +24,31 @@ Kirjoita mahdollinen linkki aineistoa tarjoavaan rajapintapalveluun Get Capabili
 
 Voit myös lisätä linkin palveluun, josta ko. aineisto on saatavilla, vaikka palvelu ei ole oman organisaatiosi ylläpidossa, esimerkiksi opiskelijoille suunnattu Paituli-palvelu.
 
-**Tunniste**
+## Aineisto: Tunniste
 
 Pakollinen tieto. Tiedon tulisi olla muodossa http://paikkatiedot.fi/so/1000000 tai 100000.
 
-**Resurssin kieli**
+## Aineisto: Resurssin kieli
 
 Pakollinen tieto. Suomenkielisten metatietojen arvo on 'fin'. Kaksikielisten esim. 'fin' ja 'swe'
 
-**Sijainnin esitystapa**
+## Aineisto: Sijainnin esitystapa
 
 Tämä on uusi metatietoelementti. Valitse sopiva vaihtoehto alasvetovalikosta. Voit valita useamman vaihtoehdon. 
 
-**Koodaus**
+## Aineisto: Koodaus
 
 Tämä on uusi metatietoelementti. Valitse sopiva vaihtoehto alasvetovalikosta. Voit valita useamman vaihtoehdon. Älä syötä käsin tietoa versiosta tai käytetystä spesifikaatiosta.
 
-**Koordinaattijärjestelmä**
+## Aineisto: Koordinaattijärjestelmä
 
 Tämä on uusi metatietoelementti. Valitse sopiva vaihtoehto alasvetovalikosta. Voit valita useamman vaihtoehdon. 
 
-**Avainsanat**
+## Avainsanat
 
 Tarkista, että aineistolle on määritelty seuraavat avainsanat: 
 
-* INSPIRE-teema: Valitse GEMET - INSPIRE themes, version 1.0 -asiasanastosta avainsana, jo(t)ka parhaiten vastaa(vat) aineiston teemaa kansallisessa aineistoluettelossa. Käytä apuna [kansallista aineistoluetteloa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
+** INSPIRE-teema** Valitse GEMET - INSPIRE themes, version 1.0 -asiasanastosta avainsana, jo(t)ka parhaiten vastaa(vat) aineiston teemaa kansallisessa aineistoluettelossa. Käytä apuna [kansallista aineistoluetteloa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
 
 * Alueellinen/Kansallinen: Valitse Alueellinen laajuus -asiasanastosta 'Kansallinen' koko Suomea kattaville aineistoille ja 'Alueellinen' muille aineistoille.
 
