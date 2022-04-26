@@ -50,7 +50,7 @@ Tarkista, että aineistolle on määritelty seuraavat avainsanat:
 
 * INSPIRE-teema: Paikollinen tieto. Valitse GEMET - INSPIRE themes, version 1.0 -asiasanastosta avainsana, jo(t)ka parhaiten vastaa(vat) aineiston teemaa kansallisessa aineistoluettelossa. Käytä apuna [kansallista aineistoluetteloa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan. 
 
-* Alueellinen/Kansallinen: Pakoillinen tieto. Valitse Alueellinen laajuus -asiasanastosta 'Kansallinen' koko Suomea kattaville aineistoille ja 'Alueellinen' muille aineistoille.
+* Alueellinen/Kansallinen: Pakollinen tieto. Valitse Alueellinen laajuus -asiasanastosta 'Kansallinen' koko Suomea kattaville aineistoille ja 'Alueellinen' muille aineistoille.
 
 * Ei-Inspire: Valitse tämä avainsana Paikkatietohakemiston asiasanastosta, jos kyseessä ei ole INSPIREn piiriin kuuluva aineisto. Katso [kuntien INSPIRE-velvoitteet](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/inspire-velvoitetulle#kunnat).
 
