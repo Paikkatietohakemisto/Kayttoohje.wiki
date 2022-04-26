@@ -2,7 +2,7 @@ Oletko päivittämässä INSPIRE-metatietoja [Paikkatietohakemistoon](www.paikka
 
 Muistathan pitää mielessä myös käyttäjän näkökulman! Mitä asioita käyttäjä haluaisi tietää organisaationne aineistoista tai palveluista? Mitkä linkit auttaisivat käyttäjää löytämään paremmin tarvitsemansa tiedot ja palvelut mahdollisimman helposti ja luotettavasti? 
 
-## Aineiston metatiedot
+## 1. Aineiston metatiedot
 
 ## Aineiston nimi 
 
