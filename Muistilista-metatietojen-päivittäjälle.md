@@ -133,7 +133,7 @@ Pakollinen tieto. Valitse sopiva palvelutyyppi. Esimerkiksi 'INSPIRE katselupalv
 
 ## Palvelu: Liitännäisresurssi (operatesOn)
 
-Paikollinen tieto. Tarkista, että palvelumetatiedolle on lisätty linkit niiden aineistojen aineistometatiedoille, joka palvelu tarjoaa. Liitännäisresursseja saa lisättyä helpoiten oikealla Lisää resurssit ikkunassa Lisää>Aineistot kirjoittamalla liitettävän aineiston nimen ja klikkaamalla Aineistot-nappia lopuksi.
+Paikollinen tieto. Tarkista, että palvelumetatiedolle on lisätty linkit niiden aineistojen aineistometatiedoille, joka palvelu tarjoaa. Liitännäisresursseja saa lisättyä helpoiten oikealla Lisää resurssit ikkunassa Lisää>Aineistot kirjoittamalla liitettävän aineiston nimen, valitsemalla sen ja klikkaamalla Aineistot-nappia lopuksi.
 
 ## Palvelu: Avainsanat
 
