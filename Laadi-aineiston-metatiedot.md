@@ -21,17 +21,13 @@
 ## Luo uusi metatietodokumentti
 
 1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä metatieto@maanmittauslaitos.fi.
-1. Mene: Metatiedon laatijalle >> Uusi metatieto.
+1. Valitse etusivun ylälaidan navigaatiossa: Metatiedon laatijalle >> Uusi metatieto.
+1. Valitse Luo uusi -sarakkeesta (ensimmäinen vasemmalta) "Tietoaineisto".
+1. Valitse Mallipohja-sarakkeesta (toinen vasemmalta) "Aineiston metatiedot (mallipohja)".
+1. Valitse Organisaatio-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
+1. Klikkaa "Uusi metatietodokumentti".
 
-
-
-Valitse parhaiten aineistoosi sopiva metatietopohja:
-* Valtakunnalliset INSPIRE-aineistot: Valitse "INSPIRE-metatiedot aineistoille" tai "INSPIRE - metadata för geodatamängd".
-* Kunnan aineistot: Valitse kunnan metatietopohjista: ajantasa-asemakaava, kantakartta, osoitteet, rakennukset tai yleiskaava. Kuntien metatietopohjien nimet alkavat sanalla [Kunnan].
-* Maakuntakaavat: Valitse "[Maakunnan] maakuntakaava."
-* Ei INSPIRE-aineistot: Valitse "Ei-INSPIRE-aineistojen metatiedot".
-
-Klikkaa Uusi ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
+[Laadi metatiedot](#täytä-metatiedot), ja lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
 
 ***
 
