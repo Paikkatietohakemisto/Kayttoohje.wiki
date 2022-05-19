@@ -41,7 +41,7 @@
 [Täytä metatiedot](#täytä-metatiedot) alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
 
 **Hakutoiminnot:**
-* Vain käyttäjän omat metatiedot: Klikkaa "Vain omat dokumenttini" vieressä olevaa valintaruutua ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
+* Vain käyttäjän omat metatiedot: Klikkaa "Vain käyttäjän omat metatiedot" vieressä oleva valintaruutu valituksi ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
 * Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia. Listalla näkyvät vain hakuehdon mukaiset metatiedot.
 * Haku hakuehdoilla: Valitse sivun vasemman laidassa olevista hakukentistä sopivat hakuehdot. Lista suodattuu automaattisesti valintojesi mukaan. 
 
@@ -49,9 +49,9 @@
 
 ## Täytä metatiedot
 
-Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava.
+Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Nämä kaikki metatietoelementit löytyvät "Aineiston metatiedot (mallipohja)"-nimisestä mallipohjasta valmiina.
 
-Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](http://www.jhs-suositukset.fi/suomi/jhs158) liitteessä 4. Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta.
+Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](http://www.jhs-suositukset.fi/suomi/jhs158) liitteessä 4. Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta. Saman kuvakkeen kautta voit halutessasi tutkia metatietoja myös XML-muodossa.
 
 **Huom!** Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](#tallenna-ja-julkaise-metatiedot) tekemäsi muutokset lopuksi (ja tasaisin väliajoin). Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
 
@@ -59,37 +59,42 @@ Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suositukse
 
 ### Yksilöiminen
 
-#### Tiedostotunniste
-
-Paikkatietohakemisto luo uudelle metatietodokumentille automaattisesti tiedostotunnisteen, joka koostuu numeroista ja kirjaimista.
-
 #### Nimi
 
-Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi "Helsingin kaupungin ajantasa-asemakaava". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja.
+Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi "Helsingin ajantasa-asemakaava". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja.
 
 Nimi on pakollinen tieto.
 
+**Huom!** Jos käytät mallipohjaa, korvaa mallipohjan nimi aineiston nimellä.
+
 #### Resurssin tiivistelmä
 
-Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä aineiston sisällöstä. 
-
-Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä.
+Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä siitä, millainen aineisto on kyseessä ja millaisiin käyttötarkoituksiin se soveltuu. Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä. 
 
 Tiivistelmä on pakollinen tieto.
 
 #### Resurssin tyyppi
 
-Valitse valikosta sopivin vaihtoehto. Yleensä se on _tietoaineisto_, joka on valmiiksi valittuna, jos käytät INSPIRE-metatietopohjaa.
+Valitse joko tietoaineisto tai tietoaineistosarja. Oletusarvoisesti valittuna on tietoaineisto.
 
-Valitse _tietoaineistosarja_, jos laadit metatietoja kokoelmalle aineistoja, joilla on pääosin samat metatiedot. Tällainen kokoelma on esimerkiksi Salamahavainnot.
+Voit valita myös tietoaineistosarjan, jos tietoaineisto on osa laajempaa kokonaisuutta, jossa kaikilla aineistoilla on lähes samat metatiedot. Tietoaineistosarja voi koostua esimerkiksi tietoaineistoista, joiden ainoa ero metatiedoissa on julkaisuvuosi. Tällainen tietoaineistosarja on esimerkiksi Ruokaviraston Peltolohkorekisteri, jossa vastaavat tiedot julkaistaan vuosittain uutena aineistona.
 
-Resurssin tyyppi on pakollinen tieto. Voit lisätä useamman tyypin "+ Hierarkiataso"-painikkeella.
+Resurssin tyyppi on pakollinen tieto.
 
 #### Resurssin osoite 
 
-Resurssin osoite on linkki lisätietoon aineistosta, katselupalveluun tai latauspalveluun. Kirjoita ensimmäiseen kenttään verkko-osoite ja valitse tämän jälkeen Suositellut arvot -listalta sopiva palvelun tyyppi. Voit tarvittaessa jättää palvelun tyypin tyhjäksi.
+Resurssin osoite on linkki verkkosivulle, katselupalveluun tai latauspalveluun. Suosittelemme lisäämään linkit näihin kaikkiin kolmeen:
+1. **Katselupalvelu**: Katselupalvelu on rajapintapalvelu, jonka kautta aineisto on katseltavissa. Kirjoita palvelun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WMS-palvelu". 
+2. **Latauspalvelu**: Latauspalvelu on rajapintapalvelu, jonka kautta aineiston kohdetiedot on ladattavissa. Kirjoita palvelun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WFS-palvelu."
+3. **Verkkosivu**: Tämä on linkki verkkosivulle, jossa on lisätietoa aineistosta. Kirjoita palvelun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta "URL-osoite". 
 
-Resurssin osoite on pakollinen tieto, jos linkki on saatavilla. Suosittelemme lisäämään linkit kaikkiin niihin katselu- ja latauspalveluihin, joissa aineisto on saatavilla. Voit lisätä useamman osoitteen "+ Resurssin osoite"-painikkeella.
+Voit lisätä myös muita linkkejä "+ Resurssin osoite"-painikkeella.
+
+Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
+
+Jos "Suositellut arvot"-listalta ei löydy sopivaa vaihtoehtoa, voit jättää valinnan tyhjäksi. Voit myös ottaa meihin yhteyttä metatieto@maanmittauslaitos.fi, niin lisäämme uuden vaihtoehdon listalle.
+
+Resurssin osoite on pakollinen tieto, jos linkki on saatavilla.
 
 #### Yksilöivä resurssitunniste
 
@@ -101,74 +106,79 @@ Yksilöivä resurssitunniste on pakollinen tieto.
 
 #### Resurssin kieli 
 
-Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. Metatietopohjissa on oletusarvoisesti valittuna suomen kieli "Finnish (fin)" (ruotsinkielistä metatietopohjaa lukuunottamatta).
+Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. Mallipohjassa "Aineiston metatiedot (mallipohja)" on oletusarvoisesti valittuna suomi (fin). 
 
 Jos haluat vaihtaa kieltä, poista valinta ja ala kirjoittaa haluamasi kielen englanninkielistä nimeä. Vaihtoehdot suodattuvat kirjoittamasi tekstin mukaan.
 
 Resurssin kieli on pakollinen tieto, jos aineistossa on tekstisisältöä.
 
-**Huom!** Metatietodokumentin kieli on eri asia kuin resurssin kieli ja sille on oma elementtinsä metatietodokumentin lopussa.
+**Huom!** Metatietodokumentin kieli on eri asia kuin resurssin kieli ja sille on oma elementtinsä metatietodokumentin lopussa. Monikielisille metatiedoille on erillinen ohje.
 
-#### Sijainnin esitystapa
+#### Sijaintitiedon esitystapa
 
-Valitse pudotusvalikosta esitystapa, jolla sijainti esitetään aineistossa. Esitystapa voi olla esimerkiksi vektori tai rasteri.
+Sijaintitiedon esitystapa on tapa, jolla paikkatiedot esitetään esimerkiksi katselupalvelussa. Useimmiten se on joko "vektori" tai "rasteri".
 
-Sijainnin esitystapa on pakollinen tieto, jos aineisto kuuluu INSPIRE-teemaan "Korkeussijainti". Voit lisätä useamman sijainnin esitystavan "+ Sijainnin esitystapa"-painikkeella.
+1. Paina "+ Sijaintitiedon esitystapa" -painiketta.
+1. Valitse sopiva vaihtoehto pudotusvalikosta.
+
+Sijainnin esitystapa on pakollinen tieto. 
 
 #### Koodaus
 
-Koodaus määrittele, mitä koodaustapaa aineiston toteutuksessa on käytetty. Koodaustavalle määritellään aina formaatti ja versio. Toimi näin:
-1. Klikkaa "+ Koodaus". 
-2. Valitse sopiva formaatti Suositellut arvot -valikosta. 
-3. Kirjoita version nimi tekstikenttään. Speifikaatio ei ole pakollinen tieto.
+Koodaus määrittele, miten aineisto on teknisesti toteutettu. Se voi olla esimerkiksi "ESRI Shapefile" tai "GML".
 
-Koodaustapa on pakollinen tieto. Voit lisätä yhden tai useamman koodaustavan "+ Koodaus"-painikkeella.
+1. Paina "+ Koodaus" -painiketta.
+2. Valitse sopiva vaihtoehto "Suositellut arvot" -pudotusvalikosta. Muita kenttiä ei tarvitse täyttää.
+
+Koodaustapa on pakollinen tieto. 
 
 #### Vertausjärjestelmä
 
-Vertausjärjestelmä määrittelee, missä koordinaattijärjestelmissä aineisto voidaan esittää.
-
-1. Klikkaa "+ Koordinaattijärjestelmä".
-2. Valitse aukenevasta listasta koordinaattijärjestelmä.
+Valitse "Koordinaattijärjestelmä"-pudotusvalikosta tietoaineistossa käytetty koordinaattijärjestelmä. Se voi olla esimerkiksi "ETRS89-TM35FIN (E,N) (EPSG:3067)" ja "WGS84 (EPSG:4326)". 
 
 Koordinaattijärjestelmä on pakollinen tieto. Voi lisätä aineistolle useamman koordinaattijärjestelmän.
+
 ***
 
-### Luokittelu
+### Aineistojen ja palvelujen luokittelu
 
 #### Aiheluokka
 
-Klikkaa "Hae..." -tekstiä ja valitse avautuvasta pudotusvalikosta aineiston sisältöä parhaiten kuvaava aiheluokka. 
-
-Voit lisätä useamman aiheluokan klikkaamalla "Hae..."-tekstiä ja poistaa jo valitun aiheluokan klikkaamalla ruksia aiheluokan nimen vieressä. 
+1. Klikkaa "Hae aiheluokkia".
+2. Valitse pudotusvalikosta sopiva vaihtoehto.
+3. Poista tarvittaessa malipohjassa valmiiksi valittuna oleva aiheluokka (maatalous) klikkaamalla ruksia aiheluokan vieressä.
 
 ***
 
 ### Avainsanat
 
-Avainsanat on tallennettu eri asiasanastoihin. Jos kyseinen asiasanasto ei ole näkyvissä, valitse asiasanasto "Lisää avainsana asiasanastosta" -pudotusvalikosta, minkä jälkeen voit valita avainsanan asiasanastosta. 
+Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla "Hae avainsanoja" ja valitse pudotusvalikosta sopiva vaihtoehto.
 
-Klikkaa kyseisen asiasanaston kohdalla "Hae..." -tekstiä ja valitse avautuvasta pudotusvalikosta sopiva avainsana. Voit valita useamman avainsanan samasta asiasanastosta kliikkaamalla uudelleen Hae... -tekstiä.
+Pakolliset ja suositellut avainsanat asiasanastoittain:
 
-#### Alueellinen laajuus
+#### GEMET - INSPIRE themes, version 1.0
 
-Aineistolle on annettava avainsanaksi joko "kansallinen" tai "alueellinen". Ne löytyvät Alueellinen laajuus -asiasanastosta. Jos aineisto kattaa koko Suomen, valitse "kansallinen". Jos aineisto on pienemmältä alueelta (esimerkiksi kunta tai maakunta), valitse "alueellinen". Voit näiden lisäksi käyttää avainsanoja "eurooppalainen", "maailmanlaajuinen" ja "paikallinen" tarvittaessa.
+Valitse aineistoa kuvaava INSPIRE-teema (esimerkiksi Maankäyttö). INSPIRE-teemat on kuvattu [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo).   
+
+#### Alueellinen laajuus 
+
+Valitse _kansallinen_ tai _alueellinen_. Kansallinen aineisto kattaa koko Suomen alueen. Alueellinen aineisto kattaa pienemmän alueen, kuten kunnan tai maakunnan alueen. Voit halutessasi valita myös muita avainsanoja tästä asiasanastosta.
 
 #### Hallinnolliset yksiköt
 
-Jos haluat kuvata aineiston maantieteellistä kattavuutta tarkemmin avainsanalla, valitse "Hallinnolliset yksiköt" -asiasanastosta esimerkiksi kunnan tai maakunnan nimi.
+Valitse _Suomi_, _maakunnan nimi_ (esimerkiksi Etelä-Pohjanmaa) tai _kunnan nimi_ (esimerkiksi Joensuu).
 
-#### INSPIRE-teema
-Jos aineisto on INSPIRE-aineisto, sille on valittava INSPIRE-teemaa kuvaava avainsana "GEMET - INSPIRE Themes" -asiasanastosta. Avainsanan on vastattava teemaa, johon aineisto kuuluu [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo).
+#### Paikkatietohakemiston asiasanasto
 
-#### Ympäristöraportoinnin piiriin kuuluvat aineistot
-Jos aineisto kuuluu Euroopan Unionin ympäristöraportoinnin piiriin, sille on valittava vähintään yksi avainsana INSPIRE Priority Dataset -asiasanastosta.
+Valitse _avoindata.fi_, jos aineisto on avoimesti saatavilla. Suosittelemme tällöin käyttämään aineistoille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
 
-#### Avoimet aineistot
-Jos aineisto on saatavilla avoimena aineistona, sille on annettava avainsana "avoindata.fi" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatiedot esitetään [avoindata.fi](http://www.avoindata.fi)-palvelussa.
+Valitse _Ei-Inspire_, jos aineisto ei kuulu INSPIRE-direktiivin piiriin.
 
-#### Ei-INSPIRE-aineistot
-Jos aineisto ei ole INSPIRE-aineisto, sille on annettava avainsana "Ei-Inspire" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatietoja ei viedä Euroopan Komission [INSPIRE Geoportal](https://inspire-geoportal.ec.europa.eu/) -palveluun.
+Voit vapaasti käyttää myös muita [Paikkatietohakemiston asiasanaston](https://www.paikkatietohakemisto.fi/asiasanasto/) avainsanoja.
+
+#### Muut asiasanastot
+
+Paikkatietohakemistossa on käytettävissä myös muita asiasanastoja. Löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta "Kaikki JHS158/ISO19139 -elementit. Aukenevan sivun puolivälissä on painike "Lisää asiasanastosta". Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
 ***
 
