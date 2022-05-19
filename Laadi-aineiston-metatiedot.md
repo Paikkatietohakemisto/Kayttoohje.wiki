@@ -20,7 +20,10 @@
 
 ## Luo uusi metatietodokumentti
 
-Klikkaa Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -valikosta Uusi metatietodokumentti.
+1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä metatieto@maanmittauslaitos.fi.
+1. Mene: Metatiedon laatijalle >> Uusi metatieto.
+
+
 
 Valitse parhaiten aineistoosi sopiva metatietopohja:
 * Valtakunnalliset INSPIRE-aineistot: Valitse "INSPIRE-metatiedot aineistoille" tai "INSPIRE - metadata för geodatamängd".
