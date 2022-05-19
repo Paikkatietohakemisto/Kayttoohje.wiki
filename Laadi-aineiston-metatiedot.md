@@ -21,7 +21,7 @@
 ## Luo uusi metatietodokumentti
 
 1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä metatieto@maanmittauslaitos.fi.
-1. Valitse etusivun ylälaidan navigaatiossa: Metatiedon laatijalle >> Uusi metatieto.
+1. Valitse ylälaidan navigaatiossa: Metatiedon laatijalle >> Uusi metatieto.
 1. Valitse Luo uusi -sarakkeesta (ensimmäinen vasemmalta) "Tietoaineisto".
 1. Valitse Mallipohja-sarakkeesta (toinen vasemmalta) "Aineiston metatiedot (mallipohja)".
 1. Valitse Organisaatio-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
@@ -32,6 +32,14 @@
 ***
 
 ## Muokkaa olemassaolevaa metatietodokumenttia
+
+1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä metatieto@maanmittauslaitos.fi.
+1. Valitse ylälaidan navigaatiossa: Metatiedon laatijalle >> Muokkaa metatietoja.
+1. Valitse listalta metatietodokumentti, jonka tietoja haluat päivittää. Käytä apuna hakutoimintoja:
+> * Vain itse tallentamasi metatietodokumentit: Klikkaa "Vain omat dokumenttini" vieressä olevaa valintaruutua ja paina suurennuslasia.
+> * Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia.
+> * Haku hakuehdoilla: Valitse vasemmasta sarakkeesta sopivat hakuehdot.
+
 
 Klikkaa Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -valikosta Muokkaa metatietoja.
 
