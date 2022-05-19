@@ -25,7 +25,7 @@
 1. Valitse Luo uusi -sarakkeesta (ensimmäinen vasemmalta) "Tietoaineisto".
 1. Valitse Mallipohja-sarakkeesta (toinen vasemmalta) "Aineiston metatiedot (mallipohja)".
 1. Valitse Organisaatio-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
-1. Klikkaa "Uusi metatietodokumentti".
+1. Klikkaa "Uusi metatietodokumentti" ja pääset laatimaan metatietoja.
 
 [Täytä metatiedot](#täytä-metatiedot) alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
 
@@ -36,19 +36,12 @@
 1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä metatieto@maanmittauslaitos.fi.
 1. Valitse ylälaidan navigaatiossa: Metatiedon laatijalle >> Muokkaa metatietoja.
 1. Valitse listalta metatietodokumentti, jonka tietoja haluat päivittää. Käytä apuna hakutoimintoja:
-> * Vain itse tallentamasi metatietodokumentit: Klikkaa "Vain omat dokumenttini" vieressä olevaa valintaruutua ja paina suurennuslasia.
-> * Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia.
-> * Haku hakuehdoilla: Valitse vasemmasta sarakkeesta sopivat hakuehdot.
+>> * Vain käyttäjän omat metatiedot: Klikkaa "Vain omat dokumenttini" vieressä olevaa valintaruutua ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
+>> * Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia. Listalla näkyvät vain hakuehdon mukaiset metatiedot.
+>> * Haku hakuehdoilla: Valitse sivun vasemman laidassa olevista hakukentistä sopivat hakuehdot. Lista suodattuu automaattisesti valintojesi mukaan.  
+1. Klikkaa valitsemasi dokumentin nimen oikealla puolella olevaa kynäkuvaketta ja pääset muokkaamaan metatietoja.
 
-
-Klikkaa Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -valikosta Muokkaa metatietoja.
-
-Valitse listalta metatietodokumentti, jota haluat muokata. Löydät sen käyttämällä hakutyökaluja:
-* Vain itse tallentamasi metatietodokumentit: Klikkaa "Vain omat dokumenttini" vieressä olevaa valintaruutua ja paina suurennuslasia.
-* Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia.
-* Haku hakuehdoilla: Valitse vasemmasta sarakkeesta sopivat hakuehdot.
-
-Klikkaa dokumentin nimen oikealla puolella olevaa kynäkuvaketta ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
+[Täytä metatiedot](#täytä-metatiedot) alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
 
 ***
 
