@@ -199,15 +199,18 @@ Maantieteellinen kattavuus on pakollinen tieto. Voit valita useampia minimisuora
 
 ### Aikaviite
 
-Aikaviite on päivämäärä, joka voi olla aineiston julkaisupäivä, viimeisin päivitysajankohta tai luontiajankohta.
+Aineistolle on aina määriteltävä luontipäivä, viimeisin päivitysajankohta tai julkaisupäivä. Tämä tieto määritellään **Päiväys**-kentässä.
 
-Valitse päivämäärälle pudotusvalikosta tyyppi (julkaisu / päivitys / luonti).
-Merkitse päivämäärä viereiseen kenttään tai valitse se kalenterista, joka aukeaa klikkaamalla kentän oikeassa reunassa olevaa nuolta.
-Jos haluat lisätä useamman päivämäärän, klikkaa "(plus) Aikaviite". 
+1. Valitse alasvetovalikosta päiväyksen tyyppi: julkaisu / luonti / päivitys.
+1. Kirjoita päivämäärä pp.kk.vvvv -muodossa päivämääräkenttään tai valitse päivä kalenterista.
 
-Päivämäärä on pakollinen tieto. Voit lisätä useamman päivämäärän "+ Aikaviite"-painikkeella.
+Voit lisätä toisen päiväyksen klikkaamalla "+ Aikaviite" -painiketta.
 
-Päivämäärän lisäksi voit määritellä ajallisen kattavuuden. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden "+ Ajallinen kattavuus"-painikkeella.
+Päiväys on pakollinen tieto.
+
+Päivämäärän lisäksi voit määritellä **ajallisen kattavuuden**. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden "+ Ajallinen kattavuus"-painikkeella. 
+
+Muista poistaa ajallinen kattavuus, jos et ole määritellyt päivämääriä. Poisto onnistuu klikkaamalla punaista ruksia elementin oikella puolella.
 
 ***
 
