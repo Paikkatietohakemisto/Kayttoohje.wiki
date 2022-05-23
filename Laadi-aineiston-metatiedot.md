@@ -226,11 +226,17 @@ Historiatieto on pakollinen tieto.
 
 #### Sijaintitiedon erotuskyky
 
-Sijaintitiedon erotuskyky voidaan esittää joko mittakaavan nimittäjänä tai näytetiheytenä. 
+Sijaintitiedon erotuskyky on joko **mittakaava** tai **näytetiheys**.
+* Mittakaava: Lähtöaineiston alkuperäinen mittakaava. Käytetään yleensä vektorimuotoisille aineistoille.
+* Näytetiheys: Lähtöaineiston näytepisteiden välinen etäisyys. Käytetään yleensä hila- ja rasteriaineistoille.
 
-Lisää mittakaavan nimittäjä klikkaamalla "+ Mittakaavan nimittäjä". Valitse Suositellut arvot -pudotusvalikosta sopiva mittakaava tai kirjoita kenttään mittakaavan nimittäjäluku kokonaislukuna, esimerkiksi "20000".
+Näin lisäät mittakaavan:
+1. Klikkaa "+ Sijaintitiedon erotuskyky (mittakaava)".
+1. Valitse sopiva arvo "Suositellut arvot" -pudotusvalikosta tai kirjoita mittakaavan nimittäjä kokonaislukuna (esim. 20000) tekstikenttään.
 
-Lisää näytetiheys klikkaamalla "+ Näytetiheys". Valitse Suositellut arvot -pudotusvalikosta sopiva näytetiheys, tai kirjoita ensimmäiseen kenttään arvo kokonaislukuna (esimerkiksi "100") ja toiseen kenttään mittayksikön lyhenne (esimerkiksi "cm").
+Näin lisäät näytetiheyden:
+1. Klikkaa "+ Sijaintitiedon erotuskyky (näytetiheys)".
+1. Valitse sopiva arvo "Suositellut arvot" -pudotusvalikosta tai kirjoita näytepisteiden etäisyys kokonaislukuna (esim. 100) ensimmäiseen tekstikenttään ja mittayksikön lyhenne (esim. "cm") toiseen kenttään.
 
 Sijaintitiedon erotuskyky on pakollinen tieto, jos se on määriteltävissä. Voit lisätä aineistolle useamman sijaintitiedon erotuskyvyn.
 
