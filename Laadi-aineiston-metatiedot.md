@@ -279,14 +279,14 @@ Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita 
 1. Klikkaa "+ Saatavuuden rajoitteet" -painiketta.
 1. Klikkaa aukenevaa tekstikenttää ja valitse sopiva vaihtoehto aukenevasta pudotusvalikosta.
 
-Jos kyseessä on avoin aineisto, suosittelemme valitsemaan "julkista saatavuutta ei ole rajoitettu", jos aineisto on avoimesti saatavilla.
+Suosittelemme valitsemaan "Julkista saatavuutta ei ole rajoitettu", vaikka aineiston käyttö vaatisi tunnistautumisen ja olisi maksullista.
 
 **Käyttörajoitteet** kertovat, onko aineiston käyttöä rajoitettu esimerkiksi lisenssiehdoilla tai muilla sopimuksilla.
 
 1. Klikkaa "+ Saatavuuden rajoitteet" -painiketta.
 1. Klikkaa aukenevaa tekstikenttää ja valitse sopiva vaihtoehto aukenevasta pudotusvalikosta.
 
-Jos kyseessä on avoin aineisto, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin.
+Jos kyseessä on avoin aineisto, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin tai [CC0 1.0 Yleismaailmallinen (CC0 1.0) -lisenssin [JHS 189 Avoimen tiedon käyttölupa](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-189-avoimen-tietoaineiston-kayttolupa) -suosituksen mukaisesti.
 
 Jos et löydä käyttörajoituksista sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-sihteeristöön metatieto@maanmittauslaitos.fi. Voimme lisätä tarvitsemasi käyttöehdot vaihtoehtoihin, jos ne ovat julkisesti saatavilla verkkosivuilla. 
 
@@ -294,17 +294,16 @@ Jos et löydä käyttörajoituksista sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-
 
 ***
 
-### Vastuuorganisaatio
+### Vastuuorganisaatio(t)
 
 Vastuuorganisaatio on aineiston luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
 
-Kerro organisaation nimi, sähköpostiosoite ja rooli.
+Määrittele seuraavat tiedot:
+* Organisaation nimi: Suosi koko organisaation virallista nimeä, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä.
+* Sähköposti: Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne vanhenevat esimerkiksi henkilövaihdosten myötä.
+* Rooli: Suosittelemme valitsemaan rooliksi "omistaja", joka on mallipohjassa oletusarvoisesti. Voit myös valita toisen roolin, jos se tuntuu sopivammalta.
 
-Sähköpostiosoitteen olisi hyvä olla organisaation yleinen sähköpostiosoite, ei henkilökohtainen osoite. Tällöin sähköpostiosoite toimii edelleen, vaikka organisaatiossa tapahtuisi henkiövaihdoksia.
-
-Vähintään yhden vastuuorganisaation rooli on oltava "haltija".
-
-Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation.
+Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation "+"-painikkeella.
 
 **Huom!** Muistathan täyttää myös [metatiedosta vastaavan tahon](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-yhteystaho) tiedot. 
 
@@ -312,31 +311,18 @@ Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaati
 
 ### Metatiedon metatiedot
 
-Metatiedon metatiedot ovat metatietodokumentista kertovia tietoja, joita ovat metatiedon yhteystahon tiedot, metatiedon päivämäärä ja metatiedon kieli. Metatiedon metatiedot ovat pakollisia tietoja.
+Metatiedon metatiedot antavat tietoa metatietodokumentista, jota olet juuri laatimassa.
 
-#### Metatiedon yhteystaho
+**Metatiedon yhteystaho** on organisaatio, joka on vastuussa metatietodokumentin laatimisesta ja päivittämisestä. Määrittele yhteystaholle seuraavat tiedot:
+* Organisaation nimi: Suosi koko organisaation virallista nimeä, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä.
+* Sähköposti: Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne vanhenevat esimerkiksi henkilövaihdosten myötä.
+* Rooli: Roolin on oltava aina "yhteystaho". Se on mallipohjassa oletusarvoisesti.
 
-Metatiedon yhteystaho on aineiston metatiedoista vastaavan organisaatio.
+Huom! Muistathan täyttää myös [vastuuorganisaation](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vastuuorganisaatio) tiedot. 
 
-Kerro organisaation nimi, sähköpostiosoite ja rooli.
+**Päiväys** on viimeisin ajankohta, jolloin metatietodokumenttia on päivitetty. Paikkatietohakemisto päivittää sen automaattisesti.
 
-Sähköpostiosoitteen olisi hyvä olla organisaation yleinen sähköpostiosoite, ei henkilökohtainen osoite. Tällöin sähköpostiosoite toimii edelleen, vaikka organisaatiossa tapahtuisi henkiövaihdoksia.
-
-Metatiedon yhteystahon rooli on oltava "yhteystaho". Metatietopohjiin tämä on tallennettu automaattisesti.
-
-**Huom!** Muistathan täyttää myös [vastuuorganisaation](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vastuuorganisaatio) tiedot. 
-
-#### Metatiedon päivämäärä
-Metatiedon päivämäärä on päivämäärä, jolloin metatietoja on viimeksi päivitetty.
-
-Paikkatietohakemisto päivittää päivämäärän automaattisesti, kun tallennat metatietodokumentin. Valitse tallentaessasi "Pieni muutos", jos et halua muuttaa päivämäärää.
-
-#### Metatiedon kieli
-Metatiedon kieli on kieli, jolla metatietodokumentti on laadittu.
-
-Jos laadit metatiedot suomeksi, arvo on "fin". Metatietopohjissa kieli on oletusarvoisesti suomi lukuunottamatta ruotsinkielistä metatietopohjaa, jossa kieli on oletusarvoisesti ruotsi ("swe").
-
-Voit myös valita useamman kielen, jos haluat laatia metatiedot monikielisesti ( [katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia#metatiedot-usealla-kielellä) ). 
+**Metatiedon kieli** on kieli, jolla metatietodokumentti on laadittu. "Aineiston metatiedot (mallipohja)" -mallipohjassa se on oletusarvoisesti suomi ("fin"). Voit tarvittaessa vaihtaa kieleksi ruotsin "swe" tai englannin "eng". Jos haluat laatia metatiedot usealla kielellä, tutustu [erilliseen ohjeeseen](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia#metatiedot-usealla-kielellä).
 
 ***
 
