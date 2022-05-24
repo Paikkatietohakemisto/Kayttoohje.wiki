@@ -10,7 +10,7 @@
    * [Aikaviite](#aikaviite)
    * [Laatu](#laatu)
    * [Sääntöjenmukaisuus](#sääntöjenmukaisuus)
-   * [Saatavuus- ja käyttörajoitteet](#saatavuus--ja-käyttörajoitteet)
+   * [Käytön ja saatavuuden rajoitteet](#käytön-ja-saatavuuden-rajoitteet)
    * [Vastuuorganisaatio](#vastuuorganisaatio)
    * [Metatiedon metatiedot](#metatiedon-metatiedot)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
@@ -290,7 +290,7 @@ Jos kyseessä on avoin aineisto, suosittelemme valitsemaan käyttörajoitukseksi
 
 Jos et löydä käyttörajoituksista sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-sihteeristöön metatieto@maanmittauslaitos.fi. Voimme lisätä tarvitsemasi käyttöehdot vaihtoehtoihin, jos ne ovat julkisesti saatavilla verkkosivuilla. 
 
-** Huom!** Rajoitustietojen esittämistapa on muuttunut keväällä 2020. Jos olet päivittänyt näitä tietoja ennen sitä, poista ensin olemassaolevat rajoitustiedot painamalla "Poista kaikki rajoitustiedot" -painiketta. Jos haluat säilyttää vanhat tiedot, voit katsoa [videolta](https://youtu.be/EEcL4KtTNok), miten saat tiedot tallennettua uusien vaatimusten mukaisesti.
+**Huom!** Rajoitustietojen esittämistapa on muuttunut keväällä 2020. Jos olet päivittänyt näitä tietoja ennen sitä, poista ensin olemassaolevat rajoitustiedot painamalla "Poista kaikki rajoitustiedot" -painiketta. Jos haluat säilyttää vanhat tiedot, voit katsoa [videolta](https://youtu.be/EEcL4KtTNok), miten saat tiedot tallennettua uusien vaatimusten mukaisesti.
 
 ***
 
