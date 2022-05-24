@@ -270,23 +270,27 @@ Huom! Jos metatietodokumenttisi on monikielinen, ei elementtiryhmän tietojen mu
 
 ***
 
-### Saatavuus- ja käyttörajoitteet
+### Käytön ja saatavuuden rajoitteet
 
-#### Saatavuusrajoitteet
-Saatavuusrajoitteet kertovat, onko aineisto julkista saatavuutta rajoitettu. 
+Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita ovat saatavuuden rajoitteet ja käyttörajoitteet.
 
-Klikkaa tekstikenttää ja valitse sopiva vaihtoehto.
+**Saatavuuden rajoitteet** kertovat, onko aineisto julkista saatavuutta rajoitettu. 
 
-####  Käyttörajoitteet
-Käyttörajoitteet kertovat, onko aineiston käyttöä rajoitettu esimerkiksi lisenssiehdoilla tai muilla sopimuksilla.
+1. Klikkaa "+ Saatavuuden rajoitteet" -painiketta.
+1. Klikkaa aukenevaa tekstikenttää ja valitse sopiva vaihtoehto aukenevasta pudotusvalikosta.
 
-Klikkaa tekstikenttää ja valitse sopiva vaihtoehto.
+Jos kyseessä on avoin aineisto, suosittelemme valitsemaan "julkista saatavuutta ei ole rajoitettu", jos aineisto on avoimesti saatavilla.
 
-Jos et löydä sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-sihteeristöön metatieto@maanmittauslaitos.fi. Voimme lisätä tarvitsemasi lisenssin tai käyttöehdot vaihtoehtoihin, jos ne ovat julkisesti saatavilla verkkosivuilla. 
+**Käyttörajoitteet** kertovat, onko aineiston käyttöä rajoitettu esimerkiksi lisenssiehdoilla tai muilla sopimuksilla.
 
-#### Oletko tallentanut aikaisemmin käytön ja saatavuuden rajoitteita?
+1. Klikkaa "+ Saatavuuden rajoitteet" -painiketta.
+1. Klikkaa aukenevaa tekstikenttää ja valitse sopiva vaihtoehto aukenevasta pudotusvalikosta.
 
-Rajoitteet on kirjattu uudella tavalla keväästä 2020 lähtien. Jos metatietodokumenttiin on tätä ennen tallennettu tietoja rajoitteista, katso tästä [videosta](https://youtu.be/EEcL4KtTNok), miten saat vanhat tiedot rajoitteista talteen ja tiedot tallennettua uusien vaatimusten mukaisesti.
+Jos kyseessä on avoin aineisto, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin.
+
+Jos et löydä käyttörajoituksista sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-sihteeristöön metatieto@maanmittauslaitos.fi. Voimme lisätä tarvitsemasi käyttöehdot vaihtoehtoihin, jos ne ovat julkisesti saatavilla verkkosivuilla. 
+
+** Huom!** Rajoitustietojen esittämistapa on muuttunut keväällä 2020. Jos olet päivittänyt näitä tietoja ennen sitä, poista ensin olemassaolevat rajoitustiedot painamalla "Poista kaikki rajoitustiedot" -painiketta. Jos haluat säilyttää vanhat tiedot, voit katsoa [videolta](https://youtu.be/EEcL4KtTNok), miten saat tiedot tallennettua uusien vaatimusten mukaisesti.
 
 ***
 
