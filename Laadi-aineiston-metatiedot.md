@@ -8,7 +8,7 @@
    * [Avainsanat](#avainsanat)
    * [Maantieteellinen kattavuus](#maantieteellinen-kattavuus)
    * [Aikaviite](#aikaviite)
-   * [Laatu](#laatu)
+   * [Laatutiedot](#laatutiedot)
    * [Sääntöjenmukaisuus](#sääntöjenmukaisuus)
    * [Käytön ja saatavuuden rajoitteet](#käytön-ja-saatavuuden-rajoitteet)
    * [Vastuuorganisaatio](#vastuuorganisaatio)
@@ -214,7 +214,7 @@ Muista poistaa ajallinen kattavuus, jos et ole määritellyt päivämääriä. P
 
 ***
 
-### Laatu
+### Laatutiedot
 
 #### Historiatieto
 
