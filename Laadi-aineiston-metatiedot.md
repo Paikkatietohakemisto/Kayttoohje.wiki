@@ -218,9 +218,7 @@ Muista poistaa ajallinen kattavuus, jos et ole määritellyt päivämääriä. P
 
 #### Historiatieto
 
-Kirjoita vapaamuotoinen kuvaus aineiston luontiprosessista ja laadusta. Voit kertoa lisäksi muun muassa laadunvarmistuksesta, version virallisuudesta ja aineiston oikeudellisesta merkityksestä. 
-
-Jos käytät lyhenteitä, muistathan selittää ne.
+Kirjoita vapaamuotoinen kuvaus aineiston luontiprosessista ja laadusta. Voit kertoa lisäksi muun muassa laadunvarmistuksesta, version virallisuudesta ja aineiston oikeudellisesta merkityksestä. Jos käytät lyhenteitä, muistathan selittää ne.
 
 Historiatieto on pakollinen tieto.
 
@@ -228,7 +226,7 @@ Historiatieto on pakollinen tieto.
 
 Sijaintitiedon erotuskyky on joko **mittakaava** tai **näytetiheys**.
 * Mittakaava: Lähtöaineiston alkuperäinen mittakaava. Käytetään yleensä vektorimuotoisille aineistoille.
-* Näytetiheys: Lähtöaineiston näytepisteiden välinen etäisyys. Käytetään yleensä hila- ja rasteriaineistoille.
+* Näytetiheys: Lähtöaineiston havaintopisteiden välinen etäisyys. Käytetään yleensä hila- ja rasteriaineistoille.
 
 Näin lisäät mittakaavan:
 1. Klikkaa "+ Sijaintitiedon erotuskyky (mittakaava)".
@@ -244,20 +242,27 @@ Sijaintitiedon erotuskyky on pakollinen tieto, jos se on määriteltävissä. Vo
 
 ### Sääntöjenmukaisuus
 
-Sääntöjenmukaisuus kertoo, onko aineisto INSPIRE-vaatimusten mukainen. Elementtiryhmä muodostuu kolmesta elementistä: otsikosta, päivämäärästä, selityksestä ja sääntöjenmukaisuuden asteesta. 
+Sääntöjenmukaisuus kertoo, onko aineisto [INSPIRE-tietotuotemäärittelyjen](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tietotuotteet) mukainen. 
 
-Otsikko on sen Euroopan komission asetuksen, jossa määritellään INSPIRE-vaatimukset yhteentoimiville aineistoille, nimi. Päivämäärä on asetuksen julkaisupäivämäärä. Otsikko ja päivämäärä ovat metatietopohjissa valmiina ja niitä ei uutta metatietoa luodessa tarvitse muuttaa. Jos päivität vanhaa dokumenttia ja arvot puuttuvat, käytä seuraavia:
+Sääntöjenmukaisuudelle on määriteltävä neljä elementtiä: otsikko, päivämäärä, selitys ja sääntöjenmukaisuuden aste.
+* Otsikko on Euroopan komission asetuksen, jossa määritellään INSPIRE-vaatimukset yhteentoimiville aineistoille, nimi.
+* Päivämäärä on päivämäärä, jolloin kyseinen asetus on julkaistu.
+* Selitys on vapaamuotoinen teksti, jossa kerrotaan aineiston INSPIRE-vaatimustenmukaisuudesta.
+* Sääntöjenmukaisuusaste on tieto siitä, onko aineisto INSPIRE-vaatimustenmukainen vai ei.
 
-Päivämäärä: _2010-12-08_ <br>
-Päivämäärän tyyppi: _Julkaisu_
+**Otsikko** ja **päivämäärä** ovat aina samat kuin "Aineiston metatiedot (mallipohja)" -mallipohjassa. **Älä muuta niiden arvoja.** Jos kuitenkin tiedot puuttuvat, voit kopioida ne tästä:
+* Otsikko: _KOMISSION ASETUS (EU) N:o 1089/2010, annettu 23 päivänä marraskuuta 2010, Euroopan parlamentin ja neuvoston direktiivin 2007/2/EY täytäntöönpanosta paikkatietoaineistojen ja -palvelujen yhteentoimivuuden osalta_
+* Päivämäärä: _2010-12-08_
 
-Otsikko (suomeksi): _KOMISSION ASETUS (EU) N:o 1089/2010, annettu 23 päivänä marraskuuta 2010, Euroopan parlamentin ja neuvoston direktiivin 2007/2/EY täytäntöönpanosta paikkatietoaineistojen ja -palvelujen yhteentoimivuuden osalta_<br>
-Otsikko (ruotsiksi): _KOMMISSIONENS FÖRORDNING (EU) nr 1089/2010 av den 23 november 2010 om genomförande av Europaparlamentets och rådets direktiv 2007/2/EG vad gäller interoperabilitet för rumsliga datamängder och datatjänster_<br>
-Otsikko (englanniksi): _COMMISSION REGULATION (EU) No 1089/2010 of 23 November 2010 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services_<br>
+Jos laadit metatietoja ruotsiksi ja/tai englanniksi, kopioi otsikko tästä:
+* Ruotsiksi: _KOMMISSIONENS FÖRORDNING (EU) nr 1089/2010 av den 23 november 2010 om genomförande av Europaparlamentets och rådets direktiv 2007/2/EG vad gäller interoperabilitet för rumsliga datamängder och datatjänster_
+* Englanniksi: _COMMISSION REGULATION (EU) No 1089/2010 of 23 November 2010 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services_
 
-Selitys antaa lisätietoa siitä, millä tavoin aineisto täyttää INSPIRE-vaatimukset. Kerro, onko aineisto [INSPIRE-tietotuotemäärittelyjen](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tietotuotteet) mukainen vai onko kyseessä kansallinen aineisto.
+**Selitys** voi olla esimerkiksi:
+* _Aineisto ei ole sääntöjenmukainen._ (Tämä on mallipohjassa oletusarvoisesti.)
+* _Aineisto on INSPIRE-tietotuotemäärittelyn mukainen._
 
-Sääntöjenmukaisuuden aste kertoo, onko aineisto vaatimusten mukainen, jos sääntöjenmukaisuutta on arvioitu. Valitse sopiva vaihtoehto. 
+**Sääntöjenmukaisuusasteen** tulisi olla joko _sääntöjenmukainen_ tai _ei sääntöjenmukainen_.
 
 Sääntöjenmukaisuus on pakollinen tieto.
 
