@@ -8,7 +8,7 @@
    * [Avainsanat](#avainsanat)
    * [Maantieteellinen kattavuus](#maantieteellinen-kattavuus)
    * [Aikaviite](#aikaviite)
-   * [Laatutiedot](#laatutiedot)
+   * [Laatu](#laatu)
    * [Sääntöjenmukaisuus](#sääntöjenmukaisuus)
    * [Käytön ja saatavuuden rajoitteet](#käytön-ja-saatavuuden-rajoitteet)
    * [Vastuuorganisaatio](#vastuuorganisaatio)
