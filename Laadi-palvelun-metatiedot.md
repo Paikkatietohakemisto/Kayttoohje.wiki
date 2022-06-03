@@ -21,16 +21,14 @@
 
 Klikkaa Paikkatietohakemiston etusivun ylälaidassa Metatiedon laatijalle -valikosta Uusi metatieto.
 
-Valitse parhaiten palveluusi sopiva metatietopohja:
+Valitse parhaiten palveluusi sopiva metatietopohja vasemmassa laidassa olevan Palvelu-symbolin alta:
 * INSPIRE-katselupalvelu: Valitse "INSPIRE - metatiedot WMS-palvelulle".
 * INSPIRE-latauspalvelu: Valitse "INSPIRE - metatiedot WFS-palvelulle" tai "INSPIRE - metatiedot Atom-syötteelle".
-* INSPIRE-paikkatietopalvelu: Valitse "INSPIRE - metatiedot SDS-palvelulle". 
+* Muu paikkatietopalvelu: Valitse "Paikkatietopalvelun metatiedot". 
 > INSPIRE-paikkatietopalvelu täyttää seuraavat ehdot:
 > * Julkinen ja yleishyödyllinen palvelu
 > * Sisältää INSPIRE-aineistoja
-> * Ei ole INSPIRE-rajapintapalvelu
-> 
-> Se voi olla esimerkiksi Helsingin karttapalvelu tai Karttapaikka.
+> * Ei ole INSPIRE-rajapintapalvelu, vaan esimerkiksi karttapalvelu
 
 Jos haluat laatia palvelun metatiedot ruotsiksi, valitse "INSPIRE - metadata för geodatatjänster".
 
@@ -92,11 +90,12 @@ Resurssin tyyppi on pakollinen tieto.
 Resurssin osoite on linkki palveluun. Kirjoita linkki tekstikenttään.
 
 Jos laadit metatietoja ATOM-syötteelle, valitse Suositellut arvot -valikosta "INSPIRE-ATOM". Muiden palveluiden kohdalla voit jättää tämän tyhjäksi.
+Paikkatietopalvelujen osalta jätä valitsematta Suositellut arvot.
 
 Resurssin osoite on pakollinen tieto. Voit lisätä useamman linkin "+ Resurssin osoite"-painikkeella.
 
 #### Vertausjärjestelmä
-Vertausjärjestelmä määrittelee, missä koordinaattijärjestelmissä palvelu tarjoaa aineistoja. Koordinaattijärjestelmä ei ole  pakollinen tieto palvelulle. Voit lisätä aineistolle yhden tai useita koordinaattijärjestelmiä, jos tieto on mielestäsi oleellinen.
+Vertausjärjestelmä määrittelee, missä koordinaattijärjestelmissä palvelu tarjoaa aineistoja. Koordinaattijärjestelmä ei ole  pakollinen tieto palvelulle. Voit lisätä aineistolle yhden tai useita koordinaattijärjestelmiä, jos tieto on mielestäsi oleellinen. Älä poista ko. elementtiä paikkatietopalveluiden osalta.
 
 Klikkaa "+ Koordinaattijärjestelmä".
 Valitse aukenevasta listasta koordinaattijärjestelmä.
@@ -107,7 +106,7 @@ Valitse aukenevasta listasta koordinaattijärjestelmä.
 
 #### Paikkatietopalvelun tyyppi
 
-Valitse palvelun tyyppi Suositellut arvot -valikosta.
+Valitse palvelun tyyppi Suositellut arvot -valikosta.  Paikkatietopalvelujen osalta tyyppi valittuna oikein automaattisesti (other/Muu palvelu).
 
 Palvelutyyppi on pakollinen tieto.
 
@@ -115,7 +114,7 @@ Palvelutyyppi on pakollinen tieto.
 
 ### Liitännäisresurssi
 
-Liitännäisresurssi on linkki kuvailtavan palvelun kautta saatavilla olevan aineiston metatietoihin.
+Liitännäisresurssi on linkki kuvailtavan palvelun kautta saatavilla olevan aineisto(je)n metatietoihin.
 1. Klikkaa "+ Liitännäisresurssi".
 2. Sivun oikeaan reunaan ilmestyy Aineistot -luettelo. Klikkaa luettelon yläpuolella olevaa "+ Lisää" -painiketta.
 3. Linkki aineiston metatietoihin -ikkuna aukeaa. Etsi haluamasi aineiston metatieto hakutoiminnolla, klikkaa aineiston nimeä luettelosta ja paina alareunasta Aineisto muodostaaksesi linkin. _(Jos haluat päivittää myös kyseisen aineiston metatietoon linkin tähän palveluun, valitse "Lisää linkki aineistoon" ennen kuin painat alareunan Aineisto -painiketta. Tämä ei ole pakollista.)_
@@ -128,25 +127,29 @@ Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedo
 
 ### Avainsanat
 
-#### INSPIRE-teema
-Palvelun INSPIRE-teemaa/teemoja kuvaava asiasana on valittava GEMET - INSPIRE themes -asiasanastosta.
+#### Paikkatietopalvelut
 
-#### Paikkatietopalvelujen luokittelu
-Palveluille on valittava paikkatietopalvelun luokka "INSPIRE Service taxonomy"-asiasanastosta. Esimerkiksi WMS-palvelulle luokka on "infoMapAccessService", Atom-syötteelle "infoProductAccessService" ja WFS-palvelulle "infoFeatureAccessService".
+Valitse selkokielinen avainsana palvelulle, esimerkiksi WMS-palvelulle "Karttakuvapalvelu", Atom-syötteelle "Tietotuotepalvelu", WFS-palvelulle "Tietokohdepalvelu" ja karttapalvelulle "Käyttöliittymäpalvelut". Vaihtoehdot ["Paikkatietopalvelujen luokittelu"-asiasanastosta](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). Valitse kieli: suomi(fi)
 
-Lisäksi määrittele luokka selkokielisenä valitsemalla palveluluokkaa vastaava avainsana ["Paikkatietopalvelut"-asiasanastosta (pdf)](https://www.paikkatietoikkuna.fi/documents/108478/f01db7b1-8669-4836-9474-7c79fb3f779f). Valitse avainsanaksi WMS-palvelulle "Karttakuvapalvelu", Atom-syötteelle "Tietotuotepalvelu" ja WFS-palvelulle "Tietokohdepalvelu".
+#### INSPIRE Service taxonomy
+Palveluille on valittava paikkatietopalvelun luokka "INSPIRE Service taxonomy"-asiasanastosta. Esimerkiksi WMS-palvelulle luokka on "infoMapAccessService", Atom-syötteelle "infoProductAccessService" ja WFS-palvelulle "infoFeatureAccessService" ja karttapalvelulle "humanIntaractionService". Vaihtoehdot ["Paikkatietopalvelujen luokittelu"-asiasanaston](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory) URL:ien päässä, esimerkiksi https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory/humanInteractionService
 
-#### Avoimet aineistot
+Tämä asiasanasto on pakollinen. 
 
-Jos palvelu on avoimesti saatavilla, sille on annettava avainsana "avoindata.fi" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatiedot esitetään [avoindata.fi](http://www.avoindata.fi)-palvelussa.
+#### GEMET - INSPIRE themes, version 1.0
+Palvelun tarjoamien aineistojen [INSPIRE-teemoja] (https://inspire.ec.europa.eu/theme) kuvaava asiasana.
 
-#### Kunnan nimi
+#### Paikkatietohakemiston asiasanasto
 
-Jos kyseessä on kunnan palvelu, lisää kunnan nimi "Hallinnolliset yksiköt" -avainsanastosta. Myöhemmin aineiston maantieteellinen kattavuus voidaan määritellä automaattisesti tämän avainsanan perusteella.
+Valitse avoindata.fi, jos palvelu ja sieltä tarjolla oleva aineisto (kaikki tai osa) on avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä. Suosittelemme tällöin käyttämään aineistoille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
 
-#### Ei-INSPIRE-aineistot
+Valitse Ei-Inspire, jos paikkatietopalvelu ei tarjoa tai hyödynnä INSPIRE-teemoihin kuuluvia aineistoja ja siten ei kuulu INSPIRE-direktiivin piiriin.  Tällöin palvelujen metatietoja ei päädy Euroopan Komission INSPIRE-seurantaan.
 
-Jos palvelu ei ole INSPIRE-palvelu, sille on annettava avainsana "Ei-Inspire" Paikkatietohakemiston asiasanastosta. Tällöin aineiston metatietoja ei viedä Euroopan Komission [INSPIRE Geoportal](https://inspire-geoportal.ec.europa.eu/) -palveluun.
+Voit vapaasti käyttää myös muita [Paikkatietohakemiston asiasanaston](https://www.paikkatietohakemisto.fi/asiasanasto/) avainsanoja.
+
+#### Hallinnolliset yksiköt
+
+Valitse Suomi, maakunnan nimi (esimerkiksi Etelä-Pohjanmaa) tai kunnan nimi (esimerkiksi Joensuu).
 
 ***
 
@@ -158,17 +161,15 @@ Voit määritellä maantieteellisen kattavuuden usealla tavalla:
 * Kirjoita koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
 * Klikkaa "Piirrä kattavuus" ja piirrä kartalle minimisuorakaide maantieteellistä kattavuutta vastaavaan kohtaan.
 
-
-
 ***
 
 ### Aikaviite
 
 Aikaviite on päivämäärä, joka voi olla palvelun julkaisupäivä, viimeisin päivitysajankohta tai luontiajankohta.
 
-Valitse päivämäärälle pudotusvalikosta tyyppi (julkaisu / päivitys / luonti). Merkitse päivämäärä viereiseen kenttään tai valitse se kalenterista, joka aukeaa klikkaamalla kentän oikeassa reunassa olevaa nuolta. Jos haluat lisätä useamman päivämäärän, klikkaa "(plus) Aikaviite".
+Valitse päivämäärälle pudotusvalikosta tyyppi (julkaisu / päivitys / luonti). Merkitse päivämäärä viereiseen kenttään tai valitse se kalenterista, joka aukeaa klikkaamalla kentän oikeassa reunassa olevaa nuolta. Jos haluat lisätä useamman päivämäärän, klikkaa "(plus) Aikaviite". Päo
 
-Päivämäärä on pakollinen tieto. Voit lisätä useamman päivämäärän "+ Aikaviite"-painikkeella.
+Päivämäärä on pakollinen tieto. Voit lisätä useamman päivämäärän "+ Aikaviite"-painikkeella. Useampaa samantyyppistä päivämäärää, esim. päivitys ei saa sisällyttää metatietoon.
 
 Päivämäärän lisäksi voit määritellä ajallisen kattavuuden. Se kertoo , miltä ajanjaksolta palvelun tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden "+ Ajallinen kattavuus"-painikkeella.
 
@@ -178,9 +179,9 @@ Päivämäärän lisäksi voit määritellä ajallisen kattavuuden. Se kertoo , 
 
 Sääntöjenmukaisuus kertoo, onko palvelu INSPIRE-vaatimusten mukainen. Elementtiryhmä muodostuu neljästa elementistä: otsikosta, päivämäärästä, selitteestä ja sääntöjenmukaisuuden asteesta. 
 
-Otsikko on sen Euroopan komission asetuksen, jossa määritellään INSPIRE-vaatimukset kyseiselle palvelutyypille, nimi. Päivämäärä on asetuksen julkaisupäivämäärä. Otsikko ja päivämäärä ovat metatietopohjissa valmiina ja niitä ei tarvitse muuttaa.
+Otsikko on sen Euroopan komission asetuksen, jossa määritellään INSPIRE-vaatimukset kyseiselle palvelutyypille, nimi. Päivämäärä on asetuksen julkaisupäivämäärä. Otsikko ja päivämäärä ovat metatietopohjissa valmiina ja niitä ei tarvitse muuttaa. 
 
-Sääntöjenmukaisuuden aste kertoo, onko palvelu vaatimusten mukainen, jos sääntöjenmukaisuutta on arvioitu. Valitse sopiva vaihtoehto. Lisäksi selitekenttään tulisi kirjoittaa tekstimuotoinen kuvaus esim. "Palvelu ei ole INSPIREn vaatimusten mukainen".
+Sääntöjenmukaisuuden aste kertoo, onko palvelu vaatimusten mukainen, jos sääntöjenmukaisuutta on arvioitu. Valitse sopiva vaihtoehto. Lisäksi selitekenttään tulisi kirjoittaa tekstimuotoinen kuvaus esim. "Palvelu ei ole INSPIREn vaatimusten mukainen". Paikkatietopalvelut -pohjan osalta vaadittavat sääntöjenmukaisuustiedot löytyvät INSPRIE-SDS -välilehdeltä, eikä ko. valintaa tarvitse tehdä.
 
 Sääntöjenmukaisuus on pakollinen tieto.
 
@@ -196,7 +197,7 @@ Klikkaa tekstikenttää ja valitse sopiva vaihtoehto.
 ####  Käyttörajoitteet
 Käyttörajoitteet kertovat, onko palvelun käyttöä rajoitettu esimerkiksi lisenssiehdoilla tai muilla sopimuksilla.
 
-Klikkaa tekstikenttää ja valitse sopiva vaihtoehto.
+Klikkaa tekstikenttää ja valitse sopiva vaihtoehto. Avointen palveluiden osalta suosittelemme käyttämään CC BY 4.0 ja CC0 1.0 -lisenssejä.
 
 Jos et löydä sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-sihteeristöön metatieto@maanmittauslaitos.fi. Voimme lisätä tarvitsemasi lisenssin tai käyttöehdot vaihtoehtoihin, jos ne ovat julkisesti saatavilla verkkosivuilla. 
 
@@ -210,19 +211,13 @@ Rajoitteet on kirjattu uudella tavalla keväästä 2020 lähtien. Jos metatietod
 
 Vastuuorganisaatio on palvelun luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
 
-Kerro organisaation nimi, sähköpostiosoite ja rooli.
+Kerro organisaation nimi, sähköpostiosoite ja rooli. "Omistaja" rooli on valmiiksi ehdolla
 
-Sähköpostiosoitteen olisi hyvä olla organisaation yleinen sähköpostiosoite, ei henkilökohtainen osoite. Tällöin sähköpostiosoite toimii edelleen, vaikka organisaatiossa tapahtuisi henkiövaihdoksia.
-
-Vähintään yhden vastuuorganisaation rooli on oltava "haltija".
+Sähköpostiosoitteen olisi hyvä olla organisaation yleinen sähköpostiosoite, ei henkilökohtainen osoite. Tällöin sähköpostiosoite toimii edelleen, vaikka organisaatiossa tapahtuisi henkilövaihdoksia.
 
 Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation.
 
 ***
-
-### Metatiedon metatiedot
-
-Metatiedon metatiedot ovat metatietodokumentista kertovia tietoja, joita ovat metatiedon yhteystahon tiedot, metatiedon päivämäärä ja metatiedon kieli. Metatiedon metatiedot ovat pakollisia tietoja.
 
 #### Metatiedon yhteystaho
 
@@ -230,9 +225,11 @@ Metatiedon yhteystaho on palvelun metatiedoista vastaavan organisaatio.
 
 Kerro organisaation nimi, sähköpostiosoite ja rooli.
 
-Sähköpostiosoitteen olisi hyvä olla organisaation yleinen sähköpostiosoite, ei henkilökohtainen osoite. Tällöin sähköpostiosoite toimii edelleen, vaikka organisaatiossa tapahtuisi henkiövaihdoksia.
+Sähköpostiosoitteen olisi hyvä olla organisaation yleinen sähköpostiosoite, ei henkilökohtainen osoite. Tällöin sähköpostiosoite toimii edelleen, vaikka organisaatiossa tapahtuisi henkilövaihdoksia.
 
 Metatiedon yhteystahon rooli on oltava "yhteystaho". Metatietopohjiin tämä on tallennettu automaattisesti.
+
+Metatiedon yhteystaho on pakollinen tieto.
 
 #### Metatiedon päivämäärä
 Metatiedon päivämäärä on päivämäärä, jolloin metatietoja on viimeksi päivitetty.
@@ -242,9 +239,11 @@ Paikkatietohakemisto päivittää päivämäärän automaattisesti, kun tallenna
 #### Metatiedon kieli
 Metatiedon kieli on kieli, jolla metatietodokumentti on laadittu.
 
-Jos laadit metatiedot suomeksi, arvo on "fin". Metatietopohjissa kieli on oletusarvoisesti suomi lukuunottamatta ruotsinkielistä metatietopohjaa, jossa kieli on oletusarvoisesti ruotsi ("swe").
+Jos laadit metatiedot suomeksi, arvo on "fin". Metatietopohjissa kieli on oletusarvoisesti suomi lukuun ottamatta ruotsinkielistä metatietopohjaa, jossa kieli on oletusarvoisesti ruotsi ("swe").
 
 Voit myös valita useamman kielen, jos haluat laatia metatiedot monikielisesti ( [katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia#metatiedot-usealla-kielellä) ). 
+
+Tieto on pakollinen.
 
 ***
 
