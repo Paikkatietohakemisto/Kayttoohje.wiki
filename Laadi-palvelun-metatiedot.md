@@ -137,13 +137,13 @@ Palveluille on valittava paikkatietopalvelun luokka "INSPIRE Service taxonomy"-a
 Tämä asiasanasto on pakollinen. 
 
 #### GEMET - INSPIRE themes, version 1.0
-Palvelun tarjoamien aineistojen [INSPIRE-teemoja] (https://inspire.ec.europa.eu/theme) kuvaava asiasana.
+Palvelun tarjoamien aineistojen [INSPIRE-teemoja](https://inspire.ec.europa.eu/theme) kuvaava asiasana.
 
 #### Paikkatietohakemiston asiasanasto
 
-Valitse avoindata.fi, jos palvelu ja sieltä tarjolla oleva aineisto (kaikki tai osa) on avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä. Suosittelemme tällöin käyttämään aineistoille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
+Valitse avoindata.fi, jos palvelu ja sieltä tarjolla olevista aineistoista vähintään yksi on avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä. Suosittelemme tällöin käyttämään aineistoille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
 
-Valitse Ei-Inspire, jos paikkatietopalvelu ei tarjoa tai hyödynnä INSPIRE-teemoihin kuuluvia aineistoja ja siten ei kuulu INSPIRE-direktiivin piiriin.  Tällöin palvelujen metatietoja ei päädy Euroopan Komission INSPIRE-seurantaan.
+Valitse "Ei-Inspire", jos paikkatietopalvelu ei tarjoa tai hyödynnä INSPIRE-teemoihin kuuluvia aineistoja ja siten ei kuulu INSPIRE-direktiivin piiriin.  Tällöin palvelujen metatietoja ei päädy Euroopan Komission INSPIRE-seurantaan.
 
 Voit vapaasti käyttää myös muita [Paikkatietohakemiston asiasanaston](https://www.paikkatietohakemisto.fi/asiasanasto/) avainsanoja.
 
@@ -167,7 +167,7 @@ Voit määritellä maantieteellisen kattavuuden usealla tavalla:
 
 Aikaviite on päivämäärä, joka voi olla palvelun julkaisupäivä, viimeisin päivitysajankohta tai luontiajankohta.
 
-Valitse päivämäärälle pudotusvalikosta tyyppi (julkaisu / päivitys / luonti). Merkitse päivämäärä viereiseen kenttään tai valitse se kalenterista, joka aukeaa klikkaamalla kentän oikeassa reunassa olevaa nuolta. Jos haluat lisätä useamman päivämäärän, klikkaa "(plus) Aikaviite". Päo
+Valitse päivämäärälle pudotusvalikosta tyyppi (julkaisu / päivitys / luonti). Merkitse päivämäärä viereiseen kenttään tai valitse se kalenterista, joka aukeaa klikkaamalla kentän oikeassa reunassa olevaa nuolta. Jos haluat lisätä useamman päivämäärän, klikkaa "(plus) Aikaviite". 
 
 Päivämäärä on pakollinen tieto. Voit lisätä useamman päivämäärän "+ Aikaviite"-painikkeella. Useampaa samantyyppistä päivämäärää, esim. päivitys ei saa sisällyttää metatietoon.
 
