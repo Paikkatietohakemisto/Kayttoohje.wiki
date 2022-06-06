@@ -61,7 +61,7 @@ Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suositukse
 
 #### Nimi
 
-Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi "Helsingin ajantasa-asemakaava". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja.
+Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi "Maastotietokanta". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja.
 
 Nimi on pakollinen tieto.
 
