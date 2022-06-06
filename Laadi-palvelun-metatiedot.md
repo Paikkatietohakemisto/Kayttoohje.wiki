@@ -22,7 +22,7 @@
 Klikkaa Paikkatietohakemiston etusivun ylälaidassa Metatiedon laatijalle -valikosta Uusi metatieto.
 
 Valitse parhaiten palveluusi sopiva metatietopohja vasemmassa laidassa olevan Palvelu-symbolin alta:
-* INSPIRE-katselupalvelu: Valitse "INSPIRE - metatiedot WMS-palvelulle".
+* INSPIRE-katselupalvelu: Valitse "WMS-palvelun metatiedot (mallipohja)".
 * INSPIRE-latauspalvelu: Valitse "INSPIRE - metatiedot WFS-palvelulle" tai "INSPIRE - metatiedot Atom-syötteelle".
 * Muu paikkatietopalvelu: Valitse "Paikkatietopalvelun metatiedot". 
 > INSPIRE-paikkatietopalvelu täyttää seuraavat ehdot:
@@ -61,21 +61,19 @@ Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suositukse
 
 ### Yksilöiminen
 
-#### Tiedostotunniste
-
-Paikkatietohakemisto luo uudelle metatietodokumentille automaattisesti tiedostotunnisteen, joka koostuu numeroista ja kirjaimista.
-
 #### Nimi
 
-Kirjoita tähän paikkatietopalvelun nimi. Se voi olla esimerkiksi "Helsingin kaupungin WMS-palvelu". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja.
+Kirjoita tähän palvelun nimi. Se voi olla esimerkiksi "Turun WMS-palvelu" tai "Karttapaikka". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja.
 
 Nimi on pakollinen tieto.
 
+Huom! Jos käytät mallipohjaa, korvaa mallipohjan nimi palvelun nimellä.
+
 #### Tiivistelmä 
 
-Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä palvelun sisällöstä. Kuvaa myös palvelun erotuskyky eli sijainnillinen yksityiskohtaisuus, jos erotuskykyä on rajoitettu.
+Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä palvelun sisällöstä. Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä.
 
-Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä.
+Tiivistelmässä olisi hyvä kuvata seuraavat tiedot:
 
 Tiivistelmä on pakollinen tieto.
 
