@@ -1,3 +1,5 @@
+**Ohjetta päivitetään parhaillaan, joten se ei ole täysin ajan tasalla. Pahoittelemme tästä aiheutuvaa haittaa. Päivitys valmistuu viimeistään 10.6.2022.**
+
 ## Sisällysluettelo
 
 1. [Luo uusi metatietodokumentti](#luo-uusi-metatietodokumentti)
@@ -25,7 +27,7 @@
 1. Valitse Mallipohja-sarakkeesta (toinen vasemmalta) palvelun tyypin mukaisesti:
    * "Katselupalvelun metatiedot (mallipohja)": Katselupalvelu on esimerkiksi WMS- tai WMTS-palvelu.
    * "Latauspalvelun metatiedot (mallipohja)": Latauspalvelu on esimerkiksi WFS-palvelu, Atom-syöte tai OGC API Features -palvelu.
-   * "Paikkatietopalvelun metatiedot (mallipohja)": Paikkatietopalvelu on julkinen ja yleishyödyllinen palvelu, joka sisältää INSPIRE-aineistoja. Paikkatietopalvelu ei ole rajapintpalvelu, vaan esimerkiksi karttapalvelu.
+   * "Paikkatietopalvelun metatiedot (mallipohja)": Paikkatietopalvelu on julkinen ja yleishyödyllinen palvelu, joka sisältää INSPIRE-aineistoja. Paikkatietopalvelu ei ole INSPIRE-direktiivin mukainen katselu-, lataus-, haku- tai muunnospalvelu, vaan se voi olla esimerkiksi karttapalvelu tai REST API -palvelu.
 1. Valitse Organisaatio-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
 1. Klikkaa "Uusi metatietodokumentti" ja pääset laatimaan metatietoja.
 
