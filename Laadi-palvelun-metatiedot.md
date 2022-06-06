@@ -19,16 +19,15 @@
 
 ## Luo uusi metatietodokumentti
 
-Klikkaa Paikkatietohakemiston etusivun ylälaidassa Metatiedon laatijalle -valikosta Uusi metatieto.
-
-Valitse parhaiten palveluusi sopiva metatietopohja vasemmassa laidassa olevan Palvelu-symbolin alta:
-* INSPIRE-katselupalvelu: Valitse "WMS-palvelun metatiedot (mallipohja)".
-* INSPIRE-latauspalvelu: Valitse "INSPIRE - metatiedot WFS-palvelulle" tai "INSPIRE - metatiedot Atom-syötteelle".
-* Muu paikkatietopalvelu: Valitse "Paikkatietopalvelun metatiedot". 
-> INSPIRE-paikkatietopalvelu täyttää seuraavat ehdot:
-> * Julkinen ja yleishyödyllinen palvelu
-> * Sisältää INSPIRE-aineistoja
-> * Ei ole INSPIRE-rajapintapalvelu, vaan esimerkiksi karttapalvelu
+1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä metatieto@maanmittauslaitos.fi.
+1. Valitse ylälaidan navigaatiossa: Metatiedon laatijalle >> Uusi metatieto.
+1. Valitse Luo uusi -sarakkeesta (ensimmäinen vasemmalta) "Palvelu".
+1. Valitse Mallipohja-sarakkeesta (toinen vasemmalta) palvelun tyypin mukaisesti:
+   * "Katselupalvelun metatiedot (mallipohja)": Katselupalvelu on esimerkiksi WMS- tai WMTS-palvelu.
+   * "Latauspalvelun metatiedot (mallipohja)": Latauspalvelu on esimerkiksi WFS-palvelu, Atom-syöte tai OGC API Features -palvelu.
+   * "Paikkatietopalvelun metatiedot (mallipohja)": Paikkatietopalvelu on julkinen ja yleishyödyllinen palvelu, joka sisältää INSPIRE-aineistoja. Paikkatietopalvelu ei ole rajapintpalvelu, vaan esimerkiksi karttapalvelu.
+1. Valitse Organisaatio-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
+1. Klikkaa "Uusi metatietodokumentti" ja pääset laatimaan metatietoja.
 
 Jos haluat laatia palvelun metatiedot ruotsiksi, valitse "INSPIRE - metadata för geodatatjänster".
 
@@ -38,14 +37,17 @@ Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). L
 
 ## Muokkaa olemassaolevaa metatietodokumenttia
 
-Klikkaa Paikkatietohakemiston etusivun ylälaidassa Metatiedon laatijalle -valikosta Muokkaa metatietoja.
+1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä metatieto@maanmittauslaitos.fi.
+1. Valitse ylälaidan navigaatiossa: Metatiedon laatijalle >> Muokkaa metatietoja.
+1. Valitse listalta metatietodokumentti, jonka tietoja haluat päivittää. Käytä apuna hakutoimintoja, jotka on kuvattu alla.
+1. Klikkaa valitsemasi dokumentin nimen oikealla puolella olevaa kynäkuvaketta ja pääset muokkaamaan metatietoja.
 
-Valitse listalta metatietodokumentti, jota haluat muokata. Löydät sen käyttämällä hakutyökaluja:
-* Vain itse tallentamasi metatietodokumentit: Klikkaa "Vain käyttäjän omat metatiedot" vieressä olevaa valintaruutua ja paina suurennuslasia.
-* Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia.
-* Haku hakuehdoilla: Valitse vasemmasta sarakkeesta sopivat hakuehdot.
+[Täytä metatiedot](#täytä-metatiedot) alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
 
-Klikkaa dokumentin nimen oikealla puolella olevaa kynäkuvaketta ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
+**Hakutoiminnot:**
+* Vain käyttäjän omat metatiedot: Klikkaa "Vain käyttäjän omat metatiedot" vieressä oleva valintaruutu valituksi ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
+* Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia. Listalla näkyvät vain hakuehdon mukaiset metatiedot.
+* Haku hakuehdoilla: Valitse sivun vasemman laidassa olevista hakukentistä sopivat hakuehdot. Lista suodattuu automaattisesti valintojesi mukaan. 
 
 ***
 
