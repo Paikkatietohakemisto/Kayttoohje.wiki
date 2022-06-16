@@ -34,9 +34,8 @@ YouTube-opastusvideot metatietojen laatimiseen:
 ### Paikkatietohakemiston ylläpito
 
 INSPIRE-sihteeristö
-Paikkatietokeskus
 Maanmittauslaitos
-inspire@maanmittauslaitos.fi 
+metatieto@maanmittauslaitos.fi 
 Twitter: [www.twitter.com/geoportal_fi](www.twitter.com/geoportal_fi) 
 
 Ota yhteyttä. Vastaamme kahden arkipäivän kuluessa.
