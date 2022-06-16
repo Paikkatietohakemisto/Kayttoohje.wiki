@@ -12,3 +12,5 @@
 1. [Tulkitse palvelujen validoinnin tulokset](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Palvelujen-validoinnin-tulokset)
 
 [Paikkatietohakemistoon](http://www.paikkatietohakemisto.fi)
+
+[Testisivu](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Testaan-uuden-luomista)
