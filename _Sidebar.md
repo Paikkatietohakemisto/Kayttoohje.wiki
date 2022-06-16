@@ -12,5 +12,3 @@
 1. [Lisää toiminnallisuuksia](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia)
 
 [Paikkatietohakemistoon](http://www.paikkatietohakemisto.fi)
-
-[Testisivu](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Testaan-uuden-luomista)
