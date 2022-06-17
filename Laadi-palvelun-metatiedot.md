@@ -75,7 +75,9 @@ Huom! Jos käytät mallipohjaa, korvaa mallipohjan nimi palvelun nimellä.
 
 Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä palvelun sisällöstä. Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä.
 
-Tiivistelmässä olisi hyvä kuvata seuraavat tiedot:
+Esimerkkipohja tiivistelmälle:
+"[PALVELUN NIMI] on WMS-rajapintapalvelu, jonka kautta on saatavilla seuraavat karttatasot (suluissa tekninen nimi): [KARTTATASO 1 (TEKNINEN NIMI), ....]. Palvelu perustuu [MITÄ TIETOJA] sisältävään [AINEISTON NIMI] -aineistoon, [... LISÄÄ AINEISTOJA ...]. Aineistoja hallinnoi [VIRANOMAISEN NIMI]. 
+Palvelun käyttö [ON / EI OLE] maksutonta [JA VAATII / EIKÄ VAADI] autentikointia eli tunnistautumista käyttäjätunnuksen ja salasanan avulla."
 
 Tiivistelmä on pakollinen tieto.
 
