@@ -191,7 +191,6 @@ Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaite
 Voit määritellä maantieteellisen kattavuuden usealla tavalla:
 * Kirjoita koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
 * Klikkaa "Piirrä kattavuus" ja piirrä kartalle minimisuorakaide maantieteellistä kattavuutta vastaavaan kohtaan.
-* Valitse avainsanaksi hallinnollisen yksikön (esimerkiksi kunnan tai maakunnan) nimi, jolloin minimisuorakaide määritellään automaattisesti sen perusteella.
 
 Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen.
 
