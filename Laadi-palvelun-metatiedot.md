@@ -145,19 +145,57 @@ Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedo
 
 ### Avainsanat
 
+Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla "Hae avainsanoja" ja valitse pudotusvalikosta sopiva vaihtoehto.
+
+Pakolliset ja suositellut avainsanat asiasanastoittain:
+
 #### Paikkatietopalvelut
 
-Valitse selkokielinen avainsana palvelulle, esimerkiksi WMS-palvelulle "Karttakuvapalvelu", Atom-syötteelle "Tietotuotepalvelu", WFS-palvelulle "Tietokohdepalvelu" ja karttapalvelulle "Käyttöliittymäpalvelut". Vaihtoehdot ["Paikkatietopalvelujen luokittelu"-asiasanastosta](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). Valitse kieli: suomi(fi)
+Valitse sopiva avainsana. Suosittelemme käyttämään seuraavia avainsanoja:
+* Katselupalvelu: "Karttakuvapalvelu"
+* Latauspalvelu >> WFS: "Tietokohdepalvelu"
+* Latauspalvelu >> ATOM-syöte: "Tietotuotepalvelu"
+* Paikkatietopalvelu >> Karttapalvelu: "Käyttöliittymäpalvelut"
+
+Yllä mainitut avainsanat on oletusarvoisesti valittuna mallipohjissa. Kaikki vaihtoehdot ovat luettavissa [komission sivuilla](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). Suomenkielisen listan saat näkyviin valitsemalla oikeasta yläkulmassa "suomi (fi)".
+
+Tämä avainsana on pakollinen. 
 
 #### INSPIRE Service taxonomy
-Palveluille on valittava paikkatietopalvelun luokka "INSPIRE Service taxonomy"-asiasanastosta. Esimerkiksi WMS-palvelulle luokka on "infoMapAccessService", Atom-syötteelle "infoProductAccessService" ja WFS-palvelulle "infoFeatureAccessService" ja karttapalvelulle "humanIntaractionService". Vaihtoehdot ["Paikkatietopalvelujen luokittelu"-asiasanaston](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory) URL:ien päässä, esimerkiksi https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory/humanInteractionService
 
-Tämä asiasanasto on pakollinen. 
+Valitse sopiva avainsana. Suosittelemme käyttämään seuraavia avainsanoja:
+* Katselupalvelu: "infoMapAccessService"
+* Latauspalvelu >> WFS: "infoFeatureAccessService"
+* Latauspalvelu >> ATOM-syöte: "infoProductAccessService"
+* Paikkatietopalvelu >> Karttapalvelu: "humanInteractionService"
+
+Avainsanan on oltava vastaava kuin Paikkatietopalvelu-avainsana (ks. edellinen kohta). Vastaavan "INSPIRE Service Taxonomy"-avainsanan saat klikkaamalla kyseistä Paikkatietopalvelu-avainsanaa komission sivuilla. "INSPIRE Service Taxonomy" on aukenevan verkkosivun URL-osoitteen viimeinen sana. 
+
+Esimerkki:
+* Kuvattava palvelu: katselupalvelu
+* Paikkatietopalvelu-avainsana: Karttakuvapalvelu
+* Linkki komission sivulla: https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory/infoMapAccessService
+* INSPIRE Service Taxonomy -avainsana: infoMapAccessService
+
+Tämä avainsana on pakollinen. 
 
 #### GEMET - INSPIRE themes, version 1.0
-Palvelun tarjoamien aineistojen [INSPIRE-teemoja](https://inspire.ec.europa.eu/theme) kuvaava asiasana.
+
+Valitse palvelua parhaiten kuvaava INSPIRE-teema (esimerkiksi Maankäyttö). INSPIRE-teemat on kuvattu [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). 
+
+Suosittelemme valitsemaan ainoastaan yhden teeman, joka on vastaava kuin palvelussa tarjolla olevien aineistojen teema Kansallisessa aineistoluettelossa. Tämä helpottaa huomattavasti INSPIRE-seurantaa ja -raportointia, kun aineisto näkyy teemajaotelluissa listauksissa vain kerran. 
+
+#### Alueellinen laajuus 
+
+Valitse _kansallinen_ tai _alueellinen_. Kansallinen aineisto kattaa koko Suomen alueen. Alueellinen aineisto kattaa pienemmän alueen, kuten kunnan tai maakunnan alueen. Voit halutessasi valita myös muita avainsanoja tästä asiasanastosta.  
 
 #### Paikkatietohakemiston asiasanasto
+
+VValitse avoindata.fi, jos palvelu ja sieltä tarjolla olevista aineistoista vähintään yksi on avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä. Suosittelemme tällöin käyttämään avoimille palveluille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
+
+Valitse _Ei-Inspire_, jos aineisto ei kuulu INSPIRE-direktiivin piiriin.
+
+Voit vapaasti käyttää myös muita [Paikkatietohakemiston asiasanaston](https://www.paikkatietohakemisto.fi/asiasanasto/) avainsanoja.
 
 Valitse avoindata.fi, jos palvelu ja sieltä tarjolla olevista aineistoista vähintään yksi on avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä. Suosittelemme tällöin käyttämään aineistoille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
 
@@ -167,7 +205,7 @@ Voit vapaasti käyttää myös muita [Paikkatietohakemiston asiasanaston](https:
 
 #### Hallinnolliset yksiköt
 
-Valitse Suomi, maakunnan nimi (esimerkiksi Etelä-Pohjanmaa) tai kunnan nimi (esimerkiksi Joensuu).
+Valitse "Suomi", maakunnan nimi (esimerkiksi Etelä-Pohjanmaa) tai kunnan nimi (esimerkiksi Joensuu).
 
 ***
 
