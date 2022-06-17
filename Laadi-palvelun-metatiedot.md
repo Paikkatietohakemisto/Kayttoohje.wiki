@@ -95,7 +95,7 @@ Resurssin osoite on linkki palveluun. Kirjoita linkki tekstikenttään.
 Valitse Suositellut arvot -listalta palvelua kuvaava arvo:
 * Katselupalvelu: WMS-palvelu tai WMTS-palvelu
 * Latauspalvelu: WFS-palvelu tai INSPIRE-ATOM (Huom! Älä valitse "Atom-syöte"-arvoa.)
-* Paikkatietopalvelu: **Jätä arvo tyhjäksi.**
+* Paikkatietopalvelu: *Jätä arvo tyhjäksi.*
 
 Voit lisätä myös muita linkkejä "+ Resurssin osoite"-painikkeella. Jos palvelusta on esimerkiksi saatavilla lisätietoa organisaation verkkosivuilla, voit lisätä linkin tälle sivulle. Valitse sille suositelluksi arvoksi URL-osoite.
 
@@ -132,16 +132,12 @@ Paikkatietopalvelun tyyppi on pakollinen tieto.
 
 Liitännäisresurssi on linkki kuvailtavan palvelun kautta saatavilla olevan aineisto(je)n metatietoihin. 
 
-Helpoimmin liitännäisresurssin lisääminen onnistuu käyttäliittymän oikeasta laidasta valitsemalla alla olevan kuvan mukaisesta valikosta "Aineisto".
+Helpoimmin liitännäisresurssin lisääminen onnistuu käyttäliittymän oikeasta laidasta: 
 
-
-
-
-1. Klikkaa "+ Liitännäisresurssi".
-2. Sivun oikeaan reunaan ilmestyy Aineistot -luettelo. Klikkaa luettelon yläpuolella olevaa "+ Lisää" -painiketta.
-3. Linkki aineiston metatietoihin -ikkuna aukeaa. Etsi haluamasi aineiston metatieto hakutoiminnolla, klikkaa aineiston nimeä luettelosta ja paina alareunasta Aineisto muodostaaksesi linkin. _(Jos haluat päivittää myös kyseisen aineiston metatietoon linkin tähän palveluun, valitse "Lisää linkki aineistoon" ennen kuin painat alareunan Aineisto -painiketta. Tämä ei ole pakollista.)_
-
-Voit lisätä linkin yhden tai useamman aineiston metatietoihin.
+1. Valitse Liittyvät resurssit -otsikon alta Lisää-valikosta "Aineisto".
+1. Valitse aukenevasta ikkunasta haluamasi aineisto klikkaamalla aineiston nimeä. Voit hakea aineistoja yläreunan hakutoiminnolla tai selata lista taulukon alareunan nuolinäppäimillä.
+1. Klikkaa ikkunan alareunasta valituksi kohta "Lisää linkki aineistoon", jos haluat että aineiston metatietokuvaukseen lisätään linkki tämän palvelun metatietoihin. Tämä ei ole pakollista, mutta tieto on käyttäjälle helpommin saavutettavissa.
+1. Klikkaa "Aineisto". Nyt linkki aineiston metatietoihin näkyy käyttöliittymässä kohdassa "Liitännäisresurssi (operatesOn)" >> "Palveluun liittyvät tietoaineistot". 
 
 Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedot.
 
