@@ -252,16 +252,14 @@ Sääntöjenmukaisuudelle on määriteltävä neljä elementtiä: otsikko, päiv
 * Sääntöjenmukaisuusaste on tieto siitä, onko aineisto INSPIRE-vaatimustenmukainen vai ei.
 
 **Otsikko** ja **päivämäärä** ovat aina samat kuin "Aineiston metatiedot (mallipohja)" -mallipohjassa. **Älä muuta niiden arvoja.** Jos kuitenkin tiedot puuttuvat, voit kopioida ne tästä:
-* Otsikko: _KOMISSION ASETUS (EU) N:o 1089/2010, annettu 23 päivänä marraskuuta 2010, Euroopan parlamentin ja neuvoston direktiivin 2007/2/EY täytäntöönpanosta paikkatietoaineistojen ja -palvelujen yhteentoimivuuden osalta_
-* Päivämäärä: _2010-12-08_
-
-Jos laadit metatietoja ruotsiksi ja/tai englanniksi, kopioi otsikko tästä:
-* Ruotsiksi: _KOMMISSIONENS FÖRORDNING (EU) nr 1089/2010 av den 23 november 2010 om genomförande av Europaparlamentets och rådets direktiv 2007/2/EG vad gäller interoperabilitet för rumsliga datamängder och datatjänster_
-* Englanniksi: _COMMISSION REGULATION (EU) No 1089/2010 of 23 November 2010 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services_
+* Otsikko: KOMISSION ASETUS (EU) N:o 1089/2010, annettu 23 päivänä marraskuuta 2010, Euroopan parlamentin ja neuvoston direktiivin 2007/2/EY täytäntöönpanosta paikkatietoaineistojen ja -palvelujen yhteentoimivuuden osalta
+* Ruotsiksi: KOMMISSIONENS FÖRORDNING (EU) nr 1089/2010 av den 23 november 2010 om genomförande av Europaparlamentets och rådets direktiv 2007/2/EG vad gäller interoperabilitet för rumsliga datamängder och datatjänster
+* Englanniksi: COMMISSION REGULATION (EU) No 1089/2010 of 23 November 2010 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services
+* Päivämäärä: 2010-11-23
 
 **Selitys** voi olla esimerkiksi:
-* _Aineisto ei ole sääntöjenmukainen._ (Tämä on mallipohjassa oletusarvoisesti.)
-* _Aineisto on INSPIRE-tietotuotemäärittelyn mukainen._
+* Aineisto ei ole sääntöjenmukainen. (Tämä on mallipohjassa oletusarvoisesti.)
+* Aineisto on INSPIRE-tietotuotemäärittelyn mukainen.
 
 **Sääntöjenmukaisuusasteen** tulisi olla joko _sääntöjenmukainen_ tai _ei sääntöjenmukainen_.
 
