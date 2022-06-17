@@ -73,9 +73,11 @@ Tiivistelmä on pakollinen tieto.
 
 #### Resurssin tyyppi
 
-Valitse joko tietoaineisto tai tietoaineistosarja. Oletusarvoisesti valittuna on tietoaineisto.
+Valitse joko tietoaineisto tai tietoaineistosarja. Aineistojen mallipohjissa on oletusarvoisesti valittuna tietoaineisto.
 
-Voit valita myös tietoaineistosarjan, jos tietoaineisto on osa laajempaa kokonaisuutta, jossa kaikilla aineistoilla on lähes samat metatiedot. Tietoaineistosarja voi koostua esimerkiksi tietoaineistoista, joiden ainoa ero metatiedoissa on julkaisuvuosi. Tällainen tietoaineistosarja on esimerkiksi Ruokaviraston Peltolohkorekisteri, jossa vastaavat tiedot julkaistaan vuosittain uutena aineistona.
+Voit valita myös tietoaineistosarjana, jos tietoaineisto on osa laajempaa kokonaisuutta, jossa kaikilla aineistoilla on lähes samat metatiedot. 
+
+**Huom!** Tietoaineistosarjan tiedot kuvataan yhdellä metatietokuvauksella, jolla on yksi yksilöivä tunniste. Tietoaineistosarjan eri tietoaineistoille ei laadita omia metatietokuvauksia. Muistathan kirjata tiivistelmään kaikki aineistot, jotka kuuluvat tietoaineistosarjaan.
 
 Resurssin tyyppi on pakollinen tieto.
 
@@ -156,7 +158,9 @@ Pakolliset ja suositellut avainsanat asiasanastoittain:
 
 #### GEMET - INSPIRE themes, version 1.0
 
-Valitse aineistoa kuvaava INSPIRE-teema (esimerkiksi Maankäyttö). INSPIRE-teemat on kuvattu [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo).   
+Valitse aineistoa parhaiten kuvaava INSPIRE-teema (esimerkiksi Maankäyttö). INSPIRE-teemat on kuvattu [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo).
+
+Suosittelemme valitsemaan ainoastaan yhden teeman, joka on vastaava kuin aineiston teema Kansallisessa aineistoluettelossa. Tämä helpottaa huomattavasti INSPIRE-seurantaa ja -raportointia, kun aineisto näkyy teemajaotelluissa listauksissa vain kerran.   
 
 #### Alueellinen laajuus 
 
@@ -164,11 +168,11 @@ Valitse _kansallinen_ tai _alueellinen_. Kansallinen aineisto kattaa koko Suomen
 
 #### Hallinnolliset yksiköt
 
-Valitse _Suomi_, _maakunnan nimi_ (esimerkiksi Etelä-Pohjanmaa) tai _kunnan nimi_ (esimerkiksi Joensuu).
+Valitse "Suomi", maakunnan nimi (esimerkiksi Etelä-Pohjanmaa) tai kunnan nimi (esimerkiksi Joensuu).
 
 #### Paikkatietohakemiston asiasanasto
 
-Valitse _avoindata.fi_, jos aineisto on avoimesti saatavilla. Suosittelemme tällöin käyttämään aineistoille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
+Valitse _avoindata.fi_, jos aineisto on avoimesti saatavilla. Suosittelemme tällöin käyttämään avoimille aineistoille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
 
 Valitse _Ei-Inspire_, jos aineisto ei kuulu INSPIRE-direktiivin piiriin.
 
