@@ -75,7 +75,8 @@ Huom! Jos käytät mallipohjaa, korvaa mallipohjan nimi palvelun nimellä.
 
 Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä palvelun sisällöstä. Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä.
 
-Esimerkkipohja tiivistelmälle:
+Esimerkkipohja tiivistelmälle (korvaa []-sulkeissa olevat tiedot):
+
 "[PALVELUN NIMI] on WMS-rajapintapalvelu, jonka kautta on saatavilla seuraavat karttatasot (suluissa tekninen nimi): [KARTTATASO 1 (TEKNINEN NIMI), ....]. Palvelu perustuu [MITÄ TIETOJA] sisältävään [AINEISTON NIMI] -aineistoon, [... LISÄÄ AINEISTOJA ...]. Aineistoja hallinnoi [VIRANOMAISEN NIMI]. 
 Palvelun käyttö [ON / EI OLE] maksutonta [JA VAATII / EIKÄ VAADI] autentikointia eli tunnistautumista käyttäjätunnuksen ja salasanan avulla."
 
@@ -83,7 +84,7 @@ Tiivistelmä on pakollinen tieto.
 
 #### Resurssin tyyppi
 
-Valitse valikosta "palvelu". Palvelujen metatietopohjissa "palvelu" on valittuna automaattisesti.
+Valitse "palvelu". Palvelujen mallipohjissa tämä on oletusarvoisesti valittuna.
 
 Resurssin tyyppi on pakollinen tieto.
 
@@ -91,16 +92,24 @@ Resurssin tyyppi on pakollinen tieto.
 
 Resurssin osoite on linkki palveluun. Kirjoita linkki tekstikenttään.
 
-Jos laadit metatietoja ATOM-syötteelle, valitse Suositellut arvot -valikosta "INSPIRE-ATOM". Muiden palveluiden kohdalla voit jättää tämän tyhjäksi.
-Paikkatietopalvelujen osalta jätä valitsematta Suositellut arvot.
+Valitse Suositellut arvot -listalta palvelua kuvaava arvo:
+* Katselupalvelu: WMS-palvelu tai WMTS-palvelu
+* Latauspalvelu: WFS-palvelu tai INSPIRE-ATOM (Huom! Älä valitse "Atom-syöte"-arvoa.)
+* Paikkatietopalvelu: **Jätä arvo tyhjäksi.**
 
-Resurssin osoite on pakollinen tieto. Voit lisätä useamman linkin "+ Resurssin osoite"-painikkeella.
+Voit lisätä myös muita linkkejä "+ Resurssin osoite"-painikkeella. Jos palvelusta on esimerkiksi saatavilla lisätietoa organisaation verkkosivuilla, voit lisätä linkin tälle sivulle. Valitse sille suositelluksi arvoksi URL-osoite.
+
+Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
+
+Jos "Suositellut arvot"-listalta ei löydy sopivaa vaihtoehtoa, voit jättää valinnan tyhjäksi. Voit myös ottaa meihin yhteyttä metatieto@maanmittauslaitos.fi, niin lisäämme uuden vaihtoehdon listalle.
+
+Resurssin osoite on pakollinen tieto.
 
 #### Vertausjärjestelmä
-Vertausjärjestelmä määrittelee, missä koordinaattijärjestelmissä palvelu tarjoaa aineistoja. Koordinaattijärjestelmä ei ole  pakollinen tieto palvelulle. Voit lisätä aineistolle yhden tai useita koordinaattijärjestelmiä, jos tieto on mielestäsi oleellinen. Älä poista ko. elementtiä paikkatietopalveluiden osalta.
 
-Klikkaa "+ Koordinaattijärjestelmä".
-Valitse aukenevasta listasta koordinaattijärjestelmä.
+Valitse "Koordinaattijärjestelmä"-pudotusvalikosta tietoaineistossa käytetty koordinaattijärjestelmä. Se voi olla esimerkiksi "ETRS89-TM35FIN (E,N) (EPSG:3067)" ja "WGS84 (EPSG:4326)". 
+
+Koordinaattijärjestelmä on *pakollinen tieto paikkatietopalveluille*. Muille palveluille tieto ei ole pakollinen. Voit kuitenkin lisätä myös niille yhden tai useamman koordinaattijärjestelmän, jos tieto on mielestäsi oleellinen.
 
 ***
 
@@ -108,15 +117,26 @@ Valitse aukenevasta listasta koordinaattijärjestelmä.
 
 #### Paikkatietopalvelun tyyppi
 
-Valitse palvelun tyyppi Suositellut arvot -valikosta.  Paikkatietopalvelujen osalta tyyppi valittuna oikein automaattisesti (other/Muu palvelu).
+Valitse Palvelutyyppi-elementin "Suositellut arvot" listalta sopiva arvo:
+* Katselupalvelu: Katselupalvelu (INSPIRE) >> view
+* Latauspalvelu: Latauspalvelu (INSPIRE) >> download
+* Paikkatietopalvelu: Muu palvelu (INSPIRE) >> other
 
-Palvelutyyppi on pakollinen tieto.
+Mallipohjissa nämä ovat oletusarvoisesti oikein valittuina.
+
+Paikkatietopalvelun tyyppi on pakollinen tieto.
 
 ***
 
 ### Liitännäisresurssi
 
-Liitännäisresurssi on linkki kuvailtavan palvelun kautta saatavilla olevan aineisto(je)n metatietoihin.
+Liitännäisresurssi on linkki kuvailtavan palvelun kautta saatavilla olevan aineisto(je)n metatietoihin. 
+
+Helpoimmin liitännäisresurssin lisääminen onnistuu käyttäliittymän oikeasta laidasta valitsemalla alla olevan kuvan mukaisesta valikosta "Aineisto".
+
+
+
+
 1. Klikkaa "+ Liitännäisresurssi".
 2. Sivun oikeaan reunaan ilmestyy Aineistot -luettelo. Klikkaa luettelon yläpuolella olevaa "+ Lisää" -painiketta.
 3. Linkki aineiston metatietoihin -ikkuna aukeaa. Etsi haluamasi aineiston metatieto hakutoiminnolla, klikkaa aineiston nimeä luettelosta ja paina alareunasta Aineisto muodostaaksesi linkin. _(Jos haluat päivittää myös kyseisen aineiston metatietoon linkin tähän palveluun, valitse "Lisää linkki aineistoon" ennen kuin painat alareunan Aineisto -painiketta. Tämä ei ole pakollista.)_
