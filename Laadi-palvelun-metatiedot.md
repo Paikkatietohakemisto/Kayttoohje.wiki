@@ -238,7 +238,6 @@ Muista poistaa ajallinen kattavuus, jos et ole määritellyt päivämääriä. P
 ***
 
 ### Sääntöjenmukaisuus
-### Sääntöjenmukaisuus
 
 Sääntöjenmukaisuus kertoo, onko palvelu [INSPIRE-vaatimusten](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tietotuotteet) mukainen. 
 
@@ -251,40 +250,32 @@ Sääntöjenmukaisuudelle on määriteltävä neljä elementtiä: otsikko, päiv
 **Otsikko** ja **päivämäärä** ovat aina samat kuin "Aineiston metatiedot (mallipohja)" -mallipohjassa. **Älä muuta niiden arvoja.** Jos kuitenkin tiedot puuttuvat, voit kopioida ne tästä:
 
 **Katselupalvelu:**
-* Suomeksi: _KOMISSION ASETUS (EY) N:o 976/2009, annettu 19 päivänä lokakuuta 2009, Euroopan parlamentin ja neuvoston direktiivin 2007/2/EY täytäntöönpanosta verkkopalvelujen osalta_
-* Ruotsiksi:
-* Englanniksi: 
-* Päivämäärä: _2009-10-19_
+* Suomeksi: KOMISSION ASETUS (EY) N:o 976/2009, annettu 19 päivänä lokakuuta 2009, Euroopan parlamentin ja neuvoston direktiivin 2007/2/EY täytäntöönpanosta verkkopalvelujen osalta
+* Ruotsiksi: KOMMISSIONENS FÖRORDNING (EG) nr 976/2009 av den 19 oktober 2009 om genomförande av Europaparlamentets och rådets direktiv 2007/2/EG med avseende på nättjänster
+* Englanniksi: COMMISSION REGULATION (EC) No 976/2009 of 19 October 2009 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards the Network Services
+* Päivämäärä: 2009-10-19
 
 **Latauspalvelu:**
-* KOMISSION ASETUS (EY) N:o 1088/2010, annettu 23 päivänä marraskuuta 2010, asetuksen (EY) N:o 976/2009 muuttamisesta latauspalvelujen ja muunnospalvelujen osalta
-* Ruotsiksi:
-* Englanniksi: 
-* Päivämäärä: _2010-11-23_
+* Suomeksi: KOMISSION ASETUS (EY) N:o 1088/2010, annettu 23 päivänä marraskuuta 2010, asetuksen (EY) N:o 976/2009 muuttamisesta latauspalvelujen ja muunnospalvelujen osalta
+* Ruotsiksi: KOMMISSIONENS FÖRORDNING (EU) nr 1088/2010 av den 23 november 2010 om ändring av förordning (EG) nr 976/2009 vad gäller nedladdningstjänster och omvandlingstjänster
+* Englanniksi: COMMISSION REGULATION (EU) No 1088/2010 of 23 November 2010 amending Regulation (EC) No 976/2009 as regards download services and transformation services
+* Päivämäärä: 2010-11-23
 
 **Paikkatietopalvelu:**
-* KOMISSION ASETUS (EU) N:o 1312/2014, annettu 10 päivänä joulukuuta 2014, Euroopan parlamentin ja neuvoston direktiivin 2007/2/EY täytäntöönpanosta paikkatietoaineistojen ja -palvelujen yhteentoimivuuden osalta annetun asetuksen (EU) N:o 1089/2010 muuttamisesta
-* Ruotsiksi:
-* Englanniksi: 
-* Päivämäärä: _2014-12-10_
+* Suomeksi: KOMISSION ASETUS (EU) N:o 1312/2014, annettu 10 päivänä joulukuuta 2014, Euroopan parlamentin ja neuvoston direktiivin 2007/2/EY täytäntöönpanosta paikkatietoaineistojen ja -palvelujen yhteentoimivuuden osalta annetun asetuksen (EU) N:o 1089/2010 muuttamisesta
+* Ruotsiksi: KOMMISSIONENS FÖRORDNING (EU) nr 1312/2014 av den 10 december 2014 om ändring av förordning (EU) nr 1089/2010 om genomförande av Europaparlamentets och rådets direktiv 2007/2/EG vad gäller interoperabilitet för rumsliga datatjänster
+* Englanniksi: COMMISSION REGULATION (EU) No 1312/2014 of 10 December 2014 amending Regulation (EU) No 1089/2010 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data services
+* Päivämäärä: 2014-12-10
 
 **Selitys** voi olla esimerkiksi:
-* _Palvelu ei ole INSPIRE-vaatimusten mukainen [katselupalvelu/latauspalvelu/paikkatietopalvelu]._ (Tämä on mallipohjassa oletusarvoisesti.)
-* _Palvelu on INSPIRE-vaatimusten mukainen [katselupalvelu/latauspalvelu/paikkatietopalvelu]._
+* "Palvelu ei ole INSPIRE-vaatimusten mukainen [katselupalvelu/latauspalvelu/paikkatietopalvelu]." (Tämä on mallipohjassa oletusarvoisesti.)
+* "Palvelu on INSPIRE-vaatimusten mukainen [katselupalvelu/latauspalvelu/paikkatietopalvelu]."
 
-**Sääntöjenmukaisuusasteen** tulisi olla joko _sääntöjenmukainen_ tai _ei sääntöjenmukainen_.
+**Sääntöjenmukaisuusasteen** tulisi olla joko _sääntöjenmukainen_ tai _ei sääntöjenmukainen_. Huom! Paikkatietopalvelujen sääntöjenmukaisuus määritellään erikseen INSPIRE-SDS-välilehdellä. Voit jättää tämän kentän täyttämättä.
 
 Sääntöjenmukaisuus on pakollinen tieto.
 
 Huom! Jos metatietodokumenttisi on monikielinen, ei elementtiryhmän tietojen muokkaaminen onnistu INSPIRE-näkymässä. Klikkaa oikean yläkulman silmäkuvaketta ja siirry JHS158 -näkymään. Laatu-välilehdellä pääset muokkaamaan tietoja.
-
-Sääntöjenmukaisuus kertoo, onko palvelu INSPIRE-vaatimusten mukainen. Elementtiryhmä muodostuu neljästa elementistä: otsikosta, päivämäärästä, selitteestä ja sääntöjenmukaisuuden asteesta. 
-
-Otsikko on sen Euroopan komission asetuksen, jossa määritellään INSPIRE-vaatimukset kyseiselle palvelutyypille, nimi. Päivämäärä on asetuksen julkaisupäivämäärä. Otsikko ja päivämäärä ovat metatietopohjissa valmiina ja niitä ei tarvitse muuttaa. 
-
-Sääntöjenmukaisuuden aste kertoo, onko palvelu vaatimusten mukainen, jos sääntöjenmukaisuutta on arvioitu. Valitse sopiva vaihtoehto. Lisäksi selitekenttään tulisi kirjoittaa tekstimuotoinen kuvaus esim. "Palvelu ei ole INSPIREn vaatimusten mukainen". Paikkatietopalvelut -pohjan osalta vaadittavat sääntöjenmukaisuustiedot löytyvät INSPRIE-SDS -välilehdeltä, eikä ko. valintaa tarvitse tehdä.
-
-Sääntöjenmukaisuus on pakollinen tieto.
 
 ***
 
