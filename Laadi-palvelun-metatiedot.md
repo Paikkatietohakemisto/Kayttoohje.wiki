@@ -191,15 +191,9 @@ Valitse _kansallinen_ tai _alueellinen_. Kansallinen aineisto kattaa koko Suomen
 
 #### Paikkatietohakemiston asiasanasto
 
-VValitse avoindata.fi, jos palvelu ja sieltä tarjolla olevista aineistoista vähintään yksi on avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä. Suosittelemme tällöin käyttämään avoimille palveluille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
+VValitse "avoindata.fi", jos palvelu ja vähintään yksi palvelussa tarjolla olevista aineistoista avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä. Suosittelemme tällöin käyttämään avoimille palveluille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
 
-Valitse _Ei-Inspire_, jos aineisto ei kuulu INSPIRE-direktiivin piiriin.
-
-Voit vapaasti käyttää myös muita [Paikkatietohakemiston asiasanaston](https://www.paikkatietohakemisto.fi/asiasanasto/) avainsanoja.
-
-Valitse avoindata.fi, jos palvelu ja sieltä tarjolla olevista aineistoista vähintään yksi on avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä. Suosittelemme tällöin käyttämään aineistoille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
-
-Valitse "Ei-Inspire", jos paikkatietopalvelu ei tarjoa tai hyödynnä INSPIRE-teemoihin kuuluvia aineistoja ja siten ei kuulu INSPIRE-direktiivin piiriin.  Tällöin palvelujen metatietoja ei päädy Euroopan Komission INSPIRE-seurantaan.
+Valitse "Ei-Inspire", jos paikkatietopalvelu ei tarjoa tai hyödynnä INSPIRE-teemoihin kuuluvia aineistoja ja siten ei kuulu INSPIRE-direktiivin piiriin. 
 
 Voit vapaasti käyttää myös muita [Paikkatietohakemiston asiasanaston](https://www.paikkatietohakemisto.fi/asiasanasto/) avainsanoja.
 
@@ -207,31 +201,82 @@ Voit vapaasti käyttää myös muita [Paikkatietohakemiston asiasanaston](https:
 
 Valitse "Suomi", maakunnan nimi (esimerkiksi Etelä-Pohjanmaa) tai kunnan nimi (esimerkiksi Joensuu).
 
+#### Muut asiasanastot
+Paikkatietohakemistossa on käytettävissä myös muita asiasanastoja. Löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta "Kaikki JHS158/ISO19139 -elementit. Aukenevan sivun puolivälissä on painike "Lisää asiasanastosta". Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
+
 ***
 
 ### Maantieteellinen kattavuus
 
-Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella. Tieto tulee tallentaa, jos palvelulla on selkeä sijainnillinen kattavuus.
+Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella.
 
 Voit määritellä maantieteellisen kattavuuden usealla tavalla:
 * Kirjoita koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
 * Klikkaa "Piirrä kattavuus" ja piirrä kartalle minimisuorakaide maantieteellistä kattavuutta vastaavaan kohtaan.
 
+Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen.
+
+Maantieteellinen kattavuus on pakollinen tieto.
+
 ***
 
 ### Aikaviite
 
-Aikaviite on päivämäärä, joka voi olla palvelun julkaisupäivä, viimeisin päivitysajankohta tai luontiajankohta.
+Palvelulle on aina määriteltävä luontipäivä, viimeisin päivitysajankohta tai julkaisupäivä. Tämä tieto määritellään **Päiväys**-kentässä.
 
-Valitse päivämäärälle pudotusvalikosta tyyppi (julkaisu / päivitys / luonti). Merkitse päivämäärä viereiseen kenttään tai valitse se kalenterista, joka aukeaa klikkaamalla kentän oikeassa reunassa olevaa nuolta. Jos haluat lisätä useamman päivämäärän, klikkaa "(plus) Aikaviite". 
+1. Valitse alasvetovalikosta päiväyksen tyyppi: julkaisu / luonti / päivitys.
+1. Kirjoita päivämäärä pp.kk.vvvv -muodossa päivämääräkenttään tai valitse päivä kalenterista.
 
-Päivämäärä on pakollinen tieto. Voit lisätä useamman päivämäärän "+ Aikaviite"-painikkeella. Useampaa samantyyppistä päivämäärää, esim. päivitys ei saa sisällyttää metatietoon.
+Voit lisätä toisen päiväyksen klikkaamalla "+ Aikaviite" -painiketta.
 
-Päivämäärän lisäksi voit määritellä ajallisen kattavuuden. Se kertoo , miltä ajanjaksolta palvelun tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden "+ Ajallinen kattavuus"-painikkeella.
+Päiväys on pakollinen tieto.
+
+Päivämäärän lisäksi voit määritellä **ajallisen kattavuuden**. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden "+ Ajallinen kattavuus"-painikkeella. 
+
+Muista poistaa ajallinen kattavuus, jos et ole määritellyt päivämääriä. Poisto onnistuu klikkaamalla punaista ruksia elementin oikella puolella.
 
 ***
 
 ### Sääntöjenmukaisuus
+### Sääntöjenmukaisuus
+
+Sääntöjenmukaisuus kertoo, onko palvelu [INSPIRE-vaatimusten](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tietotuotteet) mukainen. 
+
+Sääntöjenmukaisuudelle on määriteltävä neljä elementtiä: otsikko, päivämäärä, selitys ja sääntöjenmukaisuuden aste.
+* Otsikko on Euroopan komission asetuksen, jossa määritellään INSPIRE-vaatimukset yhteentoimiville aineistoille, nimi.
+* Päivämäärä on päivämäärä, jolloin kyseinen asetus on julkaistu.
+* Selitys on vapaamuotoinen teksti, jossa kerrotaan aineiston INSPIRE-vaatimustenmukaisuudesta.
+* Sääntöjenmukaisuusaste on tieto siitä, onko aineisto INSPIRE-vaatimustenmukainen vai ei.
+
+**Otsikko** ja **päivämäärä** ovat aina samat kuin "Aineiston metatiedot (mallipohja)" -mallipohjassa. **Älä muuta niiden arvoja.** Jos kuitenkin tiedot puuttuvat, voit kopioida ne tästä:
+
+**Katselupalvelu:**
+* Suomeksi: _KOMISSION ASETUS (EY) N:o 976/2009, annettu 19 päivänä lokakuuta 2009, Euroopan parlamentin ja neuvoston direktiivin 2007/2/EY täytäntöönpanosta verkkopalvelujen osalta_
+* Ruotsiksi:
+* Englanniksi: 
+* Päivämäärä: _2009-10-19_
+
+**Latauspalvelu:**
+* KOMISSION ASETUS (EY) N:o 1088/2010, annettu 23 päivänä marraskuuta 2010, asetuksen (EY) N:o 976/2009 muuttamisesta latauspalvelujen ja muunnospalvelujen osalta
+* Ruotsiksi:
+* Englanniksi: 
+* Päivämäärä: _2010-11-23_
+
+**Paikkatietopalvelu:**
+* KOMISSION ASETUS (EU) N:o 1312/2014, annettu 10 päivänä joulukuuta 2014, Euroopan parlamentin ja neuvoston direktiivin 2007/2/EY täytäntöönpanosta paikkatietoaineistojen ja -palvelujen yhteentoimivuuden osalta annetun asetuksen (EU) N:o 1089/2010 muuttamisesta
+* Ruotsiksi:
+* Englanniksi: 
+* Päivämäärä: _2014-12-10_
+
+**Selitys** voi olla esimerkiksi:
+* _Palvelu ei ole INSPIRE-vaatimusten mukainen [katselupalvelu/latauspalvelu/paikkatietopalvelu]._ (Tämä on mallipohjassa oletusarvoisesti.)
+* _Palvelu on INSPIRE-vaatimusten mukainen [katselupalvelu/latauspalvelu/paikkatietopalvelu]._
+
+**Sääntöjenmukaisuusasteen** tulisi olla joko _sääntöjenmukainen_ tai _ei sääntöjenmukainen_.
+
+Sääntöjenmukaisuus on pakollinen tieto.
+
+Huom! Jos metatietodokumenttisi on monikielinen, ei elementtiryhmän tietojen muokkaaminen onnistu INSPIRE-näkymässä. Klikkaa oikean yläkulman silmäkuvaketta ja siirry JHS158 -näkymään. Laatu-välilehdellä pääset muokkaamaan tietoja.
 
 Sääntöjenmukaisuus kertoo, onko palvelu INSPIRE-vaatimusten mukainen. Elementtiryhmä muodostuu neljästa elementistä: otsikosta, päivämäärästä, selitteestä ja sääntöjenmukaisuuden asteesta. 
 
