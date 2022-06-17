@@ -1,4 +1,4 @@
-**Ohjetta päivitetään parhaillaan, joten se ei ole täysin ajan tasalla. Pahoittelemme tästä aiheutuvaa haittaa. Päivitys valmistuu viimeistään 10.6.2022.**
+**Ohjetta päivitetään parhaillaan, joten se ei ole täysin ajan tasalla. Pahoittelemme tästä aiheutuvaa haittaa. Päivitys valmistuu viimeistään 23.6.2022.**
 
 ## Sisällysluettelo
 
