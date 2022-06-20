@@ -62,7 +62,7 @@ Muodostuu automaattisesti
 
 #### Nimi
 
-Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi muotoa "Lahden opaskartta". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja.
+Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi muotoa "Lahden opaskartta". Harkitse, voisiko aineiston nimi olla vastaava kuin kansallisessa aineistoluettelossa. Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja. Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämääriin.
 
 Nimi on pakollinen tieto.
 
@@ -87,11 +87,12 @@ Resurssin tyyppi on pakollinen tieto.
 #### Resurssin osoite 
 
 Resurssin osoite on linkki verkkosivulle, katselupalveluun tai latauspalveluun. Suosittelemme lisäämään linkit näihin kaikkiin kolmeen:
-1. **Katselupalvelu**: Katselupalvelu on rajapintapalvelu, jonka kautta aineisto on katseltavissa. Kirjoita palvelun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WMS-palvelu". 
-2. **Latauspalvelu**: Latauspalvelu on rajapintapalvelu, jonka kautta aineiston kohdetiedot on ladattavissa. Kirjoita palvelun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WFS-palvelu."
-3. **Verkkosivu**: Tämä on linkki verkkosivulle, jossa on lisätietoa aineistosta. Kirjoita palvelun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta "URL-osoite". 
+1. **Katselupalvelu**: Katselupalvelu on rajapintapalvelu, jonka kautta aineisto on katseltavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa lisäämällä tarvittaessa ?request=GetCapabilities&service=WMS ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WMS-palvelu". 
+2. **Latauspalvelu**: Latauspalvelu on rajapintapalvelu, jonka kautta aineiston kohdetiedot on ladattavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa ?request=GetCapabilities&service=WFS ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WFS-palvelu." INSPIRE-ATOM -syötteen osalta valitse 'INSPIRE-ATOM'. 
+3. **Verkkosivu**: Tämä on linkki verkkosivulle, jossa on lisätietoa aineistosta tai karttapalveluun. Kirjoita palvelun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta "URL-osoite".
 
 Voit lisätä myös muita linkkejä "+ Resurssin osoite"-painikkeella.
+HUOM! on tärkeätä lisätä WMS/WFS tms. palvelun osoite, josta aineisto on saatavilla. Tämä tieto saattaa joskus löytyä vain palvelumetatiedoista, mutta sitä kannattaa hyödyntää myös ao. aineistometatietojen kohdalla. Aineistometatietojen osalta voit lisätä tänne myös muita hyödyllisiä linkkejä.
 
 Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
 
@@ -117,12 +118,12 @@ Resurssin kieli on pakollinen tieto, jos aineistossa on tekstisisältöä.
 
 **Huom!** Metatietodokumentin kieli on eri asia kuin resurssin kieli. Sille on oma elementtinsä metatietodokumentin lopussa. Monikielisille metatiedoille on erillinen ohje.
 
-#### Sijaintitiedon esitystapa
+#### Sijaintitiedon esitystapa 
 
 Sijaintitiedon esitystapa on tapa, jolla paikkatiedot esitetään esimerkiksi katselupalvelussa. Useimmiten se on joko "vektori" tai "rasteri".
 
 1. Paina "+ Sijaintitiedon esitystapa" -painiketta.
-1. Valitse sopiva vaihtoehto pudotusvalikosta.
+1. Valitse sopiva vaihtoehto pudotusvalikosta. Oletuksena on vektori. Voit valita useita esitystapoja. 
 
 Sijainnin esitystapa on pakollinen tieto. 
 
@@ -131,13 +132,13 @@ Sijainnin esitystapa on pakollinen tieto.
 Koodaus määrittele, miten aineisto on teknisesti toteutettu. Se voi olla esimerkiksi "ESRI Shapefile" tai "GML".
 
 1. Paina "+ Koodaus" -painiketta.
-2. Valitse sopiva vaihtoehto "Suositellut arvot" -pudotusvalikosta. Muita kenttiä ei tarvitse täyttää.
+2. Valitse sopiva vaihtoehto "Suositellut arvot" -pudotusvalikosta. Muita kenttiä ei tarvitse täyttää. Voit valita useita erilaisia formaatteja. Älä kirjoita tietoa versiosta tai käytetystä spesifikaatiosta 
 
 Koodaustapa on pakollinen tieto. 
 
 #### Vertausjärjestelmä
 
-Valitse "Koordinaattijärjestelmä"-pudotusvalikosta tietoaineistossa käytetty koordinaattijärjestelmä. Se voi olla esimerkiksi "ETRS89-TM35FIN (E,N) (EPSG:3067)" ja "WGS84 (EPSG:4326)". 
+Valitse "Koordinaattijärjestelmä"-pudotusvalikosta tietoaineistossa käytetty koordinaattijärjestelmä. Se voi olla esimerkiksi "ETRS89-TM35FIN (E,N) (EPSG:3067)" ja "WGS84 (EPSG:4326)". Voit valita useita.
 
 Koordinaattijärjestelmä on pakollinen tieto. Voi lisätä aineistolle useamman koordinaattijärjestelmän.
 
@@ -205,7 +206,7 @@ Maantieteellinen kattavuus on pakollinen tieto. Voit valita useampia minimisuora
 
 Aineistolle on aina määriteltävä luontipäivä, viimeisin päivitysajankohta tai julkaisupäivä. Tämä tieto määritellään **Päiväys**-kentässä.
 
-1. Valitse alasvetovalikosta päiväyksen tyyppi: julkaisu / luonti / päivitys.
+1. Valitse alasvetovalikosta päiväyksen tyyppi: julkaisu / luonti / päivitys. Kutakin tyyppiä voi olla vain yksi päivämäärä.
 1. Kirjoita päivämäärä pp.kk.vvvv -muodossa päivämääräkenttään tai valitse päivä kalenterista.
 
 Voit lisätä toisen päiväyksen klikkaamalla "+ Aikaviite" -painiketta.
@@ -276,7 +277,7 @@ Huom! Jos metatietodokumenttisi on monikielinen, ei elementtiryhmän tietojen mu
 
 Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita ovat saatavuuden rajoitteet ja käyttörajoitteet.
 
-**Saatavuuden rajoitteet** kertovat, onko aineisto julkista saatavuutta rajoitettu. 
+**Saatavuuden rajoitteet** kertovat, onko aineiston julkista saatavuutta rajoitettu. 
 
 1. Klikkaa "+ Saatavuuden rajoitteet" -painiketta.
 1. Klikkaa tekstikenttää ja valitse sopiva vaihtoehto avautuvasta pudotusvalikosta.
@@ -300,9 +301,9 @@ Jos et löydä käyttörajoituksista sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-
 
 Vastuuorganisaatio on aineiston luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
 
-Määrittele seuraavat tiedot:
-* Organisaation nimi: Suosi koko organisaation virallista nimeä, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä.
-* Sähköposti: Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
+Lisää seuraavat tiedot:
+* Organisaation nimi: Suosi koko organisaation virallista nimeä, kuten "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä.
+* Sähköposti: Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä. 
 * Rooli: Suosittelemme valitsemaan rooliksi "omistaja", joka on mallipohjassa oletusarvoisesti. Voit myös valita toisen roolin, jos se tuntuu sopivammalta.
 
 Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation "+"-painikkeella.
