@@ -25,10 +25,6 @@ Metatietojen hakuun ja selailuun suosittelemme käyttämään [tiedonhakupalvelu
 
 [JHS-suositus: "Paikkatiedon metatiedot"](http://www.jhs-suositukset.fi/suomi/jhs158)
 
-YouTube-opastusvideot metatietojen laatimiseen:
-* [Selitetty minuutissa: Kuntien aineistojen metatiedot Paikkatietohakemistoon](https://youtu.be/EYKDK7p0EyM)
-* [Näin opit käyttämään Paikkatietohakemistoa 10 minuutissa](https://www.youtube.com/watch?v=0PfwsjCP8EY&t=16s)
-
 ***
 
 ### Paikkatietohakemiston ylläpito
