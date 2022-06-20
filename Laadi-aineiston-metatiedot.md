@@ -57,9 +57,12 @@ Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suositukse
 
 ### Yksilöiminen
 
+#### Tiedostotunniste
+Muodostuu automaattisesti
+
 #### Nimi
 
-Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi "Maastotietokanta". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja.
+Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi muotoa "Lahden opaskartta". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja.
 
 Nimi on pakollinen tieto.
 
@@ -67,7 +70,7 @@ Nimi on pakollinen tieto.
 
 #### Resurssin tiivistelmä
 
-Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä siitä, millainen aineisto on kyseessä ja millaisiin käyttötarkoituksiin se soveltuu. Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä. 
+Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä siitä, millainen aineisto on kyseessä, miten usein sitä päivitetään ja millaisiin käyttötarkoituksiin se soveltuu. Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä. 
 
 Tiivistelmä on pakollinen tieto.
 
@@ -112,7 +115,7 @@ Jos haluat vaihtaa kieltä, poista valinta ja ala kirjoittaa haluamasi kielen en
 
 Resurssin kieli on pakollinen tieto, jos aineistossa on tekstisisältöä.
 
-**Huom!** Metatietodokumentin kieli on eri asia kuin resurssin kieli ja sille on oma elementtinsä metatietodokumentin lopussa. Monikielisille metatiedoille on erillinen ohje.
+**Huom!** Metatietodokumentin kieli on eri asia kuin resurssin kieli. Sille on oma elementtinsä metatietodokumentin lopussa. Monikielisille metatiedoille on erillinen ohje.
 
 #### Sijaintitiedon esitystapa
 
@@ -190,9 +193,9 @@ Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaite
 
 Voit määritellä maantieteellisen kattavuuden usealla tavalla:
 * Kirjoita koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
-* Klikkaa "Piirrä kattavuus" ja piirrä kartalle minimisuorakaide maantieteellistä kattavuutta vastaavaan kohtaan.
+* Klikkaa "Piirrä minimisuorakaide" ja piirrä kartalle suorakaide rajaamaan aineiston maantieteellistä kattavuutta.
 
-Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen.
+Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen. Alueellisissa ja paikallisissa aineistoissa  zoomaa ja liikuta kartta sopivaan sijaintiin. 
 
 Maantieteellinen kattavuus on pakollinen tieto. Voit valita useampia minimisuorakaiteita "+ Maantieteellinen kattavuus (minimisuorakaide)"-painikkeella.
 
