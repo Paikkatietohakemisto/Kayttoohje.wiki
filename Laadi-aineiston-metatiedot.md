@@ -311,13 +311,13 @@ Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaati
 
 ***
 
-### Metatiedon metatiedot
+### Metatiedon tiedot
 
 Metatiedon metatiedot antavat tietoa metatietodokumentista, jota olet juuri laatimassa.
 
 **Metatiedon yhteystaho** on organisaatio, joka on vastuussa metatietodokumentin laatimisesta ja päivittämisestä. Määrittele yhteystaholle seuraavat tiedot:
 * Organisaation nimi: Suosi koko organisaation virallista nimeä, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä.
-* Sähköposti: Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne vanhenevat esimerkiksi henkilövaihdosten myötä.
+* Sähköposti: Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
 * Rooli: Roolin on oltava aina "yhteystaho". Se on mallipohjassa oletusarvoisesti.
 
 Huom! Muistathan täyttää myös [vastuuorganisaation](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vastuuorganisaatio) tiedot. 
