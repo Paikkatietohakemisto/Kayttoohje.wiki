@@ -89,7 +89,7 @@ Resurssin tyyppi on pakollinen tieto.
 Resurssin osoite on linkki verkkosivulle, katselupalveluun tai latauspalveluun. Suosittelemme lisäämään linkit näihin kaikkiin kolmeen:
 1. **Katselupalvelu**: Katselupalvelu on rajapintapalvelu, jonka kautta aineisto on katseltavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa lisäämällä tarvittaessa ?request=GetCapabilities&service=WMS ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WMS-palvelu". 
 2. **Latauspalvelu**: Latauspalvelu on rajapintapalvelu, jonka kautta aineiston kohdetiedot on ladattavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa ?request=GetCapabilities&service=WFS ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WFS-palvelu." INSPIRE-ATOM -syötteen osalta valitse 'INSPIRE-ATOM'. 
-3. **Verkkosivu**: Tämä on linkki verkkosivulle, jossa on lisätietoa aineistosta tai karttapalveluun. Kirjoita palvelun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta "URL-osoite".
+3. **Verkkosivu**: Tämä on linkki karttapalveluun tai verkkosivulle, jossa on lisätietoa aineistosta. Kirjoita palvelun tai sivun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta "URL-osoite".
 
 Voit lisätä myös muita linkkejä "+ Resurssin osoite"-painikkeella.
 HUOM! on tärkeätä lisätä WMS/WFS tms. palvelun osoite, josta aineisto on saatavilla. Tämä tieto saattaa joskus löytyä vain palvelumetatiedoista, mutta sitä kannattaa hyödyntää myös ao. aineistometatietojen kohdalla. Aineistometatietojen osalta voit lisätä tänne myös muita hyödyllisiä linkkejä.
