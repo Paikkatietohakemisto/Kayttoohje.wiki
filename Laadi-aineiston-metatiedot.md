@@ -307,7 +307,7 @@ Määrittele seuraavat tiedot:
 
 Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation "+"-painikkeella.
 
-**Huom!** Muistathan täyttää myös [metatiedon yhteystaho](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-yhteystaho) tiedot. 
+**Huom!** Muistathan täyttää myös [metatiedon yhteystahon](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-yhteystaho) tiedot. 
 
 ***
 
@@ -320,9 +320,9 @@ Metatiedon metatiedot antavat tietoa metatietodokumentista, jota olet juuri laat
 * Sähköposti: Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
 * Rooli: Roolin on oltava aina "yhteystaho". Se on mallipohjassa oletusarvoisesti.
 
-Huom! Muistathan täyttää myös [vastuuorganisaatio](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vastuuorganisaatio) tiedot. 
+Huom! Muistathan täyttää myös [vastuuorganisaation](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vastuuorganisaatio) tiedot. 
 
-**Päiväys** on viimeisin ajankohta, jolloin metatietodokumenttia on päivitetty. Paikkatietohakemisto päivittää sen automaattisesti.
+**Metatiedon päiväys** on viimeisin ajankohta, jolloin metatietodokumenttia on päivitetty. Paikkatietohakemisto päivittää sen automaattisesti.
 
 **Metatiedon kieli** on kieli, jolla metatietodokumentti on laadittu. "Aineiston metatiedot (mallipohja)" -mallipohjassa se on oletusarvoisesti suomi ("fin"). Voit tarvittaessa vaihtaa kieleksi ruotsin "swe" tai englannin "eng". Jos haluat laatia metatiedot usealla kielellä, tutustu [erilliseen ohjeeseen](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia#metatiedot-usealla-kielellä).
 
@@ -336,14 +336,14 @@ Lopuksi tallenna metatiedot vielä kerran:
 
 Klikkaa sivun oikeassa yläkulmassa toista seuraavista painikkeista:
 * Tallenna ja sulje: Poistut muokkaustilasta tallennustilan jälkeen.
-* Tallenna metatieto: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen. Jos et halua muuttaa [metatiedon päivämäärää](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle#metatiedon-päivämäärä), valitse "Pieni muutos".
+* Tallenna metatiedot: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen. Jos et halua muuttaa [metatiedon päivämäärää](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-laatiminen-palvelulle#metatiedon-päivämäärä), valitse "Pieni muutos".
 
 ### Julkaise metatiedot
 
 Tallennuksen jälkeen julkaise metatiedot:
 1. Poistu muokkaustilasta klikkaamalla "Tallenna ja sulje".
-1. Paikkatietohakemistoon aukeaa sivu, jolla on kyseiset metatiedot. Pääset samalla sivulle klikkaamalla metatietodokumentin nimeä metatietolistauksessa hakusivulla tai editorin etusivulla.
-1. Klikkaa "Hallinnoi metatietoja" ja valitse "Julkaise".
+1. Paikkatietohakemistoon aukeaa sivu, jolla on kyseiset metatiedot. Pääset samalle sivulle klikkaamalla metatietodokumentin nimeä metatietolistauksessa hakusivulla tai editorin etusivulla.
+1. Klikkaa "Hallinnoi" ja valitse "Julkaise".
 
 Nyt metatietodokumentti näkyy julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla julkaista muissa [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunassa](http://www.paikkatietoikkuna.fi).
 
