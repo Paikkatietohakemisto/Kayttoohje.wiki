@@ -62,7 +62,7 @@ Muodostuu automaattisesti
 
 #### Nimi
 
-Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi muotoa "Lahden opaskartta". Harkitse, voisiko aineiston nimi olla vastaava kuin kansallisessa aineistoluettelossa. Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja. Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämääriin.
+Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi muotoa "Lahden opaskartta". Harkitse, voisiko aineiston nimi olla vastaava kuin [Kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja. Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämääriin.
 
 Nimi on pakollinen tieto.
 
