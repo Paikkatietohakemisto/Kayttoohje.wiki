@@ -212,8 +212,7 @@ Paikkatietohakemistossa on käytettävissä myös muita asiasanastoja. Löydät 
 ### Maantieteellinen kattavuus
 
 Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella.
-
-Voit määritellä maantieteellisen kattavuuden joko
+Klikkaa + Maantieteellinen kattavuus (bounding box). Voit määritellä maantieteellisen kattavuuden joko
 * Klikkaamalla "Piirrä kattavuus" ja piirtämällä kartalle minimisuorakaiteen maantieteellistä kattavuutta vastaavaan kohtaan.
 * Kirjoittamalla koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
 
