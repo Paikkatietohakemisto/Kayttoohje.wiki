@@ -63,6 +63,9 @@ Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suositukse
 
 ### Yksilöiminen
 
+#### Tiedostotunniste
+Muodostuu automaattisesti
+
 #### Nimi
 
 Kirjoita tähän palvelun nimi. Se voi olla esimerkiksi "Turun WMS-palvelu" tai "Karttapaikka". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja.
@@ -71,7 +74,7 @@ Nimi on pakollinen tieto.
 
 Huom! Jos käytät mallipohjaa, korvaa mallipohjan nimi palvelun nimellä.
 
-#### Tiivistelmä 
+#### Resurssin tiivistelmä 
 
 Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä palvelun sisällöstä. Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä.
 
@@ -132,10 +135,10 @@ Paikkatietopalvelun tyyppi on pakollinen tieto.
 
 Liitännäisresurssi on linkki kuvailtavan palvelun kautta saatavilla olevan aineisto(je)n metatietoihin. 
 
-Helpoimmin liitännäisresurssin lisääminen onnistuu käyttäliittymän oikeasta laidasta: 
+Helpoimmin liitännäisresurssin lisääminen onnistuu käyttöliittymän oikeasta laidasta: 
 
 1. Valitse Liittyvät resurssit -otsikon alta Lisää-valikosta "Aineisto".
-1. Valitse aukenevasta ikkunasta haluamasi aineisto klikkaamalla aineiston nimeä. Voit hakea aineistoja yläreunan hakutoiminnolla tai selata lista taulukon alareunan nuolinäppäimillä.
+1. Valitse avautuvasta ikkunasta haluamasi aineisto klikkaamalla aineiston nimeä. Voit hakea aineistoja yläreunan hakutoiminnolla tai selata lista taulukon alareunan nuolinäppäimillä.
 1. Klikkaa ikkunan alareunasta valituksi kohta "Lisää linkki aineistoon", jos haluat että aineiston metatietokuvaukseen lisätään linkki tämän palvelun metatietoihin. Tämä ei ole pakollista, mutta tieto on käyttäjälle helpommin saavutettavissa.
 1. Klikkaa "Aineisto". Nyt linkki aineiston metatietoihin näkyy käyttöliittymässä kohdassa "Liitännäisresurssi (operatesOn)" >> "Palveluun liittyvät tietoaineistot". 
 
@@ -169,7 +172,7 @@ Valitse sopiva avainsana. Suosittelemme käyttämään seuraavia avainsanoja:
 * Latauspalvelu >> ATOM-syöte: "infoProductAccessService"
 * Paikkatietopalvelu >> Karttapalvelu: "humanInteractionService"
 
-Avainsanan on oltava vastaava kuin Paikkatietopalvelu-avainsana (ks. edellinen kohta). Vastaavan "INSPIRE Service Taxonomy"-avainsanan saat klikkaamalla kyseistä Paikkatietopalvelu-avainsanaa komission sivuilla. "INSPIRE Service Taxonomy" on aukenevan verkkosivun URL-osoitteen viimeinen sana. 
+Avainsanan on oltava vastaava kuin Paikkatietopalvelu-avainsana (ks. edellinen kohta). Vastaavan "INSPIRE Service Taxonomy"-avainsanan saat klikkaamalla kyseistä Paikkatietopalvelu-avainsanaa komission sivuilla. "INSPIRE Service Taxonomy" on avautuvan verkkosivun URL-osoitteen viimeinen sana. 
 
 Esimerkki:
 * Kuvattava palvelu: katselupalvelu
@@ -210,9 +213,9 @@ Paikkatietohakemistossa on käytettävissä myös muita asiasanastoja. Löydät 
 
 Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella.
 
-Voit määritellä maantieteellisen kattavuuden usealla tavalla:
-* Kirjoita koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
-* Klikkaa "Piirrä kattavuus" ja piirrä kartalle minimisuorakaide maantieteellistä kattavuutta vastaavaan kohtaan.
+Voit määritellä maantieteellisen kattavuuden joko
+* Klikkaamalla "Piirrä kattavuus" ja piirtämällä kartalle minimisuorakaiteen maantieteellistä kattavuutta vastaavaan kohtaan.
+* Kirjoittamalla koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
 
 Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen.
 
@@ -286,20 +289,20 @@ Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita 
 **Saatavuuden rajoitteet** kertovat, onko aineisto julkista saatavuutta rajoitettu.
 
 1. Klikkaa "+ Saatavuuden rajoitteet" -painiketta.
-1. Klikkaa aukenevaa tekstikenttää ja valitse sopiva vaihtoehto aukenevasta pudotusvalikosta.
+1. Klikkaa tekstikenttää ja valitse sopiva vaihtoehto pudotusvalikosta.
 
 Suosittelemme valitsemaan "Julkista saatavuutta ei ole rajoitettu", vaikka palvelun käyttö vaatisi tunnistautumisen ja olisi maksullista.
 
 **Käyttörajoitteet** kertovat, onko aineiston käyttöä rajoitettu esimerkiksi lisenssiehdoilla tai muilla sopimuksilla.
 
 1. Klikkaa "+ Saatavuuden rajoitteet" -painiketta.
-1. Klikkaa aukenevaa tekstikenttää ja valitse sopiva vaihtoehto aukenevasta pudotusvalikosta.
+1. Klikkaa tekstikenttää ja valitse sopiva vaihtoehto pudotusvalikosta.
 
 Jos palvelu ja vähintään yksi palvelussa tarjolla olevista aineistoista avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin tai [CC0 1.0 Yleismaailmallinen (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/deed.fi) -lisenssin [JHS 189 Avoimen tiedon käyttölupa](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-189-avoimen-tietoaineiston-kayttolupa) -suosituksen mukaisesti.
 
 Jos et löydä käyttörajoituksista sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-sihteeristöön [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Voimme lisätä vaihtoehtoihin tarvitsemasi käyttöehdot, jos ne ovat julkisesti saatavilla verkkosivuilla.
 
-Huom! Rajoitustietojen esittämistapa on muuttunut keväällä 2020. Jos olet päivittänyt näitä tietoja ennen sitä, poista ensin olemassaolevat rajoitustiedot painamalla "Poista kaikki rajoitustiedot" -painiketta. Jos haluat säilyttää vanhat tiedot, voit katsoa [videolta](https://youtu.be/EEcL4KtTNok), miten saat tiedot tallennettua uusien vaatimusten mukaisesti.
+Huom! Rajoitustietojen esittämistapa on muuttunut keväällä 2020. Jos olet päivittänyt näitä tietoja ennen sitä, poista ensin olemassa olevat rajoitustiedot painamalla "Poista kaikki rajoitustiedot" -painiketta. Jos haluat säilyttää vanhat tiedot, voit katsoa [videolta](https://youtu.be/EEcL4KtTNok), miten saat tiedot tallennettua uusien vaatimusten mukaisesti.
 
 ***
 
@@ -310,23 +313,23 @@ Vastuuorganisaatio on palvelun luomisesta, hallinnasta, ylläpidosta tai jakelus
 Määrittele seuraavat tiedot:
 
 * **Organisaation nimi:** Suosi koko organisaation virallista nimeä, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä.
-* **Sähköposti:** Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne vanhenevat esimerkiksi henkilövaihdosten myötä.
+* **Sähköposti:** Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
 * **Rooli:** Suosittelemme valitsemaan rooliksi "omistaja", joka on mallipohjassa oletusarvoisesti. Voit myös valita toisen roolin, jos se tuntuu sopivammalta.
 
 Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation "+"-painikkeella.
 
-**Huom!** Muistathan täyttää myös [metatiedosta vastaavan tahon](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-yhteystaho) tiedot.
+**Huom!** Muistathan täyttää myös [metatiedon yhteystahon](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-yhteystaho) tiedot.
 
 ***
 
-#### Metatiedon metatiedot
+#### Metatiedon tiedot
 
-Metatiedon metatiedot antavat tietoa metatietodokumentista, jota olet juuri laatimassa.
+Metatiedon tiedot antavat tietoa metatietodokumentista, jota olet juuri laatimassa.
 
 Metatiedon yhteystaho on organisaatio, joka on vastuussa metatietodokumentin laatimisesta ja päivittämisestä. Määrittele yhteystaholle seuraavat tiedot:
 
 * **Organisaation nimi:** Suosi koko organisaation virallista nimeä, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä.
-* **Sähköposti:** Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne vanhenevat esimerkiksi henkilövaihdosten myötä.
+* **Sähköposti:** Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
 * **Rooli:** Roolin on oltava aina "yhteystaho". Se on mallipohjassa oletusarvoisesti.
 
 **Huom!** Muistathan täyttää myös [vastuuorganisaation](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vastuuorganisaatio) tiedot.
@@ -351,7 +354,7 @@ Klikkaa sivun oikeassa yläkulmassa toista seuraavista painikkeista:
 
 Tallennuksen jälkeen julkaise metatiedot:
 1. Poistu muokkaustilasta klikkaamalla "Tallenna ja sulje".
-1. Paikkatietohakemistoon aukeaa sivu, jolla on kyseiset metatiedot. Pääset samalla sivulle klikkaamalla metatietodokumentin nimeä metatietolistauksessa hakusivulla tai editorin etusivulla.
+1. Paikkatietohakemistoon avautuu sivu, jolla on kyseiset metatiedot. Pääset samalla sivulle klikkaamalla metatietodokumentin nimeä metatietolistauksessa hakusivulla tai editorin etusivulla.
 1. Klikkaa "Hallinnoi metatietoja" ja valitse "Julkaise".
 
 Nyt metatietodokumentti näkyy julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla julkaista muissa [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunassa](http://www.paikkatietoikkuna.fi).
