@@ -139,7 +139,7 @@ Paikollinen tieto. Tarkista, että palvelumetatiedolle on lisätty linkit niiden
 
 Tarkista, että palvelulle on määritelty seuraavat avainsanat: 
 
-* INSPRIE Service taxonomy: Pakollinen tieto. Valitse yksi avainsana [INSPIRE Service taxonomy asiasanastosta](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). Valitse WMS-palvelun osalta infoMapAccessService, INSPIRE Atom-syötteen osalta infoProductAccessService, WFS-palvelu osalta infoFeatureAccessService ja karttapalvelun osalta humanInteractionService. 
+* INSPIRE Service taxonomy: Pakollinen tieto. Valitse yksi avainsana [INSPIRE Service taxonomy asiasanastosta](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). Valitse WMS-palvelun osalta infoMapAccessService, INSPIRE Atom-syötteen osalta infoProductAccessService, WFS-palvelu osalta infoFeatureAccessService ja karttapalvelun osalta humanInteractionService. 
 
 * Paikkatietopalvelut: Valitse sopivin vaihtoehto Paikkatietopalvelut -asiasanastosta, jonka arvot saat esiin valitsemalla suomenkielinen versio [INSPIRE Service taxonomy asiasanastosta](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory) oikeassa yläkulmassa. Valitse esimerkiksi WMS-palvelun osalta Karttakuvapalvelu, INSPIRE Atom-syötteen osalta Tietotuotepalvelu, WFS-palvelun osalta Tietokohdepalvelu ja karttapalvelun osalta Käyttöliittymäpalvelut.
 
