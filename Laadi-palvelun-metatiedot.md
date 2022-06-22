@@ -142,7 +142,7 @@ Helpoimmin liitännäisresurssin lisääminen onnistuu käyttöliittymän oikeas
 1. Klikkaa ikkunan alareunasta valituksi kohta "Lisää linkki aineistoon", jos haluat että aineiston metatietokuvaukseen lisätään linkki tämän palvelun metatietoihin. Tämä ei ole pakollista, mutta tieto on käyttäjälle helpommin saavutettavissa.
 1. Klikkaa "Aineisto". Nyt linkki aineiston metatietoihin näkyy käyttöliittymässä kohdassa "Liitännäisresurssi (operatesOn)" >> "Palveluun liittyvät tietoaineistot". 
 
-Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedot.
+Liitännäisresurssi on pakollinen tieto, jos aineistoille on laadittu metatiedot. Jos palvelu tarjoaa myös muiden tuottamia aineistoja, suosittelemme linkittämään myös niiden metatietoihin, mikäli ne ovat saatavilla. 
 
 ***
 
