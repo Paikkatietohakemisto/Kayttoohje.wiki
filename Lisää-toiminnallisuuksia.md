@@ -37,11 +37,11 @@ Jokaiselle metatietodokumentille on mahdollista suorittaa seuraavat toiminnot:
 * Luo alidokumentti.
 * Kopioi metatietodokumentti. 
 
-Toiminnot ovat saatavilla klikkaamalla kuvakkeita metatietodokumentin nimen oikealla puolella.
+Toiminnot ovat saatavilla klikkaamalla kuvakkeita metatietodokumentin nimen yläpuolella.
 
 Lisää toiminnallisuuksia:
-1. Valitse metatietodokumentit klikkaamalla nimen vasemmalla puolella olevaa valintaruutua.
-2. Valitse toiminnallisuus listan yläpuolelle aukenevasta valikosta.
+1. Valitse metatietodokumentit klikkaamalla nimen yläpuolella olevaa valintaruutua.
+2. Valitse toiminnallisuus listan yläpuolelle avautuvasta valikosta.
 
 ### Näytä tieto validoinnin onnistumisesta
 
