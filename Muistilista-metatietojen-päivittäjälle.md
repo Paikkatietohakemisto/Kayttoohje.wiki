@@ -14,7 +14,7 @@ Tarkista, että tiedot ovat ajan tasalla.
 
 ## Aineisto: Resurssin tyyppi
 
-Tarkista, että on se on 'Tietoaineisto'
+Tarkista, että tyyppinä on 'Tietoaineisto'
 
 ## Aineisto: Resurssin osoite
 
