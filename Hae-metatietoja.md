@@ -27,7 +27,7 @@ Etusivun alalaidassa on listattuna viimeksi lisätyt ja katsotuimmat metatiedot.
 
 ### Tarkenna hakua
 
-Jos ylläkuvatut hakutoiminnot eivät riitä, voit suodattaa hakutuloksia hakuehtojen avulla. Pääset siihen klikkaamalla Haku-tekstiä etusivun ylälaidassa tai jättämällä tekstin tyhjäksi hakukentässä ja klikkaamalla suurennuslasia.
+Jos ylläkuvatut hakutoiminnot eivät riitä, voit suodattaa hakutuloksia hakuehtojen avulla. Pääset siihen klikkaamalla Hae metatietoja -tekstiä etusivun ylälaidassa tai jättämällä tekstin tyhjäksi hakukentässä ja klikkaamalla suurennuslasia.
 
 Hakusivulla klikkaa hakukentän vieressä olevaa kolmea pistettä, niin saat auki **tarkemmat hakuehdot**.
 
