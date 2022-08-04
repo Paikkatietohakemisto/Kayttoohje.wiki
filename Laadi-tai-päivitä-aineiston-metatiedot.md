@@ -1,7 +1,7 @@
 ## Sisällysluettelo
 
 1. [Luo uusi metatietodokumentti](#luo-uusi-metatietodokumentti)
-1. [Muokkaa olemassaolevaa metatietodokumenttia](#muokkaa-olemassaolevaa-metatietodokumenttia)
+1. [Muokkaa olemassa olevaa metatietodokumenttia](#muokkaa-olemassaolevaa-metatietodokumenttia)
 1. [Täytä metatiedot](#täytä-metatiedot)
    * [Yksilöiminen](#yksilöiminen)
    * [Luokittelu](#luokittelu)
@@ -18,7 +18,8 @@
 1. [Metatiedot muilla kielillä](#metatiedot-muilla-kielillä)
 
 ***
-### Standardi on muuttunut 
+
+## Standardi on muuttunut 
 
 Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Nämä kaikki metatietoelementit löytyvät "Aineiston metatiedot (mallipohja)"-nimisestä mallipohjasta valmiina.
 
@@ -56,6 +57,7 @@ Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suositukse
 [Täytä metatiedot](#täytä-metatiedot) alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
 
 ***
+## Täytä metatiedot
 
 ### Yksilöiminen
 
