@@ -36,3 +36,11 @@ Näiden hakuehtojen lisäksi sivun vasemmassa laidassa on **valintatyökalu**, j
 Voit myös **rajata hakualueen** oikeassa alakulmassa olevalta kartalta. Jos valitset "leikkaa", näytetään kaikki metatiedot, joiden kattavuusalue on osittain tai kokonaan rajaamasi alueen sisäpuolella. Jos valitset "sisältää", näytetään kaikki metatiedot, joiden kattavuusalue on kokonaan rajaamasi alueen sisäpuolella.
 
 Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
+
+### Näytä vain itse laatimani metatiedot 
+
+1.      Kirjaudu Paikkatietohakemistoon
+1.      Valitse sivun ylälaidasta "Metatiedon laatijalle" ja edelleen "Muokkaa metatietoja"
+1.	Klikkaa valintaruutua "Vain omat metatietoni". <> 
+2.	Paina Suurennuslasi-painiketta hakukentän vieressä.
+3.	Voit jättää hakukentän tyhjäksi tai kirjoittaa siihen hakusanan.
