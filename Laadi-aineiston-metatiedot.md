@@ -14,7 +14,6 @@
    * [Vastuuorganisaatio](#vastuuorganisaatio)
    * [Metatiedon metatiedot](#metatiedon-metatiedot)
    * [Näytekuva](#näytekuva)
-   * [Linkki muualle](#linkki-muualle)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
 1. [Metatiedot muilla kielillä](#metatiedot-muilla-kielillä)
 
@@ -96,6 +95,7 @@ Resurssin osoite on linkki verkkosivulle, katselupalveluun tai latauspalveluun. 
 
 Voit lisätä myös muita linkkejä "+ Resurssin osoite"-painikkeella.
 HUOM! on tärkeätä lisätä WMS/WFS tms. palvelun osoite, josta aineisto on saatavilla. Tämä tieto saattaa joskus löytyä vain palvelumetatiedoista, mutta sitä kannattaa hyödyntää myös ao. aineistometatietojen kohdalla. Aineistometatietojen osalta voit lisätä tänne myös muita hyödyllisiä linkkejä.
+### Linkki muualle 
 
 Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
 
@@ -345,13 +345,6 @@ Kun olet lisännyt näytekuvan, paina "Tallenna metatiedot", niin kuva tulee nä
 Sivulla on myös mahdollista tehdä kuva aineistoon liittyvien katselupalvelujen perusteella. Tämän toiminta on kuitenkin epävarmaa, ja siksi emme suosittele käyttämään sitä.
 
 ***
-### Linkki muualle 
-
-Voit lisätä aineistoon tai palveluun liittyvän linkin:
-1.	Klikkaa muokkausnäkymän oikeassa yläkulmassa Liittyvät resurssit → Lisää.
-2.	Valitse sopiva vaihtoehto.
-3.	Täytä pyydetyt tiedot.
-4.	Valitse "Tallenna metatiedot".
 
 ## Tallenna ja julkaise metatiedot
 
