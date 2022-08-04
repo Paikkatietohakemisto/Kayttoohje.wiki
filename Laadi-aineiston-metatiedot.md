@@ -344,6 +344,13 @@ Kun olet lisännyt näytekuvan, paina "Tallenna metatiedot", niin kuva tulee nä
 Sivulla on myös mahdollista tehdä kuva aineistoon liittyvien katselupalvelujen perusteella. Tämän toiminta on kuitenkin epävarmaa, ja siksi emme suosittele käyttämään sitä.
 
 ***
+### Linkki muualle 
+
+Voit lisätä aineistoon tai palveluun liittyvän linkin:
+1.	Klikkaa muokkausnäkymän oikeassa yläkulmassa Liittyvät resurssit → Lisää.
+2.	Valitse sopiva vaihtoehto.
+3.	Täytä pyydetyt tiedot.
+4.	Valitse "Tallenna metatiedot".
 
 ## Tallenna ja julkaise metatiedot
 
