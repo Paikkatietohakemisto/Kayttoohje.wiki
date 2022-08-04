@@ -13,21 +13,6 @@
 
 ***
 
-## Toimintoja editorin etusivulla
-
-Metatietoeditorin etusivulla on lista kaikista sinun organisaatiosi ylläpitämistä metatietodokumenteista. Editoriin pääset klikkaamalla Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -> Metatietoeditori.
-
-### Järjestä metatiedot
-
-Voit järjestää metatietodokumentit relevanssin, muokkausajan tai otsikon perusteella.
-
-### Näytä vain itse laatimani metatiedot
-
-Nähdäksesi vain itse tallentamasi metatietodokumentit:
-1. Klikkaa valintaruutua "Vain omat metatietoni". <<tekstimuutos>>
-1. Paina Suurennuslasi-painiketta hakukentän vieressä.
-1. Voit jättää hakukentän tyhjäksi tai kirjoittaa siihen hakusanan.
-
 ### Päivitä metatietoja
 
 Jokaiselle metatietodokumentille on mahdollista suorittaa seuraavat toiminnot:
