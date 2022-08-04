@@ -8,7 +8,13 @@ Validaattori tarkistaa, että metatiedot täyttävät kaikki INSPIRE-direktiivin
 
 # Menikö validointi läpi?
 
-Validointityökalu tekee validointiraportin, jossa on kuvattu, onko metatiedoissa virheitä. Virheettomät kohdat on merkitty vihreällä ja virheelliset punaisella. Jos raportissa ei ole punaisella merkittyjä kohtia, validointi on mennyt läpi ja metatietodokumentti täyttää INSPIRE-direktiivin vaatimukset.
+Metatietodokumentin vasemmalla puolella olevalla symbolilla on kuvattu, onko metatietodokumentti läpäissyt validoinnin.
+
+Vihreä: Dokumentille on tehty validointi ja sen mukaan dokumentti on vaatimusten mukainen.
+Punainen: Dokumentille on tehty validointi ja sen mukaan dokumentissa on virheitä.
+Harmaa: Dokumentille ei ole tehty validointia.
+
+Validointityökalu tekee validointiraportin, jossa on kuvattu, onko metatiedoissa virheitä. Virheettömät kohdat on merkitty vihreällä ja virheelliset punaisella. Jos raportissa ei ole punaisella merkittyjä kohtia, validointi on mennyt läpi ja metatietodokumentti täyttää INSPIRE-direktiivin vaatimukset.
 
 * [Aineiston validointiraportin tulkinta](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineiston-validoinnin-virheet)
 * [Palvelun metatietoraportin tulkinta](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineiston-validoinnin-virheet)
