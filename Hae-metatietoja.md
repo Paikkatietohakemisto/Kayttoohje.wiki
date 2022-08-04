@@ -39,8 +39,8 @@ Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
 
 ### Näytä vain itse laatimani metatiedot 
 
-1.      Kirjaudu Paikkatietohakemistoon
-1.      Valitse sivun ylälaidasta Metatiedon laatijalle ja edelleen Muokkaa metatietoja
-1.	Klikkaa valintaruutua "Vain omat metatietoni". <> 
+1. Kirjaudu Paikkatietohakemistoon
+1. Valitse sivun ylälaidasta "Metatiedon laatijalle" ja edelleen "Muokkaa metatietoja"
+1.	Klikkaa valintaruutua "Vain omat metatietoni". 
 2.	Paina Suurennuslasi-painiketta hakukentän vieressä.
 3.	Voit jättää hakukentän tyhjäksi tai kirjoittaa siihen hakusanan.
