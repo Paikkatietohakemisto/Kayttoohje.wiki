@@ -195,7 +195,7 @@ Paikkatietohakemistossa on käytettävissä myös muita asiasanastoja. Löydät 
 
 ***
 
-### Maantieteellinen kattavuus
+### (T) Maantieteellinen kattavuus
 
 Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella.
 
