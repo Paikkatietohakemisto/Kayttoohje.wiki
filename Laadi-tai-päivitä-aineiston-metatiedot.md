@@ -100,7 +100,7 @@ Resurssin osoite on linkki verkkosivulle, katselupalveluun tai latauspalveluun. 
 Voit lisätä myös muita linkkejä "+ Resurssin osoite"-painikkeella.
 HUOM! on tärkeätä lisätä WMS/WFS tms. palvelun osoite, josta aineisto on saatavilla. Tämä tieto saattaa joskus löytyä vain palvelumetatiedoista, mutta sitä kannattaa hyödyntää myös ao. aineistometatietojen kohdalla. Aineistometatietojen osalta voit lisätä tänne myös muita hyödyllisiä linkkejä.
 
-#### Linkki muualle 
+#### (T) Linkitys 
 
 Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
 
