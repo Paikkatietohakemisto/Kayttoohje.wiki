@@ -13,7 +13,8 @@
    * [Käytön ja saatavuuden rajoitteet](#käytön-ja-saatavuuden-rajoitteet)
    * [Vastuuorganisaatio](#vastuuorganisaatio)
    * [Metatiedon metatiedot](#metatiedon-metatiedot)
-   * [Näytekuva metatietoihin](#näytekuva-metatietoihin)
+   * [Näytekuva](#näytekuva)
+   * [Linkki muualle](#linkki-muualle)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
 1. [Metatiedot muilla kielillä](#metatiedot-muilla-kielillä)
 
@@ -331,7 +332,7 @@ Huom! Muistathan täyttää myös [vastuuorganisaation](https://github.com/Paikk
 
 ***
 
-### Näytekuva metatietoihin
+### Näytekuva
 
 Jos haluat lisätä metatietodokumenttiin näytekuvan, toimi näin:
 1. Klikkaa muokkausnäkymän oikeassa yläkulmassa Liittyvät resurssit → Lisää → Linkki www-sivulle tai kuvaan ja valitse Lisää näytekuva.
