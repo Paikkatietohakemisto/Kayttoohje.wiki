@@ -16,7 +16,6 @@
    * [Metatiedon metatiedot](#metatiedon-metatiedot)
    * [Näytekuva](#näytekuva)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
-1. [Metatiedot muilla kielillä](#metatiedot-muilla-kielillä)
 
 ***
 
@@ -92,15 +91,14 @@ Resurssin tyyppi on pakollinen tieto.
 
 #### (T) Resurssin osoite 
 
-Resurssin osoite on linkki verkkosivulle, katselupalveluun tai latauspalveluun. Suosittelemme lisäämään linkit näihin kaikkiin kolmeen:
+Resurssin osoite on linkki katselupalveluun, latauspalveluun tai verkkosivulle. Suosittelemme lisäämään linkit näihin kaikkiin kolmeen:
 1. **Katselupalvelu**: Katselupalvelu on rajapintapalvelu, jonka kautta aineisto on katseltavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa lisäämällä tarvittaessa ?request=GetCapabilities&service=WMS ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WMS-palvelu". 
 2. **Latauspalvelu**: Latauspalvelu on rajapintapalvelu, jonka kautta aineiston kohdetiedot on ladattavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa ?request=GetCapabilities&service=WFS ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WFS-palvelu." INSPIRE-ATOM -syötteen osalta valitse 'INSPIRE-ATOM'. 
 3. **Verkkosivu**: Tämä on linkki karttapalveluun tai verkkosivulle, jossa on lisätietoa aineistosta. Kirjoita palvelun tai sivun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta "URL-osoite".
 
-Voit lisätä myös muita linkkejä "+ Resurssin osoite"-painikkeella.
-HUOM! on tärkeätä lisätä WMS/WFS tms. palvelun osoite, josta aineisto on saatavilla. Tämä tieto saattaa joskus löytyä vain palvelumetatiedoista, mutta sitä kannattaa hyödyntää myös ao. aineistometatietojen kohdalla. Aineistometatietojen osalta voit lisätä tänne myös muita hyödyllisiä linkkejä.
+Voit lisätä myös muita linkkejä "+ Resurssin osoite"-painikkeella. Esim. linkki palveluun, josta ko. aineisto on saatavilla, vaikka palvelu ei ole oman organisaatiosi ylläpidossa, esimerkiksi opiskelijoille suunnattu Paituli-palvelu.
 
-#### (T) Linkitys 
+HUOM! on tärkeätä lisätä WMS/WFS tms. palvelun osoite, josta aineisto on saatavilla. Tämä tieto saattaa joskus löytyä vain palvelumetatiedoista, mutta sitä kannattaa hyödyntää myös ao. aineistometatietojen kohdalla. Aineistometatietojen osalta voit lisätä tänne myös muita hyödyllisiä linkkejä.
 
 Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
 
@@ -122,9 +120,15 @@ Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. Mallipohjassa "Ai
 
 Jos haluat vaihtaa kieltä, poista valinta ja ala kirjoittaa haluamasi kielen englanninkielistä nimeä. Vaihtoehdot suodattuvat kirjoittamasi tekstin mukaan.
 
+Jos haluat lisätä kieliversion, siirry muokkausnäkymässä metatietodokumentin loppuun.
+1. Klikkaa plus-painiketta "Vaihtoehtoinen kieli metatiedoille" -tekstin vieressä.
+1. Ala kirjoittaa hakukenttään kielen nimeä englanniksi, jolloin kenttään avautuu pudotusvalikko, josta voit valita kielen. Merkistökoodausta ei tarvitse valita.
+1. Tallenna metatiedot. Tekstikenttiin tulee vaihtoehtoiset tekstikentät valitsemillasi kielillä.
+
 Resurssin kieli on pakollinen tieto, jos aineistossa on tekstisisältöä.
 
 **Huom!** Metatietodokumentin kieli on eri asia kuin resurssin kieli. Sille on oma elementtinsä metatietodokumentin lopussa. Monikielisille metatiedoille on erillinen ohje.
+### Metatiedot muilla kielillä 
 
 #### (T) Sijaintitiedon esitystapa 
 
@@ -137,7 +141,7 @@ Sijainnin esitystapa on pakollinen tieto.
 
 #### (T) Koodaus
 
-Koodaus määrittele, miten aineisto on teknisesti toteutettu. Se voi olla esimerkiksi "ESRI Shapefile" tai "GML".
+Koodaus määrittelee, miten aineisto on teknisesti toteutettu. Se voi olla esimerkiksi "ESRI Shapefile" tai "GML".
 
 1. Paina "+ Koodaus" -painiketta.
 2. Valitse sopiva vaihtoehto "Suositellut arvot" -pudotusvalikosta. Muita kenttiä ei tarvitse täyttää. Voit valita useita erilaisia formaatteja. Älä kirjoita tietoa versiosta tai käytetystä spesifikaatiosta 
@@ -371,10 +375,3 @@ Tallennuksen jälkeen julkaise metatiedot:
 Nyt metatietodokumentti näkyy julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla julkaista muissa [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunassa](http://www.paikkatietoikkuna.fi).
 
 Jos haluat perua metatietodokumentin julkaisun, valitse viimeisessä vaiheessa "Julkaise" sijaan "Peru julkaisu".
-
-### Metatiedot muilla kielillä 
-
-1. Siirry muokkausnäkymässä metatietodokumentin loppuun.
-2. Klikkaa plus-painiketta "Vaihtoehtoinen kieli metatiedoille" -tekstin vieressä.
-3. Ala kirjoittaa hakukenttään kielen nimeä englanniksi, jolloin kenttään avautuu pudotusvalikko, josta voit valita kielen. Merkistökoodausta ei tarvitse valita.
-4. Tallenna metatiedot. Tekstikenttiin tulee vaihtoehtoiset tekstikentät valitsemillasi kielillä.
