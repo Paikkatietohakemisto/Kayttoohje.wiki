@@ -1,5 +1,6 @@
 ## Sisällysluettelo
 
+1. [Standardi on muuttunut](#standardi-on-muuttunut)
 1. [Luo uusi metatietodokumentti](#luo-uusi-metatietodokumentti)
 1. [Muokkaa olemassa olevaa metatietodokumenttia](#muokkaa-olemassaolevaa-metatietodokumenttia)
 1. [Täytä metatiedot](#täytä-metatiedot)
@@ -30,6 +31,7 @@ Päivitys lisää paikkatietoaineistojen ja palveluiden käyttöä ja parantaa n
 Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](http://www.jhs-suositukset.fi/suomi/jhs158) liitteessä 4. Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta. Saman kuvakkeen kautta voit halutessasi tutkia metatietoja myös XML-muodossa.
 
 **Huom!** Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](#tallenna-ja-julkaise-metatiedot) tekemäsi muutokset lopuksi (ja tasaisin väliajoin). Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
+***
 
 ## Luo uusi metatietodokumentti
 
