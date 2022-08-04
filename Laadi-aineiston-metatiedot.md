@@ -13,6 +13,7 @@
    * [Käytön ja saatavuuden rajoitteet](#käytön-ja-saatavuuden-rajoitteet)
    * [Vastuuorganisaatio](#vastuuorganisaatio)
    * [Metatiedon metatiedot](#metatiedon-metatiedot)
+   * Näytekuva metatietoihin](#näytekuva-metatietoihin)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
 1. [Metatiedot muilla kielillä](#metatiedot-muilla-kielillä)
 
@@ -327,6 +328,17 @@ Huom! Muistathan täyttää myös [vastuuorganisaation](https://github.com/Paikk
 **Metatiedon päiväys** on viimeisin ajankohta, jolloin metatietodokumenttia on päivitetty. Paikkatietohakemisto päivittää sen automaattisesti.
 
 **Metatiedon kieli** on kieli, jolla metatietodokumentti on laadittu. "Aineiston metatiedot (mallipohja)" -mallipohjassa se on oletusarvoisesti suomi ("fin"). Voit tarvittaessa vaihtaa kieleksi ruotsin "swe" tai englannin "eng". Jos haluat laatia metatiedot usealla kielellä, tutustu [erilliseen ohjeeseen](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia#metatiedot-usealla-kielellä).
+
+## Näytekuva metatietoihin
+Jos haluat lisätä metatietodokumenttiin näytekuvan, toimi näin:
+1. Klikkaa muokkausnäkymän oikeassa yläkulmassa Liittyvät resurssit → Lisää → Linkki www-sivulle tai kuvaan ja valitse Lisää näytekuva.
+2. Kirjoita näytekuvan URL-osoite, hae tiedosto koneeltasi tai raahaa tiedosto "Lisää tiedosto" -ruutuun.
+3. Tarkista, että vasemmassa palstassa näkyy kuvan URL-osoite ja esikatselukuva.
+4. Kirjoita kuvan nimi tekstikenttään.
+5. Paina "Lisää linkki".
+6. Paina "Tallenna metatiedot".
+Kun olet lisännyt näytekuvan, paina "Tallenna metatiedot", niin kuva tulee näkyviin metatietodokumenttiin.
+Sivulla on myös mahdollista tehdä kuva aineistoon liittyvien katselupalvelujen perusteella. Tämän toiminta on kuitenkin epävarmaa, ja siksi emme suosittele käyttämään sitä.
 
 ***
 
