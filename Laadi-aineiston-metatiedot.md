@@ -329,6 +329,8 @@ Huom! Muistathan täyttää myös [vastuuorganisaation](https://github.com/Paikk
 
 **Metatiedon kieli** on kieli, jolla metatietodokumentti on laadittu. "Aineiston metatiedot (mallipohja)" -mallipohjassa se on oletusarvoisesti suomi ("fin"). Voit tarvittaessa vaihtaa kieleksi ruotsin "swe" tai englannin "eng". Jos haluat laatia metatiedot usealla kielellä, tutustu [erilliseen ohjeeseen](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia#metatiedot-usealla-kielellä).
 
+***
+
 ## Näytekuva metatietoihin
 Jos haluat lisätä metatietodokumenttiin näytekuvan, toimi näin:
 1. Klikkaa muokkausnäkymän oikeassa yläkulmassa Liittyvät resurssit → Lisää → Linkki www-sivulle tai kuvaan ja valitse Lisää näytekuva.
