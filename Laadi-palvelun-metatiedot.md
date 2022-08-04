@@ -16,6 +16,7 @@
    * [Vastuuorganisaatio](#vastuuorganisaatio)
    * [Metatiedon metatiedot](#metatiedon-metatiedot)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
+1. [Metatiedot muilla kielillä](#metatiedot-muilla-kielillä)
 
 ***
 
@@ -361,6 +362,7 @@ Nyt metatietodokumentti näkyy julkisena kaikille ja se voidaan hakurajapintapal
 Jos haluat perua metatietodokumentin julkaisun, valitse viimeisessä vaiheessa "Julkaise" sijaan "Peru julkaisu".
 
 *** Metatiedot muilla kielillä
+
 1. Siirry muokkausnäkymässä metatietodokumentin loppuun.
 1. Klikkaa plus-painiketta "Vaihtoehtoinen kieli metatiedoille" -tekstin vieressä.
 1. Ala kirjoittaa hakukenttään kielen nimeä englanniksi, jolloin kenttään avautuu pudotusvalikko, josta voit valita kielen. Merkistökoodausta ei tarvitse valita.
