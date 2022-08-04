@@ -127,8 +127,7 @@ Jos haluat lisätä kieliversion, siirry muokkausnäkymässä metatietodokumenti
 
 Resurssin kieli on pakollinen tieto, jos aineistossa on tekstisisältöä.
 
-**Huom!** Metatietodokumentin kieli on eri asia kuin resurssin kieli. Sille on oma elementtinsä metatietodokumentin lopussa. Monikielisille metatiedoille on erillinen ohje.
-### Metatiedot muilla kielillä 
+**Huom!** Metatietodokumentin kieli on eri asia kuin resurssin kieli. Sille on oma elementtinsä metatietodokumentin lopussa. 
 
 #### (T) Sijaintitiedon esitystapa 
 
@@ -174,7 +173,7 @@ Pakolliset ja suositellut avainsanat asiasanastoittain:
 
 #### GEMET - INSPIRE themes, version 1.0
 
-Valitse aineistoa parhaiten kuvaava INSPIRE-teema (esimerkiksi Maankäyttö). INSPIRE-teemat on kuvattu [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo).
+Valitse aineistoa parhaiten kuvaava INSPIRE-teema (esimerkiksi Maankäyttö). INSPIRE-teemat on kuvattu [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan.
 
 Suosittelemme valitsemaan ainoastaan yhden teeman, joka on vastaava kuin aineiston teema Kansallisessa aineistoluettelossa. Tämä helpottaa huomattavasti INSPIRE-seurantaa ja -raportointia, kun aineisto näkyy teemajaotelluissa listauksissa vain kerran.   
 
@@ -188,11 +187,11 @@ Valitse "Suomi", maakunnan nimi (esimerkiksi Etelä-Pohjanmaa) tai kunnan nimi (
 
 #### Paikkatietohakemiston asiasanasto
 
-Valitse _avoindata.fi_, jos aineisto on avoimesti saatavilla. Suosittelemme tällöin käyttämään avoimille aineistoille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
+Valitse _avoindata.fi_, jos aineisto on avoimesti saatavilla. Aineisto on avointa, mikäli siihen ei liity saatavuusehtoja ja siihen sovelletaan avoimen datan lisenssiä kuten CC BY 4.0, joka mahdollistaa myös kaupallista käyttöä. Suosittelemme käyttämään avoimille aineistoille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
 
-Valitse _Ei-Inspire_, jos aineisto ei kuulu INSPIRE-direktiivin piiriin.
+Valitse _Ei-Inspire_, jos aineisto ei kuulu INSPIRE-direktiivin piiriin. Katso [kuntien INSPIRE-velvoitteet](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/inspire-velvoitetulle#kunnat).
 
-Voit vapaasti käyttää myös muita [Paikkatietohakemiston asiasanaston](https://www.paikkatietohakemisto.fi/asiasanasto/) avainsanoja.
+Suosittelemme käyttämään myös muita [Paikkatietohakemiston asiasanaston](https://www.paikkatietohakemisto.fi/asiasanasto/) avainsanoja.
 
 #### Muut asiasanastot
 
