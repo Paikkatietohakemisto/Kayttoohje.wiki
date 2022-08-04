@@ -331,7 +331,8 @@ Huom! Muistathan täyttää myös [vastuuorganisaation](https://github.com/Paikk
 
 ***
 
-## Näytekuva metatietoihin
+### Näytekuva metatietoihin
+
 Jos haluat lisätä metatietodokumenttiin näytekuvan, toimi näin:
 1. Klikkaa muokkausnäkymän oikeassa yläkulmassa Liittyvät resurssit → Lisää → Linkki www-sivulle tai kuvaan ja valitse Lisää näytekuva.
 2. Kirjoita näytekuvan URL-osoite, hae tiedosto koneeltasi tai raahaa tiedosto "Lisää tiedosto" -ruutuun.
