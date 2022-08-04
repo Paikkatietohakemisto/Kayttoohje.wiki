@@ -13,7 +13,7 @@
    * [Käytön ja saatavuuden rajoitteet](#käytön-ja-saatavuuden-rajoitteet)
    * [Vastuuorganisaatio](#vastuuorganisaatio)
    * [Metatiedon metatiedot](#metatiedon-metatiedot)
-   * Näytekuva metatietoihin](#näytekuva-metatietoihin)
+   * [Näytekuva metatietoihin](#näytekuva-metatietoihin)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
 1. [Metatiedot muilla kielillä](#metatiedot-muilla-kielillä)
 
