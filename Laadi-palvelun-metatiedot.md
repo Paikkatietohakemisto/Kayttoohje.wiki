@@ -359,3 +359,9 @@ Tallennuksen jälkeen julkaise metatiedot:
 Nyt metatietodokumentti näkyy julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla julkaista muissa [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunassa](http://www.paikkatietoikkuna.fi).
 
 Jos haluat perua metatietodokumentin julkaisun, valitse viimeisessä vaiheessa "Julkaise" sijaan "Peru julkaisu".
+
+Metatiedot muilla kielillä
+1. Siirry muokkausnäkymässä metatietodokumentin loppuun.
+1. Klikkaa plus-painiketta "Vaihtoehtoinen kieli metatiedoille" -tekstin vieressä.
+1. Ala kirjoittaa hakukenttään kielen nimeä englanniksi, jolloin kenttään avautuu pudotusvalikko, josta voit valita kielen. Merkistökoodausta ei tarvitse valita.
+1. Tallenna metatiedot. Tekstikenttiin tulee vaihtoehtoiset tekstikentät valitsemillasi kielillä.
