@@ -7,7 +7,6 @@
 1. [Validoi metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoi-metatiedot)   
 1. [Tulkitse aineistojen validoinnin tulokset](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineistojen-validoinnin-tulokset)
 1. [Tulkitse palvelujen validoinnin tulokset](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Palvelujen-validoinnin-tulokset)
-1. [Lisää toiminnallisuuksia](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia)
 1. [Hae metatietoja](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Hae-metatietoja)
 1. [Tuo metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Tuo-metatiedot-omalta-palvelimeltasi)
 
