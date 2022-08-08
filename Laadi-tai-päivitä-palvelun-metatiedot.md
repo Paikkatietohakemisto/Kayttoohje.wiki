@@ -1,8 +1,8 @@
 ## Sisällysluettelo
 
 1. [Luo uusi metatietodokumentti](#luo-uusi-metatietodokumentti)
-1. [Muokkaa olemassaolevaa metatietodokumenttia](#muokkaa-olemassaolevaa-metatietodokumenttia)
-1. [Täytä metatiedot](#täytä-metatiedot)
+1. [Muokkaa olemassa olevaa metatietodokumenttia](#muokkaa-olemassaolevaa-metatietodokumenttia)
+1. [Täytä / tarkista metatiedot](#täytä-/-tarkista-metatiedot)
    * [Yksilöiminen](#yksilöiminen)
    * [Luokittelu](#luokittelu)
    * [Avainsanat](#avainsanat)
