@@ -223,7 +223,7 @@ Paikkatietohakemistossa on käytettävissä myös muita asiasanastoja. Löydät 
 
 ***
 
-### (T) Maantieteellinen kattavuus
+### (P) Maantieteellinen kattavuus
 
 Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella.
 Klikkaa + Maantieteellinen kattavuus (bounding box). Voit määritellä maantieteellisen kattavuuden joko
@@ -236,7 +236,7 @@ Maantieteellinen kattavuus on pakollinen tieto.
 
 ***
 
-### (T) Aikaviite
+### (P) Aikaviite
 
 Palvelulle on aina määriteltävä luontipäivä, viimeisin päivitysajankohta tai julkaisupäivä. Tämä tieto määritellään **Päiväys**-kentässä.  
 
@@ -253,7 +253,7 @@ Muista poistaa ajallinen kattavuus, jos et ole määritellyt päivämääriä. P
 
 ***
 
-### Sääntöjenmukaisuus
+### (P) Sääntöjenmukaisuus
 
 Sääntöjenmukaisuus kertoo, onko palvelu [INSPIRE-vaatimusten](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tietotuotteet) mukainen. 
 
@@ -295,7 +295,7 @@ Huom! Jos metatietodokumenttisi on monikielinen, ei elementtiryhmän tietojen mu
 
 ***
 
-### (T) Käytön ja saatavuuden rajoitteet
+### (P) Käytön ja saatavuuden rajoitteet
 
 Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita ovat saatavuuden rajoitteet ja käyttörajoitteet. 
 
@@ -321,7 +321,7 @@ Jos mikään annetuista käyttövaihtoehdoista ei sovellu aineistolle, lähetä 
 
 ***
 
-### (T) Vastuuorganisaatio
+### (P) Vastuuorganisaatio
 
 Vastuuorganisaatio on palvelun luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
 
@@ -337,7 +337,7 @@ Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaati
 
 ***
 
-#### (T) Metatiedon tiedot
+#### (P) Metatiedon tiedot
 
 Metatiedon tiedot antavat tietoa metatietodokumentista, jota olet juuri laatimassa.
 
