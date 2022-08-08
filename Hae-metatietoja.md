@@ -4,6 +4,8 @@ Voit hakea paikkatietoaineistoja ja -palveluja Paikkatietohakemiston hakusivulla
 
 Paikkatietohakemiston pääasiallinen käyttötarkoitus on kuitenkin metatietojen laatiminen. Siksi suosittelemme käyttämään muita [tiedonhakupalveluja](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunaa](http://www.paikkatietoikkuna.fi), paikkatietojen hakemiseen.
 
+***
+
 ### Hae hakusanalla
 Kirjoita etusivulla olevaan hakukenttään sana, jolla haluat hakea. Haku kohdistuu aineiston tai palvelun nimeen, tiivistelmään, avainsanoihin tai organisaation nimeen.
 
@@ -11,9 +13,13 @@ Hakusanan voi katkaista *-merkillä. Esimerkiksi hakusanalla "Helsin*" löytyvä
 
 Kun olet kirjoittanut hakusanan, paina suurennuslasi-painiketta.
 
+***
+
 ### Hae kaikki metatiedot
 
 Jätä hakukenttä tyhjäksi ja paina suurennuslasi-painiketta.
+
+***
 
 ### Hae teemoittain
 
@@ -21,9 +27,13 @@ Etusivulla on listattu aiheluokat ja palvelutyypit. Valitse aiheluokka tai palve
 
 Luku painikkeen oikeassa yläkulmassa kertoo, kuinka monta paikkatietoaineistoa tai -palvelua kyseiseen aiheluokkaan tai palvelutyyppiin kuuluu.
 
+***
+
 ### Hae uusimmat ja katsotuimmat
 
 Etusivun alalaidassa on listattuna viimeksi lisätyt ja katsotuimmat metatiedot. Ne päivittyvät automaattisesti, kun metatietoja lisätään tai kun niitä katsotaan.
+
+***
 
 ### Tarkenna hakua
 
@@ -36,6 +46,8 @@ Näiden hakuehtojen lisäksi sivun vasemmassa laidassa on **valintatyökalu**, j
 Voit myös **rajata hakualueen** oikeassa alakulmassa olevalta kartalta. Jos valitset "leikkaa", näytetään kaikki metatiedot, joiden kattavuusalue on osittain tai kokonaan rajaamasi alueen sisäpuolella. Jos valitset "sisältää", näytetään kaikki metatiedot, joiden kattavuusalue on kokonaan rajaamasi alueen sisäpuolella.
 
 Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
+
+***
 
 ### Näytä vain itse laatimani metatiedot 
 
