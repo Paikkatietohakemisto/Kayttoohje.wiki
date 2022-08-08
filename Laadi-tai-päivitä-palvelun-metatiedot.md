@@ -373,7 +373,9 @@ Nyt metatietodokumentti näkyy julkisena kaikille ja se voidaan hakurajapintapal
 
 Jos haluat perua metatietodokumentin julkaisun, valitse viimeisessä vaiheessa "Julkaise" sijaan "Peru julkaisu".
 
-### Metatiedot muilla kielillä
+***
+
+## Metatiedot muilla kielillä
 
 1. Siirry muokkausnäkymässä metatietodokumentin loppuun.
 1. Klikkaa plus-painiketta "Vaihtoehtoinen kieli metatiedoille" -tekstin vieressä.
