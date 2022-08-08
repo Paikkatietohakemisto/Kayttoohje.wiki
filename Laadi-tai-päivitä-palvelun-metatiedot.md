@@ -3,7 +3,7 @@
 1. [Standardi on muuttunut](#standardi-on-muuttunut)
 1. [Luo uusi metatietodokumentti](#luo-uusi-metatietodokumentti)
 1. [Muokkaa olemassa olevaa metatietodokumenttia](#muokkaa-olemassaolevaa-metatietodokumenttia)
-1. [Täytä / tarkista metatiedot](#täytä-/-tarkista-metatiedot)
+1. [Täytä / päivitä metatiedot](#täytä-/-päivitä-metatiedot)
    * [Yksilöiminen](#yksilöiminen)
    * [Luokittelu](#luokittelu)
    * [Avainsanat](#avainsanat)
@@ -80,7 +80,7 @@ Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suositukse
 #### Tiedostotunniste
 Muodostuu automaattisesti
 
-#### (T) Nimi
+#### (P) Nimi
 
 Kirjoita tähän palvelun nimi. Se voi olla esimerkiksi "Turun WMS-palvelu" tai "Karttapaikka". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja. Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämäärään.
 
@@ -88,7 +88,7 @@ Nimi on pakollinen tieto.
 
 Huom! Jos käytät mallipohjaa, korvaa mallipohjan nimi palvelun nimellä.
 
-#### (T) Resurssin tiivistelmä 
+#### (P) Resurssin tiivistelmä 
 
 Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä palvelun sisällöstä. Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä. Kun päivität tietoja, tarkista, että tiivistelmä on ajan tasalla.
 
@@ -99,13 +99,13 @@ Palvelun käyttö [ON / EI OLE] maksutonta [JA VAATII / EIKÄ VAADI] autentikoin
 
 Tiivistelmä on pakollinen tieto.
 
-#### (T) Resurssin tyyppi
+#### (P) Resurssin tyyppi
 
 Valitse "palvelu". Palvelujen mallipohjissa tämä on oletusarvoisesti valittuna.
 
 Resurssin tyyppi on pakollinen tieto.
 
-#### (T) Resurssin osoite 
+#### (P) Resurssin osoite 
 
 Resurssin osoite on linkki palveluun. Kirjoita linkki tekstikenttään. Linkki on yleensä rajapintapalvelun (esim. WMS) osoite Get Capabilities muodossa. Lisää tarvittaessa ?request=GetCapabilities&service=WMS tai ?request=GetCapabilities&service=WFS osoitteen perään. 
 
@@ -132,7 +132,7 @@ Koordinaattijärjestelmä on *pakollinen tieto paikkatietopalveluille*. Muille p
 
 ### Luokittelu
 
-#### (T) Paikkatietopalvelun tyyppi
+#### (P) Paikkatietopalvelun tyyppi
 
 Valitse Palvelutyyppi-elementin "Suositellut arvot" listalta sopiva arvo:
 * Katselupalvelu: Katselupalvelu (INSPIRE) >> view
@@ -145,7 +145,7 @@ Paikkatietopalvelun tyyppi on pakollinen tieto.
 
 ***
 
-### (T) Liitännäisresurssi
+### (P) Liitännäisresurssi
 
 Liitännäisresurssi on linkki kuvailtavan palvelun kautta saatavilla olevan aineisto(je)n metatietoihin. 
 
@@ -160,7 +160,7 @@ Vähintään yksi liitännäisresurssi on pakollinen tieto. Jos palvelu tarjoaa 
 
 ***
 
-### (T) Avainsanat
+### (P) Avainsanat
 
 Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla "Hae avainsanoja" ja valitse pudotusvalikosta sopiva vaihtoehto. Jos asiasanastoja puuttuu, löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta "Kaikki JHS158/ISO19139 -elementit. Avautuvan sivun puolivälissä on painike "Lisää asiasanastosta". Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
