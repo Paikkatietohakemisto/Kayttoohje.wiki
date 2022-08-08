@@ -6,7 +6,7 @@ Paikkatietohakemiston pääasiallinen käyttötarkoitus on kuitenkin metatietoje
 
 ***
 
-### Hae hakusanalla
+## Hae hakusanalla
 Kirjoita etusivulla olevaan hakukenttään sana, jolla haluat hakea. Haku kohdistuu aineiston tai palvelun nimeen, tiivistelmään, avainsanoihin tai organisaation nimeen.
 
 Hakusanan voi katkaista *-merkillä. Esimerkiksi hakusanalla "Helsin*" löytyvät kaikki paikkatietoaineistot ja -palvelut, joiden metatiedoissa on Helsin-alkuinen sana.
@@ -15,13 +15,13 @@ Kun olet kirjoittanut hakusanan, paina suurennuslasi-painiketta.
 
 ***
 
-### Hae kaikki metatiedot
+## Hae kaikki metatiedot
 
 Jätä hakukenttä tyhjäksi ja paina suurennuslasi-painiketta.
 
 ***
 
-### Hae teemoittain
+## Hae teemoittain
 
 Etusivulla on listattu aiheluokat ja palvelutyypit. Valitse aiheluokka tai palvelutyyppi ja klikkaa kyseistä painiketta. Näin pääset selaamaan valinnan mukaisia paikkatietoaineistoja tai -palveluja. Aiheluokka tai palvelutyyppi määräytyy sen mukaan, mitä tiedontuottaja on tallentanut kyseiseen metatietoelementtiin.
 
@@ -29,13 +29,13 @@ Luku painikkeen oikeassa yläkulmassa kertoo, kuinka monta paikkatietoaineistoa 
 
 ***
 
-### Hae uusimmat ja katsotuimmat
+## Hae uusimmat ja katsotuimmat
 
 Etusivun alalaidassa on listattuna viimeksi lisätyt ja katsotuimmat metatiedot. Ne päivittyvät automaattisesti, kun metatietoja lisätään tai kun niitä katsotaan.
 
 ***
 
-### Tarkenna hakua
+## Tarkenna hakua
 
 Jos ylläkuvatut hakutoiminnot eivät riitä, voit suodattaa hakutuloksia hakuehtojen avulla. Pääset siihen klikkaamalla Hae metatietoja -tekstiä etusivun ylälaidassa tai jättämällä tekstin tyhjäksi hakukentässä ja klikkaamalla suurennuslasia.
 
@@ -49,7 +49,7 @@ Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
 
 ***
 
-### Näytä vain itse laatimani metatiedot 
+## Näytä vain itse laatimani metatiedot 
 
 1. Kirjaudu Paikkatietohakemistoon
 1. Valitse sivun ylälaidasta "Metatiedon laatijalle" ja edelleen "Muokkaa metatietoja"
