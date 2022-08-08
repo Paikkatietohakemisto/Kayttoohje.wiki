@@ -16,6 +16,7 @@
    * [Metatiedon metatiedot](#metatiedon-metatiedot)
    * [Näytekuva](#näytekuva)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
+1. [Metatiedot muilla kielillä](#metatiedot-muilla-kielillä)
 
 ***
 
