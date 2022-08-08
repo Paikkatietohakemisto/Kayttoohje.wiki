@@ -67,7 +67,7 @@ Muodostuu automaattisesti
 
 #### Nimi
 
-Kirjoita tähän palvelun nimi. Se voi olla esimerkiksi "Turun WMS-palvelu" tai "Karttapaikka". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja.
+Kirjoita tähän palvelun nimi. Se voi olla esimerkiksi "Turun WMS-palvelu" tai "Karttapaikka". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja. Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämäärään.
 
 Nimi on pakollinen tieto.
 
@@ -75,7 +75,7 @@ Huom! Jos käytät mallipohjaa, korvaa mallipohjan nimi palvelun nimellä.
 
 #### Resurssin tiivistelmä 
 
-Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä palvelun sisällöstä. Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä.
+Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä palvelun sisällöstä. Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä. Kun päivität tietoja, tarkista, että tiivistelmä on ajan tasalla.
 
 Esimerkkipohja tiivistelmälle (korvaa []-sulkeissa olevat tiedot):
 
@@ -92,7 +92,7 @@ Resurssin tyyppi on pakollinen tieto.
 
 #### Resurssin osoite 
 
-Resurssin osoite on linkki palveluun. Kirjoita linkki tekstikenttään.
+Resurssin osoite on linkki palveluun. Kirjoita linkki tekstikenttään. Linkki on yleensä rajapintapalvelun (esim. WMS) osoite Get Capabilities muodossa. Lisää tarvittaessa ?request=GetCapabilities&service=WMS tai ?request=GetCapabilities&service=WFS osoitteen perään. 
 
 Valitse Suositellut arvot -listalta palvelua kuvaava arvo:
 * Katselupalvelu: WMS-palvelu tai WMTS-palvelu
@@ -153,7 +153,7 @@ Pakolliset ja suositellut avainsanat asiasanastoittain:
 
 #### Paikkatietopalvelut
 
-Valitse sopiva avainsana. Suosittelemme käyttämään seuraavia avainsanoja:
+Valitse sopivin vaihtoehto. Suosittelemme käyttämään seuraavia avainsanoja:
 * Katselupalvelu: "Karttakuvapalvelu"
 * Latauspalvelu >> WFS: "Tietokohdepalvelu"
 * Latauspalvelu >> ATOM-syöte: "Tietotuotepalvelu"
@@ -165,7 +165,7 @@ Tämä avainsana on pakollinen.
 
 #### INSPIRE Service taxonomy
 
-Valitse sopiva avainsana. Suosittelemme käyttämään seuraavia avainsanoja:
+Valitse yksi avainsana. Suosittelemme käyttämään seuraavia avainsanoja:
 * Katselupalvelu: "infoMapAccessService"
 * Latauspalvelu >> WFS: "infoFeatureAccessService"
 * Latauspalvelu >> ATOM-syöte: "infoProductAccessService"
