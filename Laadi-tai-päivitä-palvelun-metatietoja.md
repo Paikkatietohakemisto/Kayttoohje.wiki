@@ -171,7 +171,7 @@ Valitse yksi avainsana. Suosittelemme käyttämään seuraavia avainsanoja:
 * Latauspalvelu >> ATOM-syöte: "infoProductAccessService"
 * Paikkatietopalvelu >> Karttapalvelu: "humanInteractionService"
 
-Avainsanan on oltava vastaava kuin Paikkatietopalvelu-avainsana (ks. edellinen kohta). Vastaavan "INSPIRE Service Taxonomy"-avainsanan saat klikkaamalla kyseistä Paikkatietopalvelu-avainsanaa komission sivuilla. "INSPIRE Service Taxonomy" on avautuvan verkkosivun URL-osoitteen viimeinen sana. 
+Avainsanan on oltava vastaava kuin Paikkatietopalvelu-avainsana (ks. edellinen kohta). Vastaavan "INSPIRE Service Taxonomy"-avainsanan saat klikkaamalla kyseistä Paikkatietopalvelu-avainsanaa [komission sivuilla](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). "INSPIRE Service Taxonomy" on avautuvan verkkosivun URL-osoitteen viimeinen sana. 
 
 Esimerkki:
 * Kuvattava palvelu: katselupalvelu
