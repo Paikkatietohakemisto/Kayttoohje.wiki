@@ -18,7 +18,7 @@
 
 ***
 
-### Standardi on muuttunut
+## Standardi on muuttunut
 
 Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Nämä kaikki metatietoelementit löytyvät "Aineiston metatiedot (mallipohja)"-nimisestä mallipohjasta valmiina.
 
