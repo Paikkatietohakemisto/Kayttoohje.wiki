@@ -1,5 +1,3 @@
-**Ohjetta päivitetään parhaillaan, joten se ei ole täysin ajan tasalla. Pahoittelemme tästä aiheutuvaa haittaa. Päivitys valmistuu viimeistään 23.6.2022.**
-
 ## Sisällysluettelo
 
 1. [Luo uusi metatietodokumentti](#luo-uusi-metatietodokumentti)
