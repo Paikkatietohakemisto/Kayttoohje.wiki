@@ -2,7 +2,7 @@
 
 1. [Standardi on muuttunut](#standardi-on-muuttunut)
 1. [Luo uusi metatietodokumentti](#luo-uusi-metatietodokumentti)
-1. [Muokkaa olemassa olevaa metatietodokumenttia](#muokkaa-olemassaolevaa-metatietodokumenttia)
+1. [Muokkaa olemassa olevaa metatietodokumenttia](#muokkaa-olemassa-olevaa-metatietodokumenttia)
 1. [Täytä / tarkista metatiedot](#Täytä-tarkista-metatiedot)
    * [Yksilöiminen](#yksilöiminen)
    * [Luokittelu](#Aineistojen-ja-palvelujen-luokittelu)
