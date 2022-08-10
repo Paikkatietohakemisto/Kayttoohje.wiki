@@ -24,7 +24,7 @@
 
 Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Nämä kaikki metatietoelementit löytyvät "Aineiston metatiedot (mallipohja)"-nimisestä mallipohjasta valmiina.
 
-Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Kesäkuussa 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. Jos olet laatinut metatietoja ennen tätä, päivitä niistä vähintään tässä ohjeessa T-kirjaimella (tarkista) merkityt kohdat.
+Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Kesäkuussa 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain.
 
 Päivitys lisää paikkatietoaineistojen ja palveluiden käyttöä ja parantaa niiden löydettävyyttä. Myös INSPIRE-seurantatulokset paranevat, sillä ne perustuvat Suomen osalta Paikkatietohakemistosta automaattisesti kerättyihin, validoinnin läpäisseisiin metatietoihin. Vanhan standardin mukaiset metatiedot eivät sitä läpäise.
    
@@ -66,7 +66,7 @@ Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suositukse
 #### Tiedostotunniste
 Muodostuu automaattisesti
 
-#### (T) Nimi
+#### Nimi
 
 Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi muotoa "Lahden opaskartta". Harkitse, voisiko aineiston nimi olla vastaava kuin [Kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja. Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämääriin.
 
@@ -74,13 +74,13 @@ Nimi on pakollinen tieto.
 
 **Huom!** Jos käytät mallipohjaa, korvaa mallipohjan nimi aineiston nimellä.
 
-#### (T) Resurssin tiivistelmä
+#### Resurssin tiivistelmä
 
 Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä siitä, millainen aineisto on kyseessä, miten usein sitä päivitetään ja millaisiin käyttötarkoituksiin se soveltuu. Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä. 
 
 Tiivistelmä on pakollinen tieto.
 
-#### (T) Resurssin tyyppi
+#### Resurssin tyyppi
 
 Valitse joko tietoaineisto tai tietoaineistosarja. Aineistojen mallipohjissa on oletusarvoisesti valittuna tietoaineisto.
 
@@ -90,7 +90,7 @@ Voit valita myös tietoaineistosarjana, jos tietoaineisto on osa laajempaa kokon
 
 Resurssin tyyppi on pakollinen tieto.
 
-#### (T) Resurssin osoite 
+#### Resurssin osoite 
 
 Resurssin osoite on linkki katselupalveluun, latauspalveluun tai verkkosivulle. Suosittelemme lisäämään linkit näihin kaikkiin kolmeen:
 1. **Katselupalvelu**: Katselupalvelu on rajapintapalvelu, jonka kautta aineisto on katseltavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa lisäämällä tarvittaessa ?request=GetCapabilities&service=WMS ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WMS-palvelu". 
@@ -107,7 +107,7 @@ Jos "Suositellut arvot"-listalta ei löydy sopivaa vaihtoehtoa, voit jättää v
 
 Resurssin osoite on pakollinen tieto, jos linkki on saatavilla.
 
-#### (T) Yksilöivä resurssitunniste
+#### Yksilöivä resurssitunniste
 
 Kirjoita tähän aineiston yksilöivä tunnus. Tunnus on 7-numeroinen merkkijono (esimerkiksi 1234567). Se on jokaisella aineistolla erilainen. Saat tunnuksen INSPIRE-sihteeristöltä lähettämällä sähköpostia osoitteeseen metatieto@maanmittauslaitos.fi.
 
@@ -115,7 +115,7 @@ Yksilöivä resurssitunniste on pakollinen tieto.
 
 **Huom!** Yksilöivä resurssitunniste päivittyy automaattisesti tallennettaessa metatiedot muotoon `http://www.paikkatiedot.fi...`. Älä kirjoita osoitetta tekstikenttään, vaan ainoastaan 7-numeroinen merkkijono.
 
-#### (T) Resurssin kieli 
+#### Resurssin kieli 
 
 Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. Mallipohjassa "Aineiston metatiedot (mallipohja)" on oletusarvoisesti valittuna suomi (fin). 
 
@@ -130,7 +130,7 @@ Resurssin kieli on pakollinen tieto, jos aineistossa on tekstisisältöä.
 
 **Huom!** Metatietodokumentin kieli on eri asia kuin resurssin kieli. Sille on oma elementtinsä metatietodokumentin lopussa. 
 
-#### (T) Sijaintitiedon esitystapa 
+#### Sijaintitiedon esitystapa 
 
 Sijaintitiedon esitystapa on tapa, jolla paikkatiedot esitetään esimerkiksi katselupalvelussa. Useimmiten se on joko "vektori" tai "rasteri".
 
@@ -139,7 +139,7 @@ Sijaintitiedon esitystapa on tapa, jolla paikkatiedot esitetään esimerkiksi ka
 
 Sijainnin esitystapa on pakollinen tieto. 
 
-#### (T) Koodaus
+#### Koodaus
 
 Koodaus määrittelee, miten aineisto on teknisesti toteutettu. Se voi olla esimerkiksi "ESRI Shapefile" tai "GML".
 
@@ -148,7 +148,7 @@ Koodaus määrittelee, miten aineisto on teknisesti toteutettu. Se voi olla esim
 
 Koodaustapa on pakollinen tieto. 
 
-#### (T) Vertausjärjestelmä
+#### Vertausjärjestelmä
 
 Valitse "Koordinaattijärjestelmä"-pudotusvalikosta tietoaineistossa käytetty koordinaattijärjestelmä. Se voi olla esimerkiksi "ETRS89-TM35FIN (E,N) (EPSG:3067)" ja "WGS84 (EPSG:4326)". Voit valita useita.
 
@@ -166,7 +166,7 @@ Koordinaattijärjestelmä on pakollinen tieto. Voi lisätä aineistolle useamman
 
 ***
 
-### (T) Avainsanat
+### Avainsanat
 
 Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla "Hae avainsanoja" ja valitse pudotusvalikosta sopiva vaihtoehto. Jos asiasanastoja puuttuu, löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta "Kaikki JHS158/ISO19139 -elementit. Avautuvan sivun puolivälissä on painike "Lisää asiasanastosta". Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
@@ -182,7 +182,7 @@ Valitse aineistoa parhaiten kuvaava INSPIRE-teema (esimerkiksi Maankäyttö). IN
 
 Suosittelemme valitsemaan ainoastaan yhden teeman, joka on vastaava kuin aineiston teema Kansallisessa aineistoluettelossa. Tämä helpottaa huomattavasti INSPIRE-seurantaa ja -raportointia, kun aineisto näkyy teemajaotelluissa listauksissa vain kerran.   
 
-#### (T) Alueellinen laajuus 
+#### Alueellinen laajuus 
 
 Valitse _kansallinen_ tai _alueellinen_. Kansallinen aineisto kattaa koko Suomen alueen. Alueellinen aineisto kattaa pienemmän alueen, kuten kunnan tai maakunnan alueen. Voit halutessasi valita myös muita avainsanoja tästä asiasanastosta.
 
@@ -204,7 +204,7 @@ Paikkatietohakemistossa on käytettävissä myös muita asiasanastoja. Löydät 
 
 ***
 
-### (T) Maantieteellinen kattavuus
+### Maantieteellinen kattavuus
 
 Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella.
 
@@ -218,7 +218,7 @@ Maantieteellinen kattavuus on pakollinen tieto. Voit valita useampia minimisuora
 
 ***
 
-### (T) Aikaviite
+### Aikaviite
 
 Aineistolle on aina määriteltävä luontipäivä, viimeisin päivitysajankohta tai julkaisupäivä. Tämä tieto määritellään **Päiväys**-kentässä.
 
@@ -237,7 +237,7 @@ Muista poistaa ajallinen kattavuus, jos et ole määritellyt päivämääriä. P
 
 ### Laatutiedot
 
-#### (T) Historiatieto
+#### Historiatieto
 
 Kirjoita vapaamuotoinen kuvaus aineiston luontiprosessista ja laadusta. Voit kertoa lisäksi muun muassa laadunvarmistuksesta, version virallisuudesta ja aineiston oikeudellisesta merkityksestä. Jos käytät lyhenteitä, muistathan selittää ne.
 
@@ -261,7 +261,7 @@ Sijaintitiedon erotuskyky on pakollinen tieto, jos se on määriteltävissä. Vo
 
 ***
 
-### (T) Sääntöjenmukaisuus
+### Sääntöjenmukaisuus
 
 Sääntöjenmukaisuus kertoo, onko aineisto [INSPIRE-tietotuotemäärittelyjen](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tietotuotteet) mukainen. 
 
@@ -289,7 +289,7 @@ Huom! Jos metatietodokumenttisi on monikielinen, ei elementtiryhmän tietojen mu
 
 ***
 
-### (T) Käytön ja saatavuuden rajoitteet
+### Käytön ja saatavuuden rajoitteet
 
 Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita ovat saatavuuden rajoitteet ja käyttörajoitteet.
 
@@ -313,7 +313,7 @@ Jos et löydä käyttörajoituksista sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-
 
 ***
 
-### (T) Vastuuorganisaatio(t)
+### Vastuuorganisaatio(t)
 
 Vastuuorganisaatio on aineiston luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
 
@@ -328,7 +328,7 @@ Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaati
 
 ***
 
-### (T) Metatiedon tiedot
+### Metatiedon tiedot
 
 Metatiedon metatiedot antavat tietoa metatietodokumentista, jota olet juuri laatimassa.
 
