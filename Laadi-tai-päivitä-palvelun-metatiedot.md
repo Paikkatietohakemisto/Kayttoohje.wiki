@@ -11,7 +11,7 @@
    * [Aikaviite](#aikaviite)
    * [Laatu](#laatutiedot)
    * [Sääntöjenmukaisuus](#sääntöjenmukaisuus)
-   * [Saatavuus- ja käyttörajoitteet](#käytön-ja-saatavuuden-rajoitteet)
+   * [Käytön ja saatavuuden rajoitteet](#käytön-ja-saatavuuden-rajoitteet)
    * [Vastuuorganisaatio](#vastuuorganisaatio)
    * [Metatiedon tiedot](#metatiedon-tiedot)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
