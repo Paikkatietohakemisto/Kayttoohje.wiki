@@ -342,7 +342,7 @@ Määrittele seuraavat tiedot:
 
 Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation "+"-painikkeella.
 
-**Huom!** Muistathan täyttää myös [metatiedon yhteystahon](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-yhteystaho) tiedot.
+**Huom!** Muistathan täyttää myös metatiedon yhteystahon tiedot.
 
 ***
 
@@ -356,7 +356,7 @@ Metatiedon yhteystaho on organisaatio, joka on vastuussa metatietodokumentin laa
 * **Sähköposti:** Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
 * **Rooli:** Roolin on oltava aina "yhteystaho" (pointOfContact). Se on mallipohjassa oletusarvoisesti.
 
-**Huom!** Muistathan täyttää myös [vastuuorganisaation](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vastuuorganisaatio) tiedot.
+**Huom!** Muistathan täyttää myös vastuuorganisaation tiedot.
 
 **Päiväys** on viimeisin ajankohta, jolloin metatietodokumenttia on päivitetty. Paikkatietohakemisto päivittää sen automaattisesti.
 
