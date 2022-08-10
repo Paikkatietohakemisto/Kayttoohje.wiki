@@ -11,13 +11,13 @@ Jos ohjekaan ei auta, älä hakkaa päätäsi seinään, vaan lähetä meille s�
 ### General requirements (Yleiset vaatimukset)
 
 Kohta: md common req C.1: XML Schema <br/>
-Ohje: Tarkista, että metatietolomakkeeseen ei ole jäänyt kenttiä täyttämättä. Usein esimerkiksi [aikaviite](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-p%C3%A4ivit%C3%A4-aineiston-metatiedot#aikaviite) on saattanut jäädä täydentämättä. Jos et keksi, mistä virheilmoitus johtuu, ota yhteyttä INSPIRE-sihteeristöön.
+Ohje: Tarkista, että metatietolomakkeeseen ei ole jäänyt kenttiä täyttämättä. Usein esimerkiksi [aikaviite](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#aikaviite) on saattanut jäädä täydentämättä. Jos et keksi, mistä virheilmoitus johtuu, ota yhteyttä INSPIRE-sihteeristöön.
 
 Kohta: md common req C.2: Root Element <br/>
 Ohje: Tätä virhettä ei pitäisi Paikkatietohakemiston metatiedoilla ilmetä. Jos virheilmoitus kuitenkin on, etkä keksi, mistä virheilmoitus johtuu, ota yhteyttä INSPIRE-sihteeristöön.
 
 Kohta: md common req c.5: Language Code <br/>
-Ohje: Tarkista, että [metatiedon kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#metatiedon-kieli) ja [resurssin kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#metatiedon-kieli) on ilmoitettu oikein.
+Ohje: Tarkista, että [metatiedon kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#metatiedon-kieli) ja [resurssin kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#resurssin-kieli) on ilmoitettu oikein.
 
 Kohta: md common req C.6: Metadata Point of Contact <br/>
 Ohje: Tarkista, että [metatiedon yhteystaho](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#metatiedon-yhteystaho) on ilmoitettu oikein.
@@ -55,10 +55,10 @@ Kohta: md common req C.16: Group Keywords by CV <br/>
 Ohje: Tarkista, että samasta asiasanastosta peräisin olevat avainsanat on ryhmitelty saman asiasanaston alle. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#avainsanat).
 
 Kohta: md common req C.17: Limitations on Public Access <br/>
-Ohje: Tarkista, että julkisen saatavuuden rajoitteet on ilmoitettu oikein. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#saatavuuden-ja-käytön-rajoitteet).
+Ohje: Tarkista, että julkisen saatavuuden rajoitteet on ilmoitettu oikein. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#käytön-ja-saatavuuden-rajoitteet).
 
 Kohta: md common req C.18: Limitations on Public Access <br/>
-Ohje: Tarkista, että käytön rajoitteet on ilmoitettu oikein. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#saatavuuden-ja-käytön-rajoitteet).
+Ohje: Tarkista, että käytön rajoitteet on ilmoitettu oikein. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#käytön-ja-saatavuuden-rajoitteet).
 
 Kohta: md common req C.19: Geographical Bounding Box <br/>
 Ohje: Tarkista, että maantieteellinen kattavuus on ilmoitettu minimisuorakaiteena. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#maantieteellinen-kattavuus).
@@ -129,7 +129,7 @@ Ohje: Tarkista, että [vertausjärjestelmä](https://github.com/Paikkatietohakem
 ### Identification (Yksilöiminen)
 
 Kohta: md isdss 2.4: Spatial Representation Type <br/>
-Ohje: Tarkista, että [sijainnin esitystapa](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#sijainnin-esitystapa) on ilmoitettu oikein.
+Ohje: Tarkista, että [sijaintitiedon esitystapa](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#sijaintitiedon-esitystapa) on ilmoitettu oikein.
 
 Kohta: md isdss 2.5: Character Encoding 
 
