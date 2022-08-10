@@ -312,8 +312,6 @@ Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita 
 
 Huom! Rajoitustietojen esittämistapa on muuttunut keväällä 2020. Jos olet päivittänyt näitä tietoja ennen sitä, poista ensin olemassa olevat rajoitustiedot painamalla "Poista kaikki rajoitustiedot" -painiketta. Jos haluat säilyttää vanhat tiedot, voit katsoa [videolta](https://youtu.be/EEcL4KtTNok), miten saat tiedot tallennettua uusien vaatimusten mukaisesti. Helpoin tapa saada rajoitteet korjattua on poistaa kaikki nykyiset rajoitteet ja valita sen jälkeen alasvetovalikoista sopivimmat vaihtoehdot.
 
-Jos on tarpeen säilyttää jokin olemassa oleva tieto, katso tästä [videosta](https://www.youtube.com/watch?v=EEcL4KtTNok), miten saat päivitettyä ko. tiedot uusien vaatimusten mukaisiksi.
-
 **Saatavuuden rajoitteet** kertovat, onko aineisto julkista saatavuutta rajoitettu.
 
 1. Klikkaa "+ Saatavuuden rajoitteet" -painiketta.
