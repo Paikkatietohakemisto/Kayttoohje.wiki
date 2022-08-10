@@ -23,7 +23,7 @@
 
 Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Nämä kaikki metatietoelementit löytyvät "Palvelun metatiedot (mallipohja)"-nimisestä mallipohjasta valmiina.
 
-Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Kesäkuussa 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. Jos olet laatinut metatietoja ennen tätä, päivitä niistä vähintään tässä ohjeessa P-kirjaimella (päivitä) merkityt kohdat.
+Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Kesäkuussa 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain.
 
 Päivitys lisää paikkatietoaineistojen ja palveluiden käyttöä ja parantaa niiden löydettävyyttä. Myös INSPIRE-seurantatulokset paranevat, sillä ne perustuvat Suomen osalta Paikkatietohakemistosta automaattisesti kerättyihin, validoinnin läpäisseisiin metatietoihin. Vanhan standardin mukaiset metatiedot eivät sitä läpäise.
 
@@ -80,7 +80,7 @@ Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suositukse
 #### Tiedostotunniste
 Muodostuu automaattisesti
 
-#### (P) Nimi
+#### Nimi
 
 Kirjoita tähän palvelun nimi. Se voi olla esimerkiksi "Turun WMS-palvelu" tai "Karttapaikka". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja. Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämäärään.
 
@@ -88,7 +88,7 @@ Nimi on pakollinen tieto.
 
 Huom! Jos käytät mallipohjaa, korvaa mallipohjan nimi palvelun nimellä.
 
-#### (P) Resurssin tiivistelmä 
+#### Resurssin tiivistelmä 
 
 Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä palvelun sisällöstä. Jos käytät lyhenteitä nimessä tai tiivistelmässä, muistathan selittää ne tiivistelmässä. Kun päivität tietoja, tarkista, että tiivistelmä on ajan tasalla.
 
@@ -99,13 +99,13 @@ Palvelun käyttö [ON / EI OLE] maksutonta [JA VAATII / EIKÄ VAADI] autentikoin
 
 Tiivistelmä on pakollinen tieto.
 
-#### (P) Resurssin tyyppi
+#### Resurssin tyyppi
 
 Valitse "palvelu". Palvelujen mallipohjissa tämä on oletusarvoisesti valittuna.
 
 Resurssin tyyppi on pakollinen tieto.
 
-#### (P) Resurssin osoite 
+#### Resurssin osoite 
 
 Resurssin osoite on linkki palveluun. Kirjoita linkki tekstikenttään. Linkki on yleensä rajapintapalvelun (esim. WMS) osoite Get Capabilities muodossa. Lisää tarvittaessa ?request=GetCapabilities&service=WMS tai ?request=GetCapabilities&service=WFS osoitteen perään. 
 
@@ -132,7 +132,7 @@ Koordinaattijärjestelmä on *pakollinen tieto paikkatietopalveluille*. Muille p
 
 ### Luokittelu
 
-#### (P) Paikkatietopalvelun tyyppi
+#### Paikkatietopalvelun tyyppi
 
 Valitse Palvelutyyppi-elementin "Suositellut arvot" listalta sopiva arvo:
 * Katselupalvelu: Katselupalvelu (INSPIRE) >> view
@@ -145,7 +145,7 @@ Paikkatietopalvelun tyyppi on pakollinen tieto.
 
 ***
 
-### (P) Liitännäisresurssi
+### Liitännäisresurssi
 
 Liitännäisresurssi on linkki kuvailtavan palvelun kautta saatavilla olevan aineisto(je)n metatietoihin. 
 
@@ -160,7 +160,7 @@ Vähintään yksi liitännäisresurssi on pakollinen tieto. Jos palvelu tarjoaa 
 
 ***
 
-### (P) Avainsanat
+### Avainsanat
 
 Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla "Hae avainsanoja" ja valitse pudotusvalikosta sopiva vaihtoehto. Jos asiasanastoja puuttuu, löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta "Kaikki JHS158/ISO19139 -elementit. Avautuvan sivun puolivälissä on painike "Lisää asiasanastosta". Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
@@ -227,7 +227,7 @@ Paikkatietohakemistossa on käytettävissä myös muita asiasanastoja. Löydät 
 
 ***
 
-### (P) Maantieteellinen kattavuus
+### Maantieteellinen kattavuus
 
 Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella.
 Klikkaa + Maantieteellinen kattavuus (bounding box). Voit määritellä maantieteellisen kattavuuden joko
@@ -240,7 +240,7 @@ Maantieteellinen kattavuus on pakollinen tieto.
 
 ***
 
-### (P) Aikaviite
+### Aikaviite
 
 Palvelulle on aina määriteltävä luontipäivä, viimeisin päivitysajankohta tai julkaisupäivä. Tämä tieto määritellään **Päiväys**-kentässä.  
 
@@ -257,7 +257,7 @@ Muista poistaa ajallinen kattavuus, jos et ole määritellyt päivämääriä. P
 
 ***
 
-### (P) Sääntöjenmukaisuus
+### Sääntöjenmukaisuus
 
 Sääntöjenmukaisuus kertoo, onko palvelu [INSPIRE-vaatimusten](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tietotuotteet) mukainen. 
 
@@ -299,7 +299,7 @@ Huom! Jos metatietodokumenttisi on monikielinen, ei elementtiryhmän tietojen mu
 
 ***
 
-### (P) Käytön ja saatavuuden rajoitteet
+### Käytön ja saatavuuden rajoitteet
 
 Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita ovat saatavuuden rajoitteet ja käyttörajoitteet. 
 
@@ -325,7 +325,7 @@ Jos mikään annetuista käyttövaihtoehdoista ei sovellu aineistolle, lähetä 
 
 ***
 
-### (P) Vastuuorganisaatio
+### Vastuuorganisaatio
 
 Vastuuorganisaatio on palvelun luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
 
@@ -341,7 +341,7 @@ Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaati
 
 ***
 
-#### (P) Metatiedon tiedot
+#### Metatiedon tiedot
 
 Metatiedon tiedot antavat tietoa metatietodokumentista, jota olet juuri laatimassa.
 
