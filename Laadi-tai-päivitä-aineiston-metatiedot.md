@@ -30,7 +30,7 @@ Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tu
 * yksilöivä tunniste
 * koodaus
 * koordinaattijärjestelmä
-* avainsanat
+* avainsanat (erityisesti alueellinen laajuus ja hallinnolliset yksiköt)
 * maantieteellinen kattavuus
 * sääntöjenmukaisuus
 * käytön ja saatavuuden rajoitteet
