@@ -23,10 +23,14 @@
 Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Nämä kaikki metatietoelementit löytyvät "Palvelun metatiedot (mallipohja)"-nimisestä mallipohjasta valmiina.
 
 Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Kesäkuussa 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
-* hallinnolliset yksiköt
-* maantieteellinen kattavuus
-* sääntöjenmukaisuus 
-* käytön ja saatavuuden rajoitteet.
+* palvelun nimi 
+* resurssin osoitteet
+* aineistojen ja palvelujen luokittelu
+* avainsanat
+* sääntöjenmukaisuus
+* käytön ja saatavuuden rajoitteet
+* vastuuorganisaatio
+* metatiedon tiedot
 
 Päivitys lisää paikkatietoaineistojen ja palveluiden käyttöä ja parantaa niiden löydettävyyttä. Myös INSPIRE-seurantatulokset paranevat, sillä ne perustuvat Suomen osalta Paikkatietohakemistosta automaattisesti kerättyihin, validoinnin läpäisseisiin metatietoihin. Vanhan standardin mukaiset metatiedot eivät sitä läpäise.
 
