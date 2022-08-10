@@ -12,8 +12,8 @@
    * [Laatu](#laatutiedot)
    * [Sääntöjenmukaisuus](#sääntöjenmukaisuus)
    * [Käytön ja saatavuuden rajoitteet](#käytön-ja-saatavuuden-rajoitteet)
-   * [Vastuuorganisaatio](#vastuuorganisaatio(t))
-   * [Metatiedon metatiedot](#metatiedon-tiedot)
+   * [Vastuuorganisaatio](#vastuuorganisaatio)
+   * [Metatiedon tiedot](#metatiedon-tiedot)
    * [Näytekuva](#näytekuva)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
 1. [Metatiedot muilla kielillä](#metatiedot-muilla-kielillä)
@@ -313,7 +313,7 @@ Jos et löydä käyttörajoituksista sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-
 
 ***
 
-### Vastuuorganisaatio(t)
+### Vastuuorganisaatio
 
 Vastuuorganisaatio on aineiston luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
 
