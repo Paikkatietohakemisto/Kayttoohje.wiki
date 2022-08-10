@@ -218,7 +218,7 @@ Maantieteellinen kattavuus on pakollinen tieto. Voit valita useampia minimisuora
 
 ***
 
-###Aikaviite
+### Aikaviite
 
 Aineistolle on aina määriteltävä luontipäivä, viimeisin päivitysajankohta tai julkaisupäivä. Tämä tieto määritellään **Päiväys**-kentässä.
 
