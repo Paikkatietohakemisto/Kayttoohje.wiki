@@ -324,7 +324,7 @@ Lisää seuraavat tiedot:
 
 Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation "+"-painikkeella.
 
-**Huom!** Muistathan täyttää myös [metatiedon yhteystahon](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#metatiedon-yhteystaho) tiedot. 
+**Huom!** Muistathan täyttää myös metatiedon yhteystahon tiedot. 
 
 ***
 
@@ -337,11 +337,11 @@ Metatiedon metatiedot antavat tietoa metatietodokumentista, jota olet juuri laat
 * Sähköposti: Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
 * Rooli: Roolin on oltava aina "yhteystaho". Se on mallipohjassa oletusarvoisesti.
 
-Huom! Muistathan täyttää myös [vastuuorganisaation](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-aineiston-metatiedot#vastuuorganisaatio) tiedot. 
+Huom! Muistathan täyttää myös vastuuorganisaation tiedot. 
 
 **Metatiedon päiväys** on viimeisin ajankohta, jolloin metatietodokumenttia on päivitetty. Paikkatietohakemisto päivittää sen automaattisesti.
 
-**Metatiedon kieli** on kieli, jolla metatietodokumentti on laadittu. "Aineiston metatiedot (mallipohja)" -mallipohjassa se on oletusarvoisesti suomi ("fin"). Voit tarvittaessa vaihtaa kieleksi ruotsin "swe" tai englannin "eng". Jos haluat laatia metatiedot usealla kielellä, tutustu [erilliseen ohjeeseen](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lisää-toiminnallisuuksia#metatiedot-usealla-kielellä).
+**Metatiedon kieli** on kieli, jolla metatietodokumentti on laadittu. "Aineiston metatiedot (mallipohja)" -mallipohjassa se on oletusarvoisesti suomi ("fin"). Voit tarvittaessa vaihtaa kieleksi ruotsin "swe" tai englannin "eng". Jos haluat laatia metatiedot usealla kielellä, katso alempaa ohje [metatiedot muilla kielillä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-p%C3%A4ivit%C3%A4-aineiston-metatiedot#metatiedot-muilla-kielill%C3%A4).
 
 ***
 
