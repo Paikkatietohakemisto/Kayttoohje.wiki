@@ -19,7 +19,7 @@ Kohta: md common req C.2: Root Element <br/>
 Ohje: Tätä virhettä ei pitäisi Paikkatietohakemiston metatiedoilla ilmetä. Jos virheilmoitus kuitenkin on, etkä keksi, mistä virheilmoitus johtuu, ota yhteyttä INSPIRE-sihteeristöön.
 
 Kohta: md common req c.5: Language Code <br/>
-Ohje: Tarkista, että [metatiedon kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-palvelun-metatiedot#metatiedon-kieli) on ilmoitettu oikein.
+Ohje: Tarkista, että [metatiedon kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-p%C3%A4ivit%C3%A4-palvelun-metatiedot#metatiedon-kieli) on ilmoitettu oikein.
 
 Kohta: md common req C.6: Metadata Point of Contact <br/>
 Ohje: Tarkista, että [metatiedon yhteystaho](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-palvelun-metatiedot#metatiedon-yhteystaho) on ilmoitettu oikein.
