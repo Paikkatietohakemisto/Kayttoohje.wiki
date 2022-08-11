@@ -23,7 +23,7 @@ Kohta: md common req C.6: Metadata Point of Contact <br/>
 Ohje: Tarkista, että [metatiedon yhteystaho](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#metatiedon-yhteystaho) on ilmoitettu oikein.
 
 Kohta: md common req C.6: Metadata Date <br/>
-Ohje: Tarkista, että [metatiedon päivämäärä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#metatiedon-päivämäärä) on ilmoitettu oikein.
+Ohje: Tarkista, että [metatiedon päivämäärä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#aikaviite) on ilmoitettu oikein.
 
 #### Identification (Yksilöiminen)
 
@@ -49,7 +49,7 @@ Kohta: md common req C.14: Temporal Reference <br/>
 Ohje: Tarkista, että ajallinen kattavuus on ilmoitettu oikein. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#aikaviite).
 
 Kohta: md common req C.15: Keyword Originating CV <br/>
-Ohje: Tarkista, että on liitetty asiasanaston tiedot oikein. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#avainsanat).
+Ohje: Tarkista, että asiasanaston tiedot on liitetty oikein. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#avainsanat).
 
 Kohta: md common req C.16: Group Keywords by CV <br/>
 Ohje: Tarkista, että samasta asiasanastosta peräisin olevat avainsanat on ryhmitelty saman asiasanaston alle. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#avainsanat).
@@ -84,9 +84,10 @@ Ohje: Tarkista, että [resurssin tyyppi](https://github.com/Paikkatietohakemisto
 ### Identification (Yksilöiminen)
 
 Kohta: md datasets-and-series 1.2: Only One Data Identification
+Ohje: Tarkista, että aineistolla on vain yksi [yksilöivä resurssitunniste](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#yksilöivä-resurssitunniste).
 
 Kohta: md datasets-and-series 1.3: Dataset UUID <br/>
-Ohje: Tarkista, että aineiston [yksilöivä resurssitunniste](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#resurssin-tyyppi) on ilmoitettu oikein. Voit varmistaa sähköpostitse osoitteesta metatieto@maanmittauslaitos.fi, että numerosarja on oikein. 
+Ohje: Tarkista, että aineiston [yksilöivä resurssitunniste](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#yksilöivä-resurssitunniste) on ilmoitettu oikein. Voit varmistaa sähköpostitse osoitteesta metatieto@maanmittauslaitos.fi, että numerosarja on oikein. 
 
 Kohta: md datasets-and-series 1.4: INSPIRE Theme Keyword <br/>
 Ohje: Tarkista, että yksi avainsana on INSPIRE-teema. [Katso ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#avainsanat).
@@ -106,12 +107,13 @@ Kohta: md datasets-and-series 1.8: Resource Locator <br/>
 Ohje: Tarkista, että [resurssin osoite](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#resurssin-osoite) on ilmoitettu oikein.
 
 Kohta: md datasets-and-series 1.9: Data Quality Info Section
+Ohje: Tarkista JHS-näkymästä, että laatuelementtejä on vain yksi. Tarkista, että raportoinnin laajuuden hierarkiataso on tietoaineisto tai tietoaineistosarja.
 
 Kohta: md datasets-and-series 1.9: Dataset Conformity <br/>
 Ohje: Tarkista, että [sääntöjenmukaisuus](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#sääntöjenmukaisuus) on ilmoitettu oikein. 
 
 Kohta: md datasets-and-series 1.10: Lineage <br/>
-Ohje: Tarkista, että [historiatieto](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#historiatieto) on ilmoitettu oikein.
+Ohje: Tarkista, että [historiatieto](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#historiatieto) on ilmoitettu oikein. Jos elementti puuttuu, lisää se JHS-näkymästä Laatu-välilehdeltä ja kirjoita kuvaus aineiston historiasta. JHS-näkymästä pääset myös poistamaan mahdollisen ylimääräisen historia-elementin, sillä niitä voi olla vain yksi. 
 
 ## Conformance Class 2: INSPIRE data sets and data set series interoperability metadata
 
