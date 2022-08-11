@@ -1,10 +1,10 @@
-Kun metatiedot on tallennettu ja julkaistu, sinun on vielä tarkistettava niiden oikeellisuus. Se onnistuu Paikkatietohakemiston validointityökalulla. Kun validoinnissa ei ilmene virheitä, metatiedot ovat INSPIRE-vaatimusten mukaiset. Vaatimusten mukaiset metatiedot löytyvät helpommin ja niistä selviävät käyttäjän kannalta oleelliset tiedot.
+Tarkista metatietojen oikeellisuus tallennuksen jälkeen Paikkatietohakemiston validointityökalulla. Kun validoinnissa ei ilmene virheitä, metatiedot ovat INSPIRE-vaatimusten mukaiset. Vaatimusten mukaiset metatiedot löytyvät helpommin ja niistä selviävät käyttäjän kannalta oleelliset tiedot.
 
 # Tee validointi näin
 
 [Katso videolta, jolla opastamme miten validointityökalu toimii.](https://youtu.be/zwM8CRpTZtg)
 
-Validaattori tarkistaa, että metatiedot täyttävät kaikki INSPIRE-direktiivin vaatimukset metatiedoille. Se testaa jokaisen metatietoelementin erikseen. Vastaavat testit tehdään kaikille INSPIRE-aineistoille ja -palveluille Euroopan komission INSPIRE-validaattorissa.
+Validointiplavelu (validaattori) tarkistaa, että metatiedot täyttävät kaikki INSPIRE-direktiivin vaatimukset metatiedoille. Se testaa jokaisen metatietoelementin erikseen. Vastaavat testit tehdään kaikille INSPIRE-aineistoille ja -palveluille Euroopan komission INSPIRE-validaattorissa.
 
 # Menikö validointi läpi?
 
@@ -21,4 +21,3 @@ Validointityökalu tekee validointiraportin, jossa on kuvattu, onko metatiedoiss
 
 **Huom!**
 Jos laadit metatiedot aineistolle tai palvelulle, joka ei kuulu INSPIRE-direktiivin piiriin, lisää metatietoihin avainsana "Ei-Inspire". Tällöin metatietoja ei tarvitse validoida INSPIRE-vaatimusten mukaan ja ne eivät vaikuta Suomen INSPIRE-seurannan tuloksiin.
-
