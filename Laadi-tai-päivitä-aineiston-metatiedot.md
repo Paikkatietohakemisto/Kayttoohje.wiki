@@ -15,7 +15,7 @@
    * [Vastuuorganisaatio](#vastuuorganisaatio)
    * [Metatiedon tiedot](#metatiedon-tiedot)
    * [Näytekuva](#näytekuva)
-1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
+1. [Tallenna ja julkaise metatiedot](#tallenna-validoi-ja-julkaise-metatiedot)
 1. [Metatiedot muilla kielillä](#metatiedot-muilla-kielillä)
 
 ***
@@ -370,7 +370,7 @@ Sivulla on myös mahdollista tehdä kuva aineistoon liittyvien katselupalvelujen
 
 ***
 
-## Tallenna ja julkaise metatiedot
+## Tallenna, validoi ja julkaise metatiedot
 
 ### Tallenna metatiedot
 
