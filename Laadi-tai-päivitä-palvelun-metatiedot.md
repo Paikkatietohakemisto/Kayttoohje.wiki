@@ -374,6 +374,13 @@ Klikkaa sivun oikeassa yläkulmassa toista seuraavista painikkeista:
 * Tallenna ja sulje: Poistut muokkaustilasta tallennustilan jälkeen.
 * Tallenna metatieto: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen. Jos et halua muuttaa metatiedon päivämäärää, valitse "Vähäinen muutos" kohdasta "Tallenna metatiedot".
 
+***
+
+### Validoi metatiedot
+Tarkista metatietojen oikeellisuus Paikkatietohakemiston validointityökalulla. Kun validoinnissa ei ilmene virheitä, metatiedot ovat INSPIRE-vaatimusten mukaiset. Vaatimusten mukaiset metatiedot löytyvät helpommin ja niistä selviävät käyttäjän kannalta oleelliset tiedot. Katso [validiointiohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoi-metatiedot) ja [aineistometatietojen validoinnin tulkintaohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineistojen-validoinnin-tulokset).
+
+***
+
 ### Julkaise metatiedot
 
 Tallennuksen jälkeen julkaise metatiedot:
