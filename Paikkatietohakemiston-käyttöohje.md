@@ -6,18 +6,6 @@ Metatietojen hakuun ja selailuun suosittelemme käyttämään [tiedonhakupalvelu
 
 ***
    
-### Tässä ohjeessa
-
-1. [Kirjaudu palveluun](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Kirjaudu-Paikkatietohakemistoon) 
-1. [Laadi tai päivitä aineiston metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-p%C3%A4ivit%C3%A4-aineiston-metatiedot)
-1. [Laadi tai päivitä palvelun metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-p%C3%A4ivit%C3%A4-palvelun-metatietoja)
-1. [Validoi metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoi-metatiedot)   
-1. [Tulkitse aineistojen validoinnin tulokset](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineistojen-validoinnin-tulokset)
-1. [Hae metatietoja](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Hae-metatietoja) 
-1. [Tuo metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Tuo-metatiedot-omalta-palvelimeltasi)
-
-***
-
 ### Ohjeita metatietojen laatimiseen
 
 * [Mitä ovat metatiedot?](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)
