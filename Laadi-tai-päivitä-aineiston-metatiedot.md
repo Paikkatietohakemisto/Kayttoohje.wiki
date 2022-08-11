@@ -382,7 +382,7 @@ Klikkaa sivun oikeassa yläkulmassa toista seuraavista painikkeista:
 
 ### Validoi metatiedot
 
-Tarkista metatietojen oikeellisuus Paikkatietohakemiston validointityökalulla. Kun validoinnissa ei ilmene virheitä, metatiedot ovat INSPIRE-vaatimusten mukaiset. Vaatimusten mukaiset metatiedot löytyvät helpommin ja niistä selviävät käyttäjän kannalta oleelliset tiedot. Katso [validiointiohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoi-metatiedot) ja aineistometatietojen validoinnin tulkintaohje (https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineistojen-validoinnin-tulokset).
+Tarkista metatietojen oikeellisuus Paikkatietohakemiston validointityökalulla. Kun validoinnissa ei ilmene virheitä, metatiedot ovat INSPIRE-vaatimusten mukaiset. Vaatimusten mukaiset metatiedot löytyvät helpommin ja niistä selviävät käyttäjän kannalta oleelliset tiedot. Katso [validiointiohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoi-metatiedot) ja [aineistometatietojen validoinnin tulkintaohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineistojen-validoinnin-tulokset).
 
 ### Julkaise metatiedot
 
