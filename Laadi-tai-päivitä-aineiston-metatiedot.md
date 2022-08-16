@@ -22,7 +22,7 @@
 
 ## Standardi on muuttunut 
 
-Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Nämä kaikki metatietoelementit löytyvät "Aineiston metatiedot (mallipohja)"-nimisestä mallipohjasta valmiina.
+Metatietodokumentti koostuu useista eri metatietoelementeistä. "Aineiston metatiedot (mallipohja)"-nimisessä mallipohjassa on valmiina metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava.
 
 Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Kesäkuussa 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
 * aineiston nimi ja resurssin tiivistelmä
@@ -37,9 +37,9 @@ Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tu
 * vastuuorganisaatio
 * metatiedon tiedot
 
-Päivitys lisää paikkatietoaineistojen ja palveluiden käyttöä ja parantaa niiden löydettävyyttä. Myös INSPIRE-seurantatulokset paranevat, sillä ne perustuvat Suomen osalta Paikkatietohakemistosta automaattisesti kerättyihin, validoinnin läpäisseisiin metatietoihin. Vanhan standardin mukaiset metatiedot eivät sitä läpäise.
+Päivitys parantaa paikkatietoaineistojen ja palveluiden löydettävyyttä ja lisää niiden käyttöä. Myös INSPIRE-seurantatulokset paranevat, sillä ne perustuvat Suomen osalta Paikkatietohakemistosta automaattisesti kerättyihin, validoinnin läpäisseisiin metatietoihin. Vanhan standardin mukaiset metatiedot eivät sitä läpäise.
    
-Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](http://www.jhs-suositukset.fi/suomi/jhs158) liitteessä 4. Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta. Saman kuvakkeen kautta voit halutessasi tutkia metatietoja myös XML-muodossa.
+Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](http://www.jhs-suositukset.fi/suomi/jhs158) liitteessä 4. Jos haluat käyttää lisäksi muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta. Saman kuvakkeen kautta voit halutessasi tutkia metatietoja myös XML-muodossa.
 
 **Huom!** Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](#tallenna-ja-julkaise-metatiedot) tekemäsi muutokset lopuksi (ja tasaisin väliajoin). Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
 ***
