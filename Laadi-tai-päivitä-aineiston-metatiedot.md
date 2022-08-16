@@ -22,9 +22,7 @@
 
 ## Standardi on muuttunut 
 
-Metatietodokumentti koostuu useista eri metatietoelementeistä. "Aineiston metatiedot (mallipohja)"-nimisessä mallipohjassa on valmiina metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava.
-
-Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Kesäkuussa 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
+Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Kesäkuussa 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. "Aineiston metatiedot (mallipohja)"-nimisessä mallipohjassa ovat valmiina metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
 * aineiston nimi ja resurssin tiivistelmä
 * resurssin osoitteet
 * yksilöivä tunniste
