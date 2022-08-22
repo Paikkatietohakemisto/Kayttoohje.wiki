@@ -171,7 +171,7 @@ Koordinaattijärjestelmä on pakollinen tieto. Voi lisätä aineistolle useamman
 
 1. Klikkaa "Hae aiheluokkia".
 2. Valitse pudotusvalikosta sopiva vaihtoehto.
-3. Poista tarvittaessa malipohjassa valmiiksi valittuna oleva aiheluokka (maatalous) klikkaamalla ruksia aiheluokan vieressä.
+3. Poista tarvittaessa mallipohjassa valmiiksi valittuna oleva aiheluokka (ympäristö) klikkaamalla ruksia aiheluokan vieressä.
 
 ***
 
@@ -221,7 +221,7 @@ Voit määritellä maantieteellisen kattavuuden usealla tavalla:
 * Kirjoita koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
 * Klikkaa "Piirrä minimisuorakaide" ja piirrä kartalle suorakaide rajaamaan aineiston maantieteellistä kattavuutta.
 
-Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen. Alueellisissa ja paikallisissa aineistoissa  zoomaa ja liikuta kartta sopivaan sijaintiin. 
+Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen. Alueellisissa ja paikallisissa aineistoissa zoomaa ja liikuta kartta sopivaan sijaintiin. 
 
 Maantieteellinen kattavuus on pakollinen tieto. Voit valita useampia minimisuorakaiteita "+ Maantieteellinen kattavuus (minimisuorakaide)"-painikkeella.
 
@@ -300,7 +300,7 @@ Huom! Jos metatietodokumenttisi on monikielinen, ei elementtiryhmän tietojen mu
 
 ### Käytön ja saatavuuden rajoitteet
 
-Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita ovat saatavuuden rajoitteet ja käyttörajoitteet.
+Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita ovat saatavuuden rajoitteet ja käyttörajoitteet. Jos olet päivittämässä aineistokuvauksia, jotka on laadittu ennen kesäkuuta 2022 julkaistulle pohjalle, valitse "Poista kaikki rajoitustiedot". Saat sen jälkeen valittaviksi ajantasaiset vaihtoehdot. 
 
 **Saatavuuden rajoitteet** kertovat, onko aineiston julkista saatavuutta rajoitettu. 
 
