@@ -300,7 +300,9 @@ Huom! Jos metatietodokumenttisi on monikielinen, ei elementtiryhmän tietojen mu
 
 ### Käytön ja saatavuuden rajoitteet
 
-Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita ovat saatavuuden rajoitteet ja käyttörajoitteet. Jos olet päivittämässä aineistokuvauksia, jotka on laadittu ennen kesäkuuta 2022 julkaistulle pohjalle, valitse "Poista kaikki rajoitustiedot". Saat sen jälkeen valittaviksi ajantasaiset vaihtoehdot. 
+Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita ovat saatavuuden rajoitteet ja käyttörajoitteet.
+
+Huom! Rajoitustietojen esittämistapa on muuttunut keväällä 2020. Jos olet päivittänyt näitä tietoja ennen sitä, poista ensin olemassa olevat rajoitustiedot painamalla "Poista kaikki rajoitustiedot" -painiketta. Jos haluat säilyttää vanhat tiedot, voit katsoa [videolta](https://youtu.be/EEcL4KtTNok), miten saat tiedot tallennettua uusien vaatimusten mukaisesti. Helpoin tapa saada rajoitteet korjattua on poistaa kaikki nykyiset rajoitteet ja valita sen jälkeen alasvetovalikoista sopivimmat vaihtoehdot.
 
 **Saatavuuden rajoitteet** kertovat, onko aineiston julkista saatavuutta rajoitettu. 
 
