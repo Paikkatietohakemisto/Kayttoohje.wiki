@@ -9,7 +9,6 @@ Metatietojen hakuun ja selailuun suosittelemme käyttämään [tiedonhakupalvelu
 ### Ohjeita metatietojen laatimiseen
 
 * [Mitä ovat metatiedot?](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteiskaytto/inspire/metatiedot)
-* [Näin laadit metatiedot: metatietojen laatimisen vaiheet lyhyesti](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/metatiedot/nain-laadit-metatiedot)
 * [JHS-suositus: "Paikkatietoaineistojen ja -palveluiden metatiedot"](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-158-paikkatietoaineistojen-ja-palveluiden-metatiedot)
 
 ***
