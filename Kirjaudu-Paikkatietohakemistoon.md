@@ -1,7 +1,7 @@
 1. Avaa [Paikkatietohakemisto](http://www.paikkatietohakemisto.fi/)
-2. Klikkaa "Kirjaudu" tekstiä etusivun oikeassa yläkulmassa.
+2. Klikkaa ``"Kirjaudu"`` tekstiä etusivun oikeassa yläkulmassa.
 3. Kirjoita aukeneviin tekstikenttiin käyttäjätunnuksesi ja salasanasi.
-4. Paina "Kirjaudu".
+4. Paina ``"Kirjaudu"``.
 
 ***
 
