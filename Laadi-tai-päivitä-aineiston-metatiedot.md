@@ -366,12 +366,11 @@ Huom! Muistathan täyttää myös vastuuorganisaation tiedot.
 ### Näytekuva
 
 Jos haluat lisätä metatietodokumenttiin näytekuvan, toimi näin:
-1. Klikkaa muokkausnäkymän oikeassa yläkulmassa Liittyvät resurssit → Lisää → Linkki www-sivulle tai kuvaan ja valitse Lisää näytekuva.
-2. Kirjoita näytekuvan URL-osoite, hae tiedosto koneeltasi tai raahaa tiedosto "Lisää tiedosto" -ruutuun.
-3. Tarkista, että vasemmassa palstassa näkyy kuvan URL-osoite ja esikatselukuva.
-4. Kirjoita kuvan nimi tekstikenttään.
-5. Paina "Lisää linkki".
-6. Paina "Tallenna metatiedot".
+* Klikkaa muokkausnäkymän oikeassa yläkulmassa Liittyvät resurssit → Lisää → Nimi → Lisää näytekuva.
+* Lataa kuva tietokoneelta + Online-lähde -painikkeella. 
+* Kuvan latauduttua klikkaa tiedostopankkiin ilmestyvää tiedoston nimeä, jolloin kuvasta ilmestyy esikatselu ja nimikenttä vasempaan reunaan. 
+* Anna kuvalle nimi (näkyy tallennuksen jälkeen kuvan alla). 
+* Paina lopuksi Lisää verkko-osoite -painiketta.
 Kun olet lisännyt näytekuvan, paina "Tallenna metatiedot", niin kuva tulee näkyviin metatietodokumenttiin.
 Sivulla on myös mahdollista tehdä kuva aineistoon liittyvien katselupalvelujen perusteella. Tämän toiminta on kuitenkin epävarmaa, ja siksi emme suosittele käyttämään sitä.
 
