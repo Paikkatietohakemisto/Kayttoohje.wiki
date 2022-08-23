@@ -15,9 +15,9 @@ Lähetämme sinulle tunnukset kahden arkipäivän kuluessa. Muistathan vaihtaa s
 
 ### Olen unohtanut salasanani
 
-1. Klikkaa "Kirjaudu" tekstiä etusivun oikeassa yläkulmassa.
-2. Paina "Uusi salasana"-painiketta. 
-3. Kirjoita käyttäjätunnuksesi tekstikenttään ja paina "Lähetä salasanalinkki sähköpostiini".
+1. Klikkaa ``"Kirjaudu"`` tekstiä etusivun oikeassa yläkulmassa.
+2. Paina ``"Uusi salasana"``-painiketta. 
+3. Kirjoita käyttäjätunnuksesi tekstikenttään ja paina ``"Lähetä salasanalinkki sähköpostiini"``.
 
 Saat salasanalinkin sähköpostiosoitteeseesi hetken kuluttua. Jos et saa ohjeita, lähetä meille sähköpostia osoitteseen metatieto@maanmittauslaitos.fi. Vastaamme kahden arkipäivän kuluessa.
 
