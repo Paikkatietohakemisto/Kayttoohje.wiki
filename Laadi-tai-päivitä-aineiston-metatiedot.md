@@ -22,7 +22,7 @@
 
 ## Standardi on muuttunut 
 
-Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Kesäkuussa 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. "Aineiston metatiedot (mallipohja)"-nimisessä mallipohjassa ovat valmiina metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
+Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Kesäkuussa 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. ``"Aineiston metatiedot (mallipohja)"``-nimisessä mallipohjassa ovat valmiina metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
 * aineiston nimi ja resurssin tiivistelmä
 * resurssin osoitteet
 * yksilöivä tunniste
@@ -45,11 +45,11 @@ Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suositukse
 ## Luo uusi metatietodokumentti
 
 1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä metatieto@maanmittauslaitos.fi.
-1. Valitse ylälaidan navigaatiossa: Metatiedon laatijalle >> Uusi metatieto.
-1. Valitse Lisää uusi -sarakkeesta (ensimmäinen vasemmalta) "Tietoaineisto".
-1. Valitse Mallipohja-sarakkeesta (toinen vasemmalta) "Aineiston metatiedot (mallipohja)".
+1. Valitse ylälaidan navigaatiossa: Metatiedon laatijalle >> ``Uusi metatieto``.
+1. Valitse Lisää uusi -sarakkeesta (ensimmäinen vasemmalta) ``"Tietoaineisto"``.
+1. Valitse Mallipohja-sarakkeesta (toinen vasemmalta) ``"Aineiston metatiedot (mallipohja)"``.
 1. Valitse Organisaatio-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
-1. Klikkaa "Uusi metatietodokumentti" ja pääset laatimaan metatietoja.
+1. Klikkaa ``"Uusi metatietodokumentti"`` ja pääset laatimaan metatietoja.
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/pohjan_tyyppi.PNG" width="150">
 
