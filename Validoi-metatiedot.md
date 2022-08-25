@@ -23,7 +23,7 @@ Metatietodokumentin vasemmalla puolella olevalla symbolilla on kuvattu, onko met
 Validointityökalu tekee validointiraportin, jossa on kuvattu, onko metatiedoissa virheitä. Mikäli validointitulos on PASSED tai PASSED_MANUAL, tarkoittaa se, että metatieto läpäisi validoinnin. Jos tuloksena tulee FAILED, avaa validointitulos ja katso punaisella olevat kohdat ja niihin liittyvät vihjetiedot. 
 Virheettömät kohdat on merkitty vihreällä ja virheelliset punaisella. Jos raportissa ei ole punaisella merkittyjä kohtia, validointi on mennyt läpi ja metatietodokumentti täyttää INSPIRE-direktiivin vaatimukset.
 
-* Korjaa mahdolliset virheet
+# Korjaa mahdolliset virheet
 
 * [Aineiston validointiraportin tulkinta](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineiston-validoinnin-virheet)
 * [Palvelun metatietoraportin tulkinta](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineiston-validoinnin-virheet)
