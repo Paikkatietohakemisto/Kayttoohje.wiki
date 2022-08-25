@@ -31,6 +31,6 @@ Virheettömät kohdat on merkitty vihreällä ja virheelliset punaisella. Jos ra
 # Korjaa mahdolliset virheet
 
 * [Aineiston validointiraportin tulkinta](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineistojen-validoinnin-tulokset)
-* [Palvelun metatietoraportin tulkinta](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Palvelun-validoinnin-tulokset)
+* [Palvelun metatietoraportin tulkinta](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Palvelujen-validoinnin-tulokset)
 
 Voit etsiä ja tarkastella validoinnin tuloksia myös [Resource Browser -palvelulla](https://inspire-geoportal.ec.europa.eu/proxybrowser/#q=*%3A*). Metatietojen ja katselu- ja latauspalvelujen väliset linkitykset voit tarkistaa [Linkage Checker -työkalulla](https://inspire-geoportal.ec.europa.eu/linkagechecker.html).
