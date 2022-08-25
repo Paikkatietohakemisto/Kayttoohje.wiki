@@ -8,9 +8,11 @@ Paikkatietohakemiston validointityökalu tekee samat testit kuin Euroopan komiss
 
 Paikkatietoikkunasta löytyvä validointipalvelu (validaattori) tarkistaa, että metatiedot täyttävät kaikki INSPIRE-direktiivin vaatimukset metatiedoille. Se testaa jokaisen metatietoelementin erikseen. Vastaavat testit tehdään kaikille INSPIRE-aineistoille ja -palveluille [Euroopan komission INSPIRE-validaattorissa]( https://inspire.ec.europa.eu/validator/test-selection/index.html), josta on käytettävissä myös sen ns. [Stanging instanssi](http://staging-inspire-validator.eu-west-1.elasticbeanstalk.com/etf-webapp/home/index.html).
 
-Paikkatietoikkunassa voi validoida ``aineisto- (TG version 2.0 - Data sets and series) ja verkkopalvelumetatietoja (TG version 2.0 - Network services``, kun ne ovat muokkaustilassa. Tallenna työsi ennen validointia ``"Tallenna metatiedot"`` -painikkeesta).  
+Voit validoida metatiedot Paikkatietoikkunassa, kun ne ovat muokkaustilassa. Tallenna työsi ennen validointia ``"Tallenna metatiedot"`` -painikkeesta).  
 
 Käynnistä validointi valitsemalla ajettava testi ja odota hetki.
+* ``aineistometatiedot (TG version 2.0 - Data sets and series)``
+* ``palvelumetatiedot (TG version 2.0 - Network services``
 
 **Huom!**
 Jos laadit metatiedot aineistolle tai palvelulle, joka ei kuulu INSPIRE-direktiivin piiriin, lisää metatietoihin avainsana "Ei-Inspire". Tällöin metatietoja ei tarvitse validoida INSPIRE-vaatimusten mukaan ja ne eivät vaikuta Suomen INSPIRE-seurannan tuloksiin. Paikkatietohakemistossa julkaistut INSPIRE-metatiedot haetaan nimittäin automaattisesti CSW-rajapintapalvelun kautta Euroopan komission ylläpitämään [INSPIRE Geoportal](https://inspire-geoportal.ec.europa.eu/) -palveluun. Tämä koskee tosiaan ainoastaan niitä metatietoja, joille ei ole asetettu avainsanaksi "Ei-Inspire"-avainsanaa.
