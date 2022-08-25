@@ -6,7 +6,7 @@ Paikkatietohakemiston validointityökalu tekee samat testit kuin Euroopan komiss
 
 [Katso videolta, jolla opastamme miten validointityökalu toimii.](https://youtu.be/zwM8CRpTZtg)
 
-Validointipalvelu (validaattori) tarkistaa, että metatiedot täyttävät kaikki INSPIRE-direktiivin vaatimukset metatiedoille. Se testaa jokaisen metatietoelementin erikseen. Vastaavat testit tehdään kaikille INSPIRE-aineistoille ja -palveluille Euroopan komission INSPIRE-validaattorissa. 
+Validointipalvelu (validaattori) tarkistaa, että metatiedot täyttävät kaikki INSPIRE-direktiivin vaatimukset metatiedoille. Se testaa jokaisen metatietoelementin erikseen. Vastaavat testit tehdään kaikille INSPIRE-aineistoille ja -palveluille [Euroopan komission INSPIRE-validaattorissa]( https://inspire.ec.europa.eu/validator/test-selection/index.html). (Jos EU-validaattori ei toimi, voit käyttää sen ns. [Stanging instanssia](http://staging-inspire-validator.eu-west-1.elasticbeanstalk.com/etf-webapp/home/index.html).
 
 Paikkatietoikkunassa voi validoida ``aineisto- (TG version 2.0 - Data sets and series) ja verkkopalvelumetatietoja (TG version 2.0 - Network services``, kun ne ovat muokkaustilassa. Tallenna työsi ennen validointia ``"Tallenna metatiedot"`` -painikkeesta).  
 
