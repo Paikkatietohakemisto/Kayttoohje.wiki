@@ -1,10 +1,16 @@
-Tarkista metatietojen oikeellisuus tallennuksen jälkeen Paikkatietohakemiston validointityökalulla. Kun validoinnissa ei ilmene virheitä, metatiedot ovat INSPIRE-vaatimusten mukaiset. Vaatimusten mukaiset metatiedot löytyvät helpommin ja niistä selviävät käyttäjän kannalta oleelliset tiedot.
+Tarkista metatietojen oikeellisuus tallennuksen jälkeen Paikkatietohakemiston validointityökalulla ja tee tarvittavat korjaukset. Kun validoinnissa ei ilmene virheitä, metatiedot ovat INSPIRE-vaatimusten mukaiset. Vaatimusten mukaiset metatiedot löytyvät helpommin ja niistä selviävät käyttäjän kannalta oleelliset tiedot.
+
+Paikkatietohakemiston validointityökalu tekee samat testit kuin Euroopan komission ylläpitämä INSPIRE-validaattori. Validaattori käy kohta kohdalta läpi metatietoelementit ja tarkistaa, että ne täyttävät INSPIRE-direktiivin vaatimukset metatiedoille.
 
 # Tee validointi näin
 
 [Katso videolta, jolla opastamme miten validointityökalu toimii.](https://youtu.be/zwM8CRpTZtg)
 
-Validointiplavelu (validaattori) tarkistaa, että metatiedot täyttävät kaikki INSPIRE-direktiivin vaatimukset metatiedoille. Se testaa jokaisen metatietoelementin erikseen. Vastaavat testit tehdään kaikille INSPIRE-aineistoille ja -palveluille Euroopan komission INSPIRE-validaattorissa.
+Validointipalvelu (validaattori) tarkistaa, että metatiedot täyttävät kaikki INSPIRE-direktiivin vaatimukset metatiedoille. Se testaa jokaisen metatietoelementin erikseen. Vastaavat testit tehdään kaikille INSPIRE-aineistoille ja -palveluille Euroopan komission INSPIRE-validaattorissa. 
+
+Paikkatietoikkunassa voi validoida aineisto- (TG version 2.0 - Data sets and series) ja verkkopalvelumetatietoja (TG version 2.0 - Network services, kun ne ovat muokkaustilassa. Tallenna työsi ennen validointia ``"Tallenna metatiedot"`` -painikkeesta).  
+
+Käynnistä validointi valitsemalla ajettava testi ja odota hetki.
 
 # Menikö validointi läpi?
 
@@ -14,10 +20,15 @@ Metatietodokumentin vasemmalla puolella olevalla symbolilla on kuvattu, onko met
 * Punainen: Dokumentille on tehty validointi ja sen mukaan dokumentissa on virheitä.
 * Harmaa: Dokumentille ei ole tehty validointia.
 
-Validointityökalu tekee validointiraportin, jossa on kuvattu, onko metatiedoissa virheitä. Virheettömät kohdat on merkitty vihreällä ja virheelliset punaisella. Jos raportissa ei ole punaisella merkittyjä kohtia, validointi on mennyt läpi ja metatietodokumentti täyttää INSPIRE-direktiivin vaatimukset.
+Validointityökalu tekee validointiraportin, jossa on kuvattu, onko metatiedoissa virheitä. Mikäli validointitulos on PASSED tai PASSED_MANUAL, tarkoittaa se, että metatieto läpäisi validoinnin. Jos tuloksena tulee FAILED, avaa validointitulos ja katso punaisella olevat kohdat ja niihin liittyvät vihjetiedot. 
+Virheettömät kohdat on merkitty vihreällä ja virheelliset punaisella. Jos raportissa ei ole punaisella merkittyjä kohtia, validointi on mennyt läpi ja metatietodokumentti täyttää INSPIRE-direktiivin vaatimukset.
+
+Korjaa mahdolliset virheet katsoen näitä ohjeita:
 
 * [Aineiston validointiraportin tulkinta](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineiston-validoinnin-virheet)
 * [Palvelun metatietoraportin tulkinta](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineiston-validoinnin-virheet)
 
+Voit etsiä ja tarkastella validoinnin tuloksia [Resource Browser -palvelulla](https://inspire-geoportal.ec.europa.eu/proxybrowser/#q=*%3A*). Metatietojen ja katselu- ja latauspalvelujen väliset linkitykset voit tarkistaa [Linkage Checker -työkalulla](https://inspire-geoportal.ec.europa.eu/linkagechecker.html).
+
 **Huom!**
-Jos laadit metatiedot aineistolle tai palvelulle, joka ei kuulu INSPIRE-direktiivin piiriin, lisää metatietoihin avainsana "Ei-Inspire". Tällöin metatietoja ei tarvitse validoida INSPIRE-vaatimusten mukaan ja ne eivät vaikuta Suomen INSPIRE-seurannan tuloksiin.
+Jos laadit metatiedot aineistolle tai palvelulle, joka ei kuulu INSPIRE-direktiivin piiriin, lisää metatietoihin avainsana "Ei-Inspire". Tällöin metatietoja ei tarvitse validoida INSPIRE-vaatimusten mukaan ja ne eivät vaikuta Suomen INSPIRE-seurannan tuloksiin. Paikkatietohakemistossa julkaistut INSPIRE-metatiedot haetaan nimittäin automaattisesti CSW-rajapintapalvelun kautta Euroopan komission ylläpitämään [INSPIRE Geoportal](https://inspire-geoportal.ec.europa.eu/) -palveluun. Tämä koskee tosiaan ainoastaan niitä metatietoja, joille ei ole asetettu avainsanaksi "Ei-Inspire"-avainsanaa.
