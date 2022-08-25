@@ -11,6 +11,8 @@ Validointipalvelu (validaattori) tarkistaa, että metatiedot täyttävät kaikki
 Paikkatietoikkunassa voi validoida aineisto- (TG version 2.0 - Data sets and series) ja verkkopalvelumetatietoja (TG version 2.0 - Network services, kun ne ovat muokkaustilassa. Tallenna työsi ennen validointia ``"Tallenna metatiedot"`` -painikkeesta).  
 
 Käynnistä validointi valitsemalla ajettava testi ja odota hetki.
+**Huom!**
+Jos laadit metatiedot aineistolle tai palvelulle, joka ei kuulu INSPIRE-direktiivin piiriin, lisää metatietoihin avainsana "Ei-Inspire". Tällöin metatietoja ei tarvitse validoida INSPIRE-vaatimusten mukaan ja ne eivät vaikuta Suomen INSPIRE-seurannan tuloksiin. Paikkatietohakemistossa julkaistut INSPIRE-metatiedot haetaan nimittäin automaattisesti CSW-rajapintapalvelun kautta Euroopan komission ylläpitämään [INSPIRE Geoportal](https://inspire-geoportal.ec.europa.eu/) -palveluun. Tämä koskee tosiaan ainoastaan niitä metatietoja, joille ei ole asetettu avainsanaksi "Ei-Inspire"-avainsanaa.
 
 # Menikö validointi läpi?
 
@@ -28,7 +30,4 @@ Virheettömät kohdat on merkitty vihreällä ja virheelliset punaisella. Jos ra
 * [Aineiston validointiraportin tulkinta](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineiston-validoinnin-virheet)
 * [Palvelun metatietoraportin tulkinta](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineiston-validoinnin-virheet)
 
-Voit etsiä ja tarkastella validoinnin tuloksia [Resource Browser -palvelulla](https://inspire-geoportal.ec.europa.eu/proxybrowser/#q=*%3A*). Metatietojen ja katselu- ja latauspalvelujen väliset linkitykset voit tarkistaa [Linkage Checker -työkalulla](https://inspire-geoportal.ec.europa.eu/linkagechecker.html).
-
-**Huom!**
-Jos laadit metatiedot aineistolle tai palvelulle, joka ei kuulu INSPIRE-direktiivin piiriin, lisää metatietoihin avainsana "Ei-Inspire". Tällöin metatietoja ei tarvitse validoida INSPIRE-vaatimusten mukaan ja ne eivät vaikuta Suomen INSPIRE-seurannan tuloksiin. Paikkatietohakemistossa julkaistut INSPIRE-metatiedot haetaan nimittäin automaattisesti CSW-rajapintapalvelun kautta Euroopan komission ylläpitämään [INSPIRE Geoportal](https://inspire-geoportal.ec.europa.eu/) -palveluun. Tämä koskee tosiaan ainoastaan niitä metatietoja, joille ei ole asetettu avainsanaksi "Ei-Inspire"-avainsanaa.
+Voit etsiä ja tarkastella validoinnin tuloksia myös [Resource Browser -palvelulla](https://inspire-geoportal.ec.europa.eu/proxybrowser/#q=*%3A*). Metatietojen ja katselu- ja latauspalvelujen väliset linkitykset voit tarkistaa [Linkage Checker -työkalulla](https://inspire-geoportal.ec.europa.eu/linkagechecker.html).
