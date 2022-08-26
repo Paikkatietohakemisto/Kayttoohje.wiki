@@ -108,13 +108,13 @@ Resurssin osoite on linkki katselupalveluun, latauspalveluun tai verkkosivulle. 
 2. **Latauspalvelu**: Latauspalvelu on rajapintapalvelu, jonka kautta aineiston kohdetiedot on ladattavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa ?request=GetCapabilities&service=WFS ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WFS-palvelu." INSPIRE-ATOM -syötteen osalta valitse 'INSPIRE-ATOM'. 
 3. **Verkkosivu**: Tämä on linkki karttapalveluun tai verkkosivulle, jossa on lisätietoa aineistosta. Kirjoita palvelun tai sivun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta "URL-osoite".
 
-Voit lisätä myös muita linkkejä "+ Resurssin osoite"-painikkeella. Esim. linkki palveluun, josta ko. aineisto on saatavilla, vaikka palvelu ei ole oman organisaatiosi ylläpidossa, esimerkiksi opiskelijoille suunnattu Paituli-palvelu.
+Voit lisätä myös muita linkkejä ``+ Resurssin osoite``-painikkeella. Esim. linkki palveluun, josta ko. aineisto on saatavilla, vaikka palvelu ei ole oman organisaatiosi ylläpidossa, esimerkiksi opiskelijoille suunnattu Paituli-palvelu.
 
 HUOM! on tärkeätä lisätä WMS/WFS tms. palvelun osoite, josta aineisto on saatavilla. Tämä tieto saattaa joskus löytyä vain palvelumetatiedoista, mutta sitä kannattaa hyödyntää myös ao. aineistometatietojen kohdalla. Aineistometatietojen osalta voit lisätä tänne myös muita hyödyllisiä linkkejä.
 
 Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
 
-Jos "Suositellut arvot"-listalta ei löydy sopivaa vaihtoehtoa, voit jättää valinnan tyhjäksi. Voit myös ottaa meihin yhteyttä metatieto@maanmittauslaitos.fi, niin lisäämme uuden vaihtoehdon listalle.
+Jos ``Suositellut arvot``-listalta ei löydy sopivaa vaihtoehtoa, voit jättää valinnan tyhjäksi. Voit myös ottaa yhteyttä osoitteeseen metatieto@maanmittauslaitos.fi, niin lisäämme uuden vaihtoehdon listalle.
 
 Resurssin osoite on pakollinen tieto, jos linkki on saatavilla.
 
@@ -124,16 +124,16 @@ Kirjoita tähän aineiston yksilöivä tunnus. Tunnus on 7-numeroinen merkkijono
 
 Yksilöivä resurssitunniste on pakollinen tieto.
 
-**Huom!** Yksilöivä resurssitunniste päivittyy automaattisesti tallennettaessa metatiedot muotoon `http://www.paikkatiedot.fi...`. Älä kirjoita osoitetta tekstikenttään, vaan ainoastaan 7-numeroinen merkkijono.
+**Huom!** Yksilöivä resurssitunniste päivittyy automaattisesti tallennettaessa metatiedot muotoon `http://www.paikkatiedot.fi...`. Älä kirjoita osoitetta tekstikenttään, vaan ``ainoastaan 7-numeroinen merkkijono``.
 
 #### Resurssin kieli 
 
-Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. Mallipohjassa "Aineiston metatiedot (mallipohja)" on oletusarvoisesti valittuna suomi (fin). 
+Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. Mallipohjassa ``Aineiston metatiedot (mallipohja)`` on oletusarvoisesti valittuna suomi (fin). 
 
 Jos haluat vaihtaa kieltä, poista valinta ja ala kirjoittaa haluamasi kielen englanninkielistä nimeä. Vaihtoehdot suodattuvat kirjoittamasi tekstin mukaan.
 
 Jos haluat lisätä kieliversion, siirry muokkausnäkymässä metatietodokumentin loppuun.
-1. Klikkaa plus-painiketta "Vaihtoehtoinen kieli metatiedoille" -tekstin vieressä.
+1. Klikkaa plus-painiketta ``Vaihtoehtoinen kieli metatiedoille`` -tekstin vieressä.
 1. Ala kirjoittaa hakukenttään kielen nimeä englanniksi, jolloin kenttään avautuu pudotusvalikko, josta voit valita kielen. Merkistökoodausta ei tarvitse valita.
 1. Tallenna metatiedot. Tekstikenttiin tulee vaihtoehtoiset tekstikentät valitsemillasi kielillä.
 
@@ -143,9 +143,9 @@ Resurssin kieli on pakollinen tieto, jos aineistossa on tekstisisältöä.
 
 #### Sijaintitiedon esitystapa 
 
-Sijaintitiedon esitystapa on tapa, jolla paikkatiedot esitetään esimerkiksi katselupalvelussa. Useimmiten se on joko "vektori" tai "rasteri".
+Sijaintitiedon esitystapa on tapa, jolla paikkatiedot esitetään esimerkiksi katselupalvelussa. Useimmiten se on joko ``vektori`` tai ``rasteri``.
 
-1. Paina "+ Sijaintitiedon esitystapa" -painiketta.
+1. Paina ``+ Sijaintitiedon esitystapa`` -painiketta.
 1. Valitse sopiva vaihtoehto pudotusvalikosta. Oletuksena on vektori. Voit valita useita esitystapoja. 
 
 Sijainnin esitystapa on pakollinen tieto. 
@@ -154,14 +154,14 @@ Sijainnin esitystapa on pakollinen tieto.
 
 Koodaus määrittelee, miten aineisto on teknisesti toteutettu. Se voi olla esimerkiksi "ESRI Shapefile" tai "GML".
 
-1. Paina "+ Koodaus" -painiketta.
-2. Valitse sopiva vaihtoehto "Suositellut arvot" -pudotusvalikosta. Muita kenttiä ei tarvitse täyttää. Voit valita useita erilaisia formaatteja. Älä kirjoita tietoa versiosta tai käytetystä spesifikaatiosta 
+1. Paina ``+ Koodaus`` -painiketta.
+2. Valitse sopiva vaihtoehto ``Suositellut arvot`` -pudotusvalikosta. Muita kenttiä ei tarvitse täyttää. Voit valita useita erilaisia formaatteja. Älä kirjoita tietoa versiosta tai käytetystä spesifikaatiosta 
 
 Koodaustapa on pakollinen tieto. 
 
 #### Vertausjärjestelmä
 
-Valitse "Koordinaattijärjestelmä"-pudotusvalikosta tietoaineistossa käytetty koordinaattijärjestelmä. Se voi olla esimerkiksi "ETRS89-TM35FIN (E,N) (EPSG:3067)" ja "WGS84 (EPSG:4326)". Voit valita useita.
+Valitse ``Koordinaattijärjestelmä``-pudotusvalikosta tietoaineistossa käytetty koordinaattijärjestelmä. Se voi olla esimerkiksi "ETRS89-TM35FIN (E,N) (EPSG:3067)" ja "WGS84 (EPSG:4326)". Voit valita useita.
 
 Koordinaattijärjestelmä on pakollinen tieto. Voi lisätä aineistolle useamman koordinaattijärjestelmän.
 
@@ -171,7 +171,7 @@ Koordinaattijärjestelmä on pakollinen tieto. Voi lisätä aineistolle useamman
 
 #### Aiheluokka
 
-1. Klikkaa "Hae aiheluokkia".
+1. Klikkaa ``Hae aiheluokkia``.
 2. Valitse pudotusvalikosta sopiva vaihtoehto.
 3. Poista tarvittaessa mallipohjassa valmiiksi valittuna oleva aiheluokka (ympäristö) klikkaamalla ruksia aiheluokan vieressä.
 
@@ -179,18 +179,18 @@ Koordinaattijärjestelmä on pakollinen tieto. Voi lisätä aineistolle useamman
 
 ### Avainsanat
 
-Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla "Hae avainsanoja" ja valitse pudotusvalikosta sopiva vaihtoehto. Jos asiasanastoja puuttuu, löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta "Kaikki JHS158/ISO19139 -elementit. Avautuvan sivun puolivälissä on painike "Lisää asiasanastosta". Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
+Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``Hae avainsanoja`` ja valitse pudotusvalikosta sopiva vaihtoehto. Jos asiasanastoja puuttuu, löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``. Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``. Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
 * Jos olet päivittämässä ennen kesäkuuta 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta alueellinen laajuus sekä hallinnolliset yksiköt ja siitä esim. kunnan nimi
 * Jos Gemet – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ei-inspire aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. Poista mahdollinen vanha versio Gemet INSPIRE-themes sanastosta ja vie asiasanat uusimpaan.
 * Lisää myös Paikkatietohakemiston asiasanasto, jos se puuttuu.
 
-Editorissa avainsanojen kohdalla voi näkyä punainen virheilmoitus "Huom! Avainsanoja ei löydy asiasanastosta. Tähän voi olla syynä, että avainsanoja ei ole tallennettu asiasanastoon käyttöliittymän nykyisellä kielellä. Avainsanat on poistettava tämän asiasanaston alta." Esim. GEMET-INSPIRE themes -sanaston kohdalla olla vain avainsanoja, jotka sanastosta löytyvät. Korjataksesi virheen toimi näin:
+Editorissa avainsanojen kohdalla voi näkyä punainen virheilmoitus ``Huom! Avainsanoja ei löydy asiasanastosta. Tähän voi olla syynä, että avainsanoja ei ole tallennettu asiasanastoon käyttöliittymän nykyisellä kielellä. Avainsanat on poistettava tämän asiasanaston alta.`` Esim. GEMET-INSPIRE themes -sanaston kohdalla olla vain avainsanoja, jotka sanastosta löytyvät. Korjataksesi virheen toimi näin:
 * Siirry pois muokkaustilasta ja ota annetut asiasanat talteen esim. muistioon.
-* Palaa muokkaustilaan ja siirry "Kaikki JHS158/ISO19139 -elementit" -näkymään (löytyy oikean yläkulman silmävalikon alta)
-* Poista virheilmoitus punaisesta "Poista avainsanat" -painikkeesta.
+* Palaa muokkaustilaan ja siirry ``Kaikki JHS158/ISO19139 -elementit`` -näkymään (löytyy oikean yläkulman silmävalikon alta)
+* Poista virheilmoitus punaisesta ``Poista avainsanat`` -painikkeesta.
 * Valitse soveltuva avainsana ”Hae avainsanoja” -tekstikentästä.
-* Lisää samalla mahdolliset puuttuvat asiasanastot ”Lisää asiasanastosta” -painikkeesta (Alueellinen laajuus, Hallinnolliset yksiköt, Paikkatietohakemiston asiasanasto).
+* Lisää samalla mahdolliset puuttuvat asiasanastot ``Lisää asiasanastosta`` -painikkeesta (Alueellinen laajuus, Hallinnolliset yksiköt, Paikkatietohakemiston asiasanasto).
 
 Pakolliset ja suositellut avainsanat asiasanastoittain:
 
@@ -206,7 +206,7 @@ Valitse _kansallinen_ tai _alueellinen_. Kansallinen aineisto kattaa koko Suomen
 
 #### Hallinnolliset yksiköt
 
-Valitse "Suomi", maakunnan nimi (esimerkiksi Etelä-Pohjanmaa) tai kunnan nimi (esimerkiksi Joensuu).
+Valitse ``Suomi``, ``maakunnan nimi`` (esimerkiksi Etelä-Pohjanmaa) tai ``kunnan nimi`` (esimerkiksi Joensuu).
 
 #### Paikkatietohakemiston asiasanasto
 
