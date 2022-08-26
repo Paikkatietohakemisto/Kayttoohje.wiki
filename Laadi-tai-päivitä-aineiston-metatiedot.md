@@ -329,8 +329,6 @@ Jos kyseessä on avoin aineisto, suosittelemme valitsemaan käyttörajoitukseksi
 
 Jos et löydä käyttörajoituksista sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-sihteeristöön metatieto@maanmittauslaitos.fi. Voimme lisätä tarvitsemasi käyttöehdot vaihtoehtoihin, jos ne ovat julkisesti saatavilla verkkosivuilla. 
 
-**Huom!** Rajoitustietojen esittämistapa on muuttunut keväällä 2020. Jos olet päivittänyt näitä tietoja ennen sitä, poista ensin olemassa olevat rajoitustiedot painamalla "Poista kaikki rajoitustiedot" -painiketta. Jos haluat säilyttää vanhat tiedot, voit katsoa [videolta](https://youtu.be/EEcL4KtTNok), miten saat tiedot tallennettua uusien vaatimusten mukaisesti.
-
 ***
 
 ### Vastuuorganisaatio
