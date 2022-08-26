@@ -396,15 +396,15 @@ Tarkista metatietojen oikeellisuus Paikkatietohakemiston validointityökalulla. 
 ### Julkaise metatiedot
 
 Tallennuksen jälkeen julkaise metatiedot:
-1. Poistu muokkaustilasta klikkaamalla "Tallenna ja sulje".
+1. Poistu muokkaustilasta klikkaamalla ``Tallenna ja sulje``.
 1. Paikkatietohakemistoon aukeaa sivu, jolla on kyseiset metatiedot. 
-1. Klikkaa ``Hallinnoi`` ja valitse "Julkaise".
+1. Klikkaa ``Hallinnoi`` ja valitse ``Julkaise``.
 1. Saat poistettua metatiedon julkisen näkyvyyden toistamalla edellä mainitut vaiheet, mutta "Julkaise" sijaan valitse valikosta ``Piilota muilta``.
 
 Nyt metatietodokumentti näkyy julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla julkaista muissa [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunan metatietohaussa](http://www.paikkatietoikkuna.fi).
 
 Voit julkaista kerralla useita metatietoja. 
-1. Valitse hakunäkymässä ruksittamalla metatiedot, jotka haluat julkaista -> Hakutulosten yläpuolelle ilmestyy valikko ``valitut``.
+1. Valitse hakunäkymässä ruksittamalla metatiedot, jotka haluat julkaista -> Hakutulosten yläpuolelle ilmestyy valikko ``Valitut``.
 1. Valitse ``Hallinnoi`` -valikosta ``Julkaise``
 
 ***
@@ -412,6 +412,6 @@ Voit julkaista kerralla useita metatietoja.
 ## Metatiedot muilla kielillä
 
 Siirry muokkausnäkymässä metatietodokumentin loppuun.
-Klikkaa plus-painiketta "Vaihtoehtoinen kieli metatiedoille" -tekstin vieressä.
+Klikkaa plus-painiketta ``Vaihtoehtoinen kieli metatiedoille`` -tekstin vieressä.
 Ala kirjoittaa hakukenttään kielen nimeä englanniksi, jolloin kenttään avautuu pudotusvalikko, josta voit valita kielen. Merkistökoodausta ei tarvitse valita.
 Tallenna metatiedot. Tekstikenttiin tulee vaihtoehtoiset tekstikentät valitsemillasi kielillä.
