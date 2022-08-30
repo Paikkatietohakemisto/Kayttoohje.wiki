@@ -210,9 +210,9 @@ Valitse ``Suomi``, ``maakunnan nimi`` (esimerkiksi Etelä-Pohjanmaa) tai ``kunna
 
 #### Paikkatietohakemiston asiasanasto
 
-Valitse _avoindata.fi_, jos aineisto on avoimesti saatavilla. Aineisto on avointa, mikäli siihen ei liity saatavuusehtoja ja siihen sovelletaan avoimen datan lisenssiä kuten CC BY 4.0, joka mahdollistaa myös kaupallista käyttöä. Suosittelemme käyttämään avoimille aineistoille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
+Valitse ``avoindata.fi``, jos aineisto on avoimesti saatavilla. Aineisto on avointa, mikäli siihen ei liity saatavuusehtoja ja siihen sovelletaan avoimen datan lisenssiä kuten CC BY 4.0, joka mahdollistaa myös kaupallista käyttöä. Suosittelemme käyttämään avoimille aineistoille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
 
-Valitse _Ei-Inspire_, jos aineisto ei kuulu INSPIRE-direktiivin piiriin. Katso [kuntien INSPIRE-velvoitteet](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/inspire-velvoitetulle#kunnat).
+Valitse ``Ei-Inspire``, jos aineisto ei kuulu INSPIRE-direktiivin piiriin. Katso [kuntien INSPIRE-velvoitteet](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/inspire-velvoitetulle#kunnat).
 
 Suosittelemme käyttämään myös muita [Paikkatietohakemiston asiasanaston](https://www.paikkatietohakemisto.fi/asiasanasto/) avainsanoja.
 
