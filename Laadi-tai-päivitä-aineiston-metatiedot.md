@@ -228,11 +228,11 @@ Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaite
 
 Voit määritellä maantieteellisen kattavuuden usealla tavalla:
 * Kirjoita koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
-* Klikkaa "Piirrä minimisuorakaide" ja piirrä kartalle suorakaide rajaamaan aineiston maantieteellistä kattavuutta.
+* Klikkaa ``Piirrä minimisuorakaide`` ja piirrä kartalle suorakaide rajaamaan aineiston maantieteellistä kattavuutta.
 
 Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen. Alueellisissa ja paikallisissa aineistoissa zoomaa ja liikuta kartta sopivaan sijaintiin. 
 
-Maantieteellinen kattavuus on pakollinen tieto. Voit valita useampia minimisuorakaiteita "+ Maantieteellinen kattavuus (minimisuorakaide)"-painikkeella.
+Maantieteellinen kattavuus on pakollinen tieto. Voit valita useampia minimisuorakaiteita ``+ Maantieteellinen kattavuus (minimisuorakaide)``-painikkeella.
 
 ***
 
@@ -243,11 +243,11 @@ Aineistolle on aina määriteltävä luontipäivä, viimeisin päivitysajankohta
 1. Valitse alasvetovalikosta päiväyksen tyyppi: julkaisu / luonti / päivitys. Kutakin tyyppiä voi olla vain yksi päivämäärä.
 1. Kirjoita päivämäärä pp.kk.vvvv -muodossa päivämääräkenttään tai valitse päivä kalenterista.
 
-Voit lisätä toisen päiväyksen klikkaamalla "+ Aikaviite" -painiketta.
+Voit lisätä toisen päiväyksen klikkaamalla ``+ Aikaviite`` -painiketta.
 
 Päiväys on pakollinen tieto.
 
-Päivämäärän lisäksi voit määritellä **ajallisen kattavuuden**. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden "+ Ajallinen kattavuus"-painikkeella. 
+Päivämäärän lisäksi voit määritellä **ajallisen kattavuuden**. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden ``+ Ajallinen kattavuus``-painikkeella. 
 
 Muista poistaa ajallinen kattavuus, jos et ole määritellyt päivämääriä. Poisto onnistuu klikkaamalla punaista ruksia elementin oikealta puolelta.
 
@@ -268,12 +268,12 @@ Sijaintitiedon erotuskyky on joko **mittakaava** tai **näytetiheys**.
 * Näytetiheys: Lähtöaineiston havaintopisteiden välinen etäisyys. Käytetään yleensä hila- ja rasteriaineistoille.
 
 Näin lisäät mittakaavan:
-1. Klikkaa "+ Sijaintitiedon erotuskyky (mittakaava)".
-1. Valitse sopiva arvo "Suositellut arvot" -pudotusvalikosta tai kirjoita mittakaavan nimittäjä kokonaislukuna (esim. 20000) tekstikenttään.
+1. Klikkaa ``+ Sijaintitiedon erotuskyky (mittakaava)``.
+1. Valitse sopiva arvo ``Suositellut arvot`` -pudotusvalikosta tai kirjoita mittakaavan nimittäjä kokonaislukuna (esim. 20000) tekstikenttään.
 
 Näin lisäät näytetiheyden:
-1. Klikkaa "+ Sijaintitiedon erotuskyky (näytetiheys)".
-1. Valitse sopiva arvo "Suositellut arvot" -pudotusvalikosta tai kirjoita näytepisteiden etäisyys kokonaislukuna (esim. 100) ensimmäiseen tekstikenttään ja mittayksikön lyhenne (esim. "cm") toiseen kenttään.
+1. Klikkaa ``+ Sijaintitiedon erotuskyky (näytetiheys)``.
+1. Valitse sopiva arvo ``Suositellut arvot`` -pudotusvalikosta tai kirjoita näytepisteiden etäisyys kokonaislukuna (esim. 100) ensimmäiseen tekstikenttään ja mittayksikön lyhenne (esim. "cm") toiseen kenttään.
 
 Sijaintitiedon erotuskyky on pakollinen tieto, jos se on määriteltävissä. Voit lisätä aineistolle useamman sijaintitiedon erotuskyvyn.
 
@@ -311,18 +311,18 @@ Huom! Jos metatietodokumenttisi on monikielinen, ei elementtiryhmän tietojen mu
 
 Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita ovat saatavuuden rajoitteet ja käyttörajoitteet.
 
-Huom! Rajoitustietojen esittämistapa on muuttunut keväällä 2020. Jos olet päivittänyt näitä tietoja ennen sitä, poista ensin olemassa olevat rajoitustiedot painamalla "Poista kaikki rajoitustiedot" -painiketta. Jos haluat säilyttää vanhat tiedot, voit katsoa [videolta](https://youtu.be/EEcL4KtTNok), miten saat tiedot tallennettua uusien vaatimusten mukaisesti. Helpoin tapa saada rajoitteet korjattua on poistaa kaikki nykyiset rajoitteet ja valita sen jälkeen alasvetovalikoista sopivimmat vaihtoehdot.
+Huom! Rajoitustietojen esittämistapa on muuttunut keväällä 2020. Jos olet päivittänyt näitä tietoja ennen sitä, poista ensin olemassa olevat rajoitustiedot painamalla ``Poista kaikki rajoitustiedot`` -painiketta. Jos haluat säilyttää vanhat tiedot, voit katsoa [videolta](https://youtu.be/EEcL4KtTNok), miten saat tiedot tallennettua uusien vaatimusten mukaisesti. Helpoin tapa saada rajoitteet korjattua on poistaa kaikki nykyiset rajoitteet ja valita sen jälkeen alasvetovalikoista sopivimmat vaihtoehdot.
 
 **Saatavuuden rajoitteet** kertovat, onko aineiston julkista saatavuutta rajoitettu. 
 
-1. Klikkaa "+ Saatavuuden rajoitteet" -painiketta.
+1. Klikkaa ``+ Saatavuuden rajoitteet`` -painiketta.
 1. Klikkaa tekstikenttää ja valitse sopiva vaihtoehto avautuvasta pudotusvalikosta.
 
-Suosittelemme valitsemaan "Julkista saatavuutta ei ole rajoitettu", vaikka aineiston käyttö vaatisi tunnistautumisen ja olisi maksullista.
+Suosittelemme valitsemaan ``Julkista saatavuutta ei ole rajoitettu``, vaikka aineiston käyttö vaatisi tunnistautumisen ja olisi maksullista.
 
 **Käyttörajoitteet** kertovat, onko aineiston käyttöä rajoitettu esimerkiksi lisenssiehdoilla tai muilla sopimuksilla.
 
-1. Klikkaa "+ Saatavuuden rajoitteet" -painiketta.
+1. Klikkaa ``+ Saatavuuden rajoitteet`` -painiketta.
 1. Klikkaa tekstikenttää ja valitse sopiva vaihtoehto avautuvasta pudotusvalikosta.
 
 Jos kyseessä on avoin aineisto, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin tai [CC0 1.0 Yleismaailmallinen (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/deed.fi) -lisenssin [JHS 189 Avoimen tiedon käyttölupa](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-189-avoimen-tietoaineiston-kayttolupa) -suosituksen mukaisesti.
@@ -336,9 +336,9 @@ Jos et löydä käyttörajoituksista sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-
 Vastuuorganisaatio on aineiston luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
 
 Lisää seuraavat tiedot:
-* Organisaation nimi: Suosi koko organisaation virallista nimeä, kuten "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä.
-* Sähköposti: Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä. 
-* Rooli: Suosittelemme valitsemaan rooliksi "omistaja", joka on mallipohjassa oletusarvoisesti. Voit myös valita toisen roolin, jos se tuntuu sopivammalta.
+* Organisaation nimi: ``Suosi koko organisaation virallista nimeä``, kuten "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä.
+* Sähköposti: ``Suosi organisaation yhteistä`` sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä. 
+* Rooli: Suosittelemme valitsemaan rooliksi ``omistaja``, joka on mallipohjassa oletusarvoisesti. Voit myös valita toisen roolin, jos se tuntuu sopivammalta.
 
 Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation "+"-painikkeella.
 
@@ -351,28 +351,28 @@ Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaati
 Metatiedon metatiedot antavat tietoa metatietodokumentista, jota olet juuri laatimassa.
 
 **Metatiedon yhteystaho** on organisaatio, joka on vastuussa metatietodokumentin laatimisesta ja päivittämisestä. Määrittele yhteystaholle seuraavat tiedot:
-* Organisaation nimi: Suosi koko organisaation virallista nimeä, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä.
-* Sähköposti: Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
-* Rooli: Roolin on oltava aina "yhteystaho". Se on mallipohjassa oletusarvoisesti.
+* Organisaation nimi: ``Suosi koko organisaation virallista nimeä``, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä.
+* Sähköposti: ``Suosi organisaation yhteistä sähköpostiosoitetta``. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
+* Rooli: Roolin on oltava aina ``yhteystaho``. Se on mallipohjassa oletusarvoisesti.
 
 Huom! Muistathan täyttää myös vastuuorganisaation tiedot. 
 
 **Metatiedon päiväys** on viimeisin ajankohta, jolloin metatietodokumenttia on päivitetty. Paikkatietohakemisto päivittää sen automaattisesti.
 
-**Metatiedon kieli** on kieli, jolla metatietodokumentti on laadittu. "Aineiston metatiedot (mallipohja)" -mallipohjassa se on oletusarvoisesti suomi ("fin"). Voit tarvittaessa vaihtaa kieleksi ruotsin "swe" tai englannin "eng". Jos haluat laatia metatiedot usealla kielellä, katso alempaa ohje [metatiedot muilla kielillä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-p%C3%A4ivit%C3%A4-aineiston-metatiedot#metatiedot-muilla-kielill%C3%A4).
+**Metatiedon kieli** on kieli, jolla metatietodokumentti on laadittu. ``Aineiston metatiedot (mallipohja)`` -mallipohjassa se on oletusarvoisesti suomi ("fin"). Voit tarvittaessa vaihtaa kieleksi ruotsin "swe" tai englannin "eng". Jos haluat laatia metatiedot usealla kielellä, katso alempaa ohje [metatiedot muilla kielillä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-p%C3%A4ivit%C3%A4-aineiston-metatiedot#metatiedot-muilla-kielill%C3%A4).
 
 ***
 
 ### Näytekuva
 
 Jos haluat lisätä metatietodokumenttiin näytekuvan, toimi näin:
-* Klikkaa muokkausnäkymän oikeassa yläkulmassa Liittyvät resurssit → Lisää → Nimi → Lisää näytekuva.
-* Lataa kuva tietokoneelta "+ Online-lähde" -painikkeella. 
+* Klikkaa muokkausnäkymän oikeassa yläkulmassa ``Liittyvät resurssit`` → ``Lisää`` → ``Nimi`` → ``Lisää näytekuva``.
+* Lataa kuva tietokoneelta ``+ Online-lähde`` -painikkeella. 
 * Kuvan latauduttua klikkaa tiedostopankkiin ilmestyvää tiedoston nimeä, jolloin kuvasta ilmestyy esikatselu ja nimikenttä vasempaan reunaan. 
 * Anna kuvalle nimi (näkyy tallennuksen jälkeen kuvan alla). 
-* Paina lopuksi "Lisää verkko-osoite" -painiketta.
+* Paina lopuksi ``Lisää verkko-osoite`` -painiketta.
 
-Kun olet lisännyt näytekuvan, paina "Tallenna metatiedot", kuva tulee näkyviin metatietodokumenttiin.
+Kun olet lisännyt näytekuvan, paina ``Tallenna metatiedot``, kuva tulee näkyviin metatietodokumenttiin.
 Sivulla on myös mahdollista tehdä kuva aineistoon liittyvien katselupalvelujen perusteella. Tämän toiminta on kuitenkin epävarmaa, ja siksi emme suosittele käyttämään sitä.
 
 ***
@@ -385,7 +385,7 @@ Lopuksi tallenna metatiedot vielä kerran:
 
 Klikkaa sivun oikeassa yläkulmassa toista seuraavista painikkeista:
 * Tallenna ja sulje: Poistut muokkaustilasta tallennustilan jälkeen.
-* Tallenna metatiedot: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen. Jos et halua muuttaa metatiedon päivämäärää, valitse "Vähäinen muutos" kohdasta "Tallenna metatiedot".
+* Tallenna metatiedot: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen. Jos et halua muuttaa metatiedon päivämäärää, valitse ``Vähäinen muutos`` kohdasta ``Tallenna metatiedot``.
 
 ### Validoi metatiedot
 
