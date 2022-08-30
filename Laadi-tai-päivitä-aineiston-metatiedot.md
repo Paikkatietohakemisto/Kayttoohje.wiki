@@ -218,7 +218,7 @@ Suosittelemme käyttämään myös muita [Paikkatietohakemiston asiasanaston](ht
 
 #### Muut asiasanastot
 
-Paikkatietohakemistossa on käytettävissä myös muita asiasanastoja. Löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``. Aukenevan sivun puolivälissä on painike ``Lisää asiasanastosta``. Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
+Paikkatietohakemistossa on käytettävissä myös muita asiasanastoja. Löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``. Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``. Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
 ***
 
@@ -395,7 +395,7 @@ Tarkista metatietojen oikeellisuus Paikkatietohakemiston validointityökalulla. 
 
 Tallennuksen jälkeen julkaise metatiedot:
 1. Poistu muokkaustilasta klikkaamalla ``Tallenna ja sulje``.
-1. Paikkatietohakemistoon aukeaa sivu, jolla on kyseiset metatiedot. 
+1. Paikkatietohakemistoon avautuu sivu, jolla on kyseiset metatiedot. 
 1. Klikkaa ``Hallinnoi`` ja valitse ``Julkaise``.
 1. Saat poistettua metatiedon julkisen näkyvyyden toistamalla edellä mainitut vaiheet, mutta "Julkaise" sijaan valitse valikosta ``Piilota muilta``.
 
