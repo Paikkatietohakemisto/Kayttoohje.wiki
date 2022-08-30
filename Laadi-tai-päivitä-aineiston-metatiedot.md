@@ -411,5 +411,15 @@ Voit julkaista kerralla useita metatietoja.
 
 Siirry muokkausnäkymässä metatietodokumentin loppuun.
 Klikkaa plus-painiketta ``Vaihtoehtoinen kieli metatiedoille`` -tekstin vieressä.
+  
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/vaihtoehtoinenKieli.PNG">  
+  
+Paina `+`-nappia, ja syötä haluamasi lisäkieli `Kielikoodi`-kenttään alle avautuvassa näkymässä (voit jättää Merkistökoodaus-kentän tyhjäksi). Jos haluat lisätä useampia kieliä, paina alla olevaa `+`-nappia. Uudet kieliominaisuudet tulevat näkyviin, kun tallennat muutokset.  
 Ala kirjoittaa hakukenttään kielen nimeä englanniksi, jolloin kenttään avautuu pudotusvalikko, josta voit valita kielen. Merkistökoodausta ei tarvitse valita.
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/useampiLisakieli.PNG">  
+
+Tallennuksen jälkeen metatietopohjaan päivittyy lisäkentät valituille kielille. Voit vaihtaa kielinäkymää valitsemalla yksi/kaikki.
+
+<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/multilang.PNG"> 
+
 Tallenna metatiedot. Tekstikenttiin tulee vaihtoehtoiset tekstikentät valitsemillasi kielillä.
