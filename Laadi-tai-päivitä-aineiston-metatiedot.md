@@ -202,7 +202,7 @@ Suosittelemme valitsemaan ainoastaan yhden teeman, joka on vastaava kuin aineist
 
 #### Alueellinen laajuus 
 
-Valitse _kansallinen_ tai _alueellinen_. Kansallinen aineisto kattaa koko Suomen alueen. Alueellinen aineisto kattaa pienemmän alueen, kuten kunnan tai maakunnan alueen. Voit halutessasi valita myös muita avainsanoja tästä asiasanastosta.
+Valitse ``kansallinen`` tai ``alueellinen``. Kansallinen aineisto kattaa koko Suomen alueen. Alueellinen aineisto kattaa pienemmän alueen, kuten kunnan tai maakunnan alueen. Voit halutessasi valita myös muita avainsanoja tästä asiasanastosta.
 
 #### Hallinnolliset yksiköt
 
