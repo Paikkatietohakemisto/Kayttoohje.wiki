@@ -249,8 +249,6 @@ Päiväys on pakollinen tieto.
 
 Päivämäärän lisäksi voit määritellä **ajallisen kattavuuden**. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden ``+ Ajallinen kattavuus``-painikkeella. 
 
-Muista poistaa ajallinen kattavuus, jos et ole määritellyt päivämääriä. Poisto onnistuu klikkaamalla punaista ruksia elementin oikealta puolelta.
-
 ***
 
 ### Laatutiedot
