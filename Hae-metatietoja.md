@@ -43,7 +43,7 @@ Hakusivulla klikkaa hakukentän vieressä olevaa kolmea pistettä, niin saat auk
 
 Näiden hakuehtojen lisäksi sivun vasemmassa laidassa on **valintatyökalu**, joissa voit valita sopivan vaihtoehdon annetuista vaihtoehdoista.
 
-Voit myös **rajata hakualueen** oikeassa alakulmassa olevalta kartalta. Jos valitset "leikkaa", näytetään kaikki metatiedot, joiden kattavuusalue on osittain tai kokonaan rajaamasi alueen sisäpuolella. Jos valitset "sisältää", näytetään kaikki metatiedot, joiden kattavuusalue on kokonaan rajaamasi alueen sisäpuolella. Saat lähennettyä ja loitonnettua karttaa rullaamalla hiiren keskimmäisellä painikkeella. 
+Voit myös **rajata hakualueen** oikeassa alakulmassa olevalta kartalta. Jos valitset "leikkaa", näytetään kaikki metatiedot, joiden kattavuusalue on osittain tai kokonaan rajaamasi alueen sisäpuolella. Jos valitset "sisältää", näytetään kaikki metatiedot, joiden kattavuusalue on kokonaan rajaamasi alueen sisäpuolella. Saat lähennettyä ja loitonnettua karttaa rullaamalla hiiren keskimmäisellä painikkeella. Saat kynäikonin jälleen näkyviin, kun päivität selainsivun.
 
 Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
 
