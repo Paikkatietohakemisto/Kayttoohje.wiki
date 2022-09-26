@@ -29,6 +29,13 @@ Luku painikkeen oikeassa yläkulmassa kertoo, kuinka monta paikkatietoaineistoa 
 
 ***
 
+## Hae aluerajauksella
+Voit myös **rajata hakualueen** oikeassa alakulmassa olevalta kartalta. Jos valitset "leikkaa", näytetään kaikki metatiedot, joiden kattavuusalue on osittain tai kokonaan rajaamasi alueen sisäpuolella. Jos valitset "sisältää", näytetään kaikki metatiedot, joiden kattavuusalue on kokonaan rajaamasi alueen sisäpuolella. Saat lähennettyä ja loitonnettua karttaa rullaamalla hiiren keskimmäisellä painikkeella. Saat kynäikonin jälleen näkyviin, kun päivität selainsivun.
+
+Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
+
+***
+
 ## Hae uusimmat ja katsotuimmat
 
 Etusivun alalaidassa on listattuna viimeksi lisätyt ja katsotuimmat metatiedot. Ne päivittyvät automaattisesti, kun metatietoja lisätään tai kun niitä katsotaan.
@@ -42,8 +49,6 @@ Jos ylläkuvatut hakutoiminnot eivät riitä, voit suodattaa hakutuloksia hakueh
 Hakusivulla klikkaa hakukentän vieressä olevaa kolmea pistettä, niin saat auki **tarkemmat hakuehdot**.
 
 Näiden hakuehtojen lisäksi sivun vasemmassa laidassa on **valintatyökalu**, joissa voit valita sopivan vaihtoehdon annetuista vaihtoehdoista.
-
-Voit myös **rajata hakualueen** oikeassa alakulmassa olevalta kartalta. Jos valitset "leikkaa", näytetään kaikki metatiedot, joiden kattavuusalue on osittain tai kokonaan rajaamasi alueen sisäpuolella. Jos valitset "sisältää", näytetään kaikki metatiedot, joiden kattavuusalue on kokonaan rajaamasi alueen sisäpuolella. Saat lähennettyä ja loitonnettua karttaa rullaamalla hiiren keskimmäisellä painikkeella. Saat kynäikonin jälleen näkyviin, kun päivität selainsivun.
 
 Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
 
