@@ -9,7 +9,7 @@ Paikkatietohakemiston pääasiallinen käyttötarkoitus on metatietojen laatimin
 ## Hae hakusanalla
 Kirjoita etusivulla olevaan hakukenttään sana, jolla haluat hakea. Haku kohdistuu aineiston tai palvelun nimeen, tiivistelmään, avainsanoihin tai organisaation nimeen.
 
-Hakusanan voi katkaista *-merkillä. Esimerkiksi hakusanalla "Helsin*" löytyvät kaikki paikkatietoaineistot ja -palvelut, joiden metatiedoissa on Helsin-alkuinen sana.
+Hakusanan voi katkaista tähtimerkillä. Esimerkiksi hakusanalla "Helsin*" löytyvät kaikki paikkatietoaineistot ja -palvelut, joiden metatiedoissa on Helsin-alkuinen sana.
 
 Kun olet kirjoittanut hakusanan, paina suurennuslasi-painiketta.
 
@@ -43,7 +43,7 @@ Hakusivulla klikkaa hakukentän vieressä olevaa kolmea pistettä, niin saat auk
 
 Näiden hakuehtojen lisäksi sivun vasemmassa laidassa on **valintatyökalu**, joissa voit valita sopivan vaihtoehdon annetuista vaihtoehdoista.
 
-Voit myös **rajata hakualueen** oikeassa alakulmassa olevalta kartalta. Jos valitset "leikkaa", näytetään kaikki metatiedot, joiden kattavuusalue on osittain tai kokonaan rajaamasi alueen sisäpuolella. Jos valitset "sisältää", näytetään kaikki metatiedot, joiden kattavuusalue on kokonaan rajaamasi alueen sisäpuolella.
+Voit myös **rajata hakualueen** oikeassa alakulmassa olevalta kartalta. Jos valitset "leikkaa", näytetään kaikki metatiedot, joiden kattavuusalue on osittain tai kokonaan rajaamasi alueen sisäpuolella. Jos valitset "sisältää", näytetään kaikki metatiedot, joiden kattavuusalue on kokonaan rajaamasi alueen sisäpuolella. Saat lähennettyä ja loitonnettua karttaa rullaamalla hiiren keskimmäisellä painikkeella. 
 
 Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
 
