@@ -9,7 +9,7 @@ Paikkatietohakemiston pääasiallinen käyttötarkoitus on metatietojen laatimin
 ## Hae hakusanalla
 Kirjoita etusivulla olevaan hakukenttään sana, jolla haluat hakea. Haku kohdistuu aineiston tai palvelun nimeen, tiivistelmään, avainsanoihin tai organisaation nimeen.
 
-Hakusanan voi katkaista tähtimerkillä. Esimerkiksi hakusanalla "Helsin*" löytyvät kaikki paikkatietoaineistot ja -palvelut, joiden metatiedoissa on Helsin-alkuinen sana.
+Voit katkaista hakusanan tähtimerkillä. Esimerkiksi hakusanalla "Helsin*" löytyvät kaikki paikkatietoaineistot ja -palvelut, joiden metatiedoissa on Helsin-alkuinen sana.
 
 Kun olet kirjoittanut hakusanan, paina suurennuslasi-painiketta.
 
