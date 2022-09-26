@@ -16,13 +16,11 @@ Kun olet kirjoittanut hakusanan, paina suurennuslasi-painiketta.
 ***
 
 ## Hae kaikki metatiedot
-
 Jätä hakukenttä tyhjäksi ja paina suurennuslasi-painiketta.
 
 ***
 
 ## Hae teemoittain
-
 Etusivulla on listattu aiheluokat ja palvelutyypit. Valitse aiheluokka tai palvelutyyppi ja klikkaa kyseistä painiketta. Näin pääset selaamaan valinnan mukaisia paikkatietoaineistoja tai -palveluja. Aiheluokka tai palvelutyyppi määräytyy sen mukaan, mitä tiedontuottaja on tallentanut kyseiseen metatietoelementtiin.
 
 Luku painikkeen oikeassa yläkulmassa kertoo, kuinka monta paikkatietoaineistoa tai -palvelua kyseiseen aiheluokkaan tai palvelutyyppiin kuuluu.
