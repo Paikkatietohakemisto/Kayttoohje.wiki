@@ -20,7 +20,7 @@
 
 ## Standardi on muuttunut
 
-Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Nämä kaikki metatietoelementit löytyvät "Palvelun metatiedot (mallipohja)"-nimisestä mallipohjasta valmiina.
+Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Nämä kaikki metatietoelementit löytyvät ``Palvelun metatiedot (mallipohja)``-nimisestä mallipohjasta valmiina.
 
 Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Kesäkuussa 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
 * palvelun nimi ja resurssin tiivistelmä
@@ -43,16 +43,16 @@ Huom! Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](https
 ## Luo uusi metatietodokumentti
 
 1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä metatieto@maanmittauslaitos.fi.
-1. Valitse ylälaidan navigaatiossa: Metatiedon laatijalle >> Uusi metatieto.
-1. Valitse Luo uusi -sarakkeesta (ensimmäinen vasemmalta) "Palvelu".
+1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` >> ``Uusi metatieto``.
+1. Valitse Luo uusi -sarakkeesta (ensimmäinen vasemmalta) ``Palvelu``.
 1. Valitse Mallipohja-sarakkeesta (toinen vasemmalta) palvelun tyypin mukaisesti:
-   * "Katselupalvelun metatiedot (mallipohja)": Katselupalvelu on esimerkiksi WMS- tai WMTS-palvelu.
-   * "Latauspalvelun metatiedot (mallipohja)": Latauspalvelu on esimerkiksi WFS-palvelu, Atom-syöte tai OGC API Features -palvelu.
-   * "Paikkatietopalvelun metatiedot (mallipohja)": Paikkatietopalvelu on julkinen ja yleishyödyllinen palvelu, joka sisältää INSPIRE-aineistoja. Paikkatietopalvelu ei ole INSPIRE-direktiivin mukainen katselu-, lataus-, haku- tai muunnospalvelu, vaan se voi olla esimerkiksi karttapalvelu tai REST API -palvelu.
+   * ``Katselupalvelun metatiedot (mallipohja)``: Katselupalvelu on esimerkiksi WMS- tai WMTS-palvelu.
+   * ``Latauspalvelun metatiedot (mallipohja)``: Latauspalvelu on esimerkiksi WFS-palvelu, Atom-syöte tai OGC API Features -palvelu.
+   * ``Paikkatietopalvelun metatiedot (mallipohja)``: Paikkatietopalvelu on julkinen ja yleishyödyllinen palvelu, joka sisältää INSPIRE-aineistoja. Paikkatietopalvelu ei ole INSPIRE-direktiivin mukainen katselu-, lataus-, haku- tai muunnospalvelu, vaan se voi olla esimerkiksi karttapalvelu tai REST API -palvelu.
 1. Valitse Organisaatio-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
-1. Klikkaa "Uusi metatietodokumentti" ja pääset laatimaan metatietoja.
+1. Klikkaa ``Uusi metatietodokumentti`` ja pääset laatimaan metatietoja.
 
-Jos haluat laatia palvelun metatiedot ruotsiksi, valitse "INSPIRE - metadata för geodatatjänster".
+Jos haluat laatia palvelun metatiedot ruotsiksi, valitse ``INSPIRE - metadata för geodatatjänster``.
 
 Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
 
@@ -61,9 +61,9 @@ Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). L
 ## Muokkaa olemassa olevaa metatietodokumenttia
 
 1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä metatieto@maanmittauslaitos.fi.
-1. Valitse ylälaidan navigaatiossa: Metatiedon laatijalle >> Muokkaa metatietoja.
+1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` >> ``Muokkaa metatietoja``.
 1. Valitse listalta metatietodokumentti, jonka tietoja haluat päivittää. Käytä apuna hakutoimintoja:
-   * Vain käyttäjän omat metatiedot: Klikkaa "Vain käyttäjän omat metatiedot" vieressä oleva valintaruutu valituksi ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
+   * Vain käyttäjän omat metatiedot: Klikkaa ``Vain käyttäjän omat metatiedot`` vieressä oleva valintaruutu valituksi ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
    * Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia. Listalla näkyvät vain hakuehdon mukaiset metatiedot.
    * Haku hakuehdoilla: Valitse sivun vasemman laidassa olevista hakukentistä sopivat hakuehdot. Lista suodattuu automaattisesti valintojesi mukaan. 
 1. Klikkaa valitsemasi dokumentin nimen oikealla puolella olevaa kynäkuvaketta ja pääset muokkaamaan metatietoja.
@@ -121,7 +121,7 @@ Valitse Suositellut arvot -listalta palvelua kuvaava arvo:
 * Latauspalvelu: WFS-palvelu tai INSPIRE-ATOM (Huom! Älä valitse "Atom-syöte"-arvoa.)
 * Paikkatietopalvelu: *Jätä arvo tyhjäksi.*
 
-Voit lisätä myös muita linkkejä "+ Resurssin osoite"-painikkeella. Jos palvelusta on esimerkiksi saatavilla lisätietoa organisaation verkkosivuilla, voit lisätä linkin tälle sivulle. Valitse sille suositelluksi arvoksi URL-osoite.
+Voit lisätä myös muita linkkejä ``+ Resurssin osoite``-painikkeella. Jos palvelusta on esimerkiksi saatavilla lisätietoa organisaation verkkosivuilla, voit lisätä linkin tälle sivulle. Valitse sille suositelluksi arvoksi URL-osoite.
 
 Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
 
@@ -131,7 +131,7 @@ Resurssin osoite on pakollinen tieto.
 
 #### Vertausjärjestelmä
 
-Valitse "Koordinaattijärjestelmä"-pudotusvalikosta tietoaineistossa käytetty koordinaattijärjestelmä. Se voi olla esimerkiksi "ETRS89-TM35FIN (E,N) (EPSG:3067)" ja "WGS84 (EPSG:4326)". 
+Valitse ``Koordinaattijärjestelmä``-pudotusvalikosta tietoaineistossa käytetty koordinaattijärjestelmä. Se voi olla esimerkiksi "ETRS89-TM35FIN (E,N) (EPSG:3067)" ja "WGS84 (EPSG:4326)". 
 
 Koordinaattijärjestelmä on *pakollinen tieto paikkatietopalveluille*. Muille palveluille tieto ei ole pakollinen. Voit kuitenkin lisätä myös niille yhden tai useamman koordinaattijärjestelmän, jos tieto on mielestäsi oleellinen.
 
@@ -158,10 +158,10 @@ Liitännäisresurssi on linkki kuvailtavan palvelun kautta saatavilla olevan ain
 
 Helpoimmin liitännäisresurssin lisääminen onnistuu käyttöliittymän oikeasta laidasta: 
 
-1. Valitse Liittyvät resurssit -otsikon alta Lisää-valikosta "Aineisto".
+1. Valitse Liittyvät resurssit -otsikon alta Lisää-valikosta ``Aineisto``.
 1. Valitse avautuvasta ikkunasta haluamasi aineisto klikkaamalla aineiston nimeä. Voit hakea aineistoja yläreunan hakutoiminnolla tai selata lista taulukon alareunan nuolinäppäimillä.
-1. Klikkaa ikkunan alareunasta valituksi kohta "Lisää linkki aineistoon", jos haluat että aineiston metatietokuvaukseen lisätään linkki tämän palvelun metatietoihin. Tämä ei ole pakollista, mutta tieto on käyttäjälle helpommin saavutettavissa.
-1. Klikkaa "Aineisto". Nyt linkki aineiston metatietoihin näkyy käyttöliittymässä kohdassa "Liitännäisresurssi (operatesOn)" >> "Palveluun liittyvät tietoaineistot". 
+1. Klikkaa ikkunan alareunasta valituksi kohta ``Lisää linkki aineistoon``, jos haluat että aineiston metatietokuvaukseen lisätään linkki tämän palvelun metatietoihin. Tämä ei ole pakollista, mutta tieto on käyttäjälle helpommin saavutettavissa.
+1. Klikkaa ``Aineisto``. Nyt linkki aineiston metatietoihin näkyy käyttöliittymässä kohdassa ``Liitännäisresurssi (operatesOn)`` >> "Palveluun liittyvät tietoaineistot". 
 
 Vähintään yksi liitännäisresurssi on pakollinen tieto. Jos palvelu tarjoaa myös muiden tuottamia aineistoja, suosittelemme linkittämään niidenkin metatietoihin, mikäli ne ovat saatavilla. 
 
@@ -169,7 +169,7 @@ Vähintään yksi liitännäisresurssi on pakollinen tieto. Jos palvelu tarjoaa 
 
 ### Avainsanat
 
-Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla "Hae avainsanoja" ja valitse pudotusvalikosta sopiva vaihtoehto. Jos asiasanastoja puuttuu, löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta "Kaikki JHS158/ISO19139 -elementit. Avautuvan sivun puolivälissä on painike "Lisää asiasanastosta". Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
+Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``Hae avainsanoja`` ja valitse pudotusvalikosta sopiva vaihtoehto. Jos asiasanastoja puuttuu, löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta "Kaikki JHS158/ISO19139 -elementit. Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``. Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
 * Jos olet päivittämässä ennen kesäkuuta 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta hallinnolliset yksiköt ja siitä  esim. kunnan nimi 
 * Jos Gemet – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ei-inspire aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. Poista mahdollinen vanha versio Gemet INSPIRE-themes sanastosta ja vie asiasanat uusimpaan.
@@ -180,10 +180,10 @@ Pakolliset ja suositellut avainsanat asiasanastoittain:
 #### Paikkatietopalvelut
 
 Valitse sopivin vaihtoehto. Suosittelemme käyttämään seuraavia avainsanoja:
-* Katselupalvelu: "Karttakuvapalvelu"
-* Latauspalvelu >> WFS: "Tietokohdepalvelu"
-* Latauspalvelu >> ATOM-syöte: "Tietotuotepalvelu"
-* Paikkatietopalvelu >> Karttapalvelu: "Käyttöliittymäpalvelut"
+* Katselupalvelu: ``Karttakuvapalvelu``
+* Latauspalvelu >> WFS: ``Tietokohdepalvelu``
+* Latauspalvelu >> ATOM-syöte: ``Tietotuotepalvelu``
+* Paikkatietopalvelu >> Karttapalvelu: ``Käyttöliittymäpalvelut``
 
 Yllä mainitut avainsanat on oletusarvoisesti valittuna mallipohjissa. Kaikki vaihtoehdot ovat luettavissa [komission sivuilla](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). Suomenkielisen listan saat näkyviin valitsemalla oikeasta yläkulmassa "suomi (fi)".
 
@@ -192,12 +192,12 @@ Tämä avainsana on pakollinen.
 #### INSPIRE Service taxonomy
 
 Valitse yksi avainsana. Suosittelemme käyttämään seuraavia avainsanoja:
-* Katselupalvelu: "infoMapAccessService"
-* Latauspalvelu >> WFS: "infoFeatureAccessService"
-* Latauspalvelu >> ATOM-syöte: "infoProductAccessService"
-* Paikkatietopalvelu >> Karttapalvelu: "humanInteractionService"
+* Katselupalvelu: ``infoMapAccessService``
+* Latauspalvelu >> WFS: ``infoFeatureAccessService``
+* Latauspalvelu >> ATOM-syöte: ``infoProductAccessService``
+* Paikkatietopalvelu >> Karttapalvelu: ``humanInteractionService``
 
-Avainsanan on oltava vastaava kuin Paikkatietopalvelu-avainsana (ks. edellinen kohta). Vastaavan "INSPIRE Service Taxonomy"-avainsanan saat klikkaamalla kyseistä Paikkatietopalvelu-avainsanaa [komission sivuilla](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). "INSPIRE Service Taxonomy" on avautuvan verkkosivun URL-osoitteen viimeinen sana. 
+Avainsanan on oltava vastaava kuin Paikkatietopalvelu-avainsana (ks. edellinen kohta). Vastaavan ``INSPIRE Service Taxonomy``-avainsanan saat klikkaamalla kyseistä Paikkatietopalvelu-avainsanaa [komission sivuilla](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). ``INSPIRE Service Taxonomy`` on avautuvan verkkosivun URL-osoitteen viimeinen sana. 
 
 Esimerkki:
 * Kuvattava palvelu: katselupalvelu
