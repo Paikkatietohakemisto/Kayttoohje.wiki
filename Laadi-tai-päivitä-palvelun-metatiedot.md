@@ -219,18 +219,18 @@ Valitse _kansallinen_ tai _alueellinen_. Kansallinen aineisto kattaa koko Suomen
 
 #### Paikkatietohakemiston asiasanasto
 
-Valitse "avoindata.fi", jos palvelu ja vähintään yksi palvelussa tarjolla olevista aineistoista on avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä. Palvelu on avoin, mikäli siihen ei liity saatavuusehtoja ja siihen sekä sieltä saatavilla olevaan dataan (esim. WMS-palvelusta saatavilla oleva GeoTiff:in osalta) sovelletaan avoimen datan lisenssiä. Suosittelemme tällöin käyttämään avoimille palveluille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi), joka mahdollistaa myös kaupallista käyttöä tai vastaavia käyttöehtoja.
+Valitse ``avoindata.fi``, jos palvelu ja vähintään yksi palvelussa tarjolla olevista aineistoista on avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä. Palvelu on avoin, mikäli siihen ei liity saatavuusehtoja ja siihen sekä sieltä saatavilla olevaan dataan (esim. WMS-palvelusta saatavilla oleva GeoTiff:in osalta) sovelletaan avoimen datan lisenssiä. Suosittelemme tällöin käyttämään avoimille palveluille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi), joka mahdollistaa myös kaupallista käyttöä tai vastaavia käyttöehtoja.
 
-Valitse "Ei-Inspire", jos paikkatietopalvelu ei tarjoa tai hyödynnä INSPIRE-teemoihin kuuluvia aineistoja ja siten ei kuulu INSPIRE-direktiivin piiriin. 
+Valitse ``Ei-Inspire``, jos paikkatietopalvelu ei tarjoa tai hyödynnä INSPIRE-teemoihin kuuluvia aineistoja ja siten ei kuulu INSPIRE-direktiivin piiriin. 
 
 Suosittelemme lisäämään myös muita soveltuvia [Paikkatietohakemiston asiasanaston](https://www.paikkatietohakemisto.fi/asiasanasto/) avainsanoja. Jos et löydä sopivaa avainsanaa, pyydä lisäämään se vaihtoehtoihin lähettämällä sähköpostia osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
 #### Hallinnolliset yksiköt
 
-Valitse "Suomi", maakunnan nimi (esimerkiksi Etelä-Pohjanmaa) tai kunnan nimi (esimerkiksi Joensuu).
+Valitse Suomi, maakunnan nimi (esimerkiksi Etelä-Pohjanmaa) tai kunnan nimi (esimerkiksi Joensuu).
 
 #### Muut asiasanastot
-Paikkatietohakemistossa on käytettävissä myös muita asiasanastoja. Löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta "Kaikki JHS158/ISO19139 -elementit. Avautuvan sivun puolivälissä on painike "Lisää asiasanastosta". Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
+Paikkatietohakemistossa on käytettävissä myös muita asiasanastoja. Löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``. Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``. Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
 ***
 
@@ -238,7 +238,7 @@ Paikkatietohakemistossa on käytettävissä myös muita asiasanastoja. Löydät 
 
 Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella.
 Klikkaa + Maantieteellinen kattavuus (bounding box). Voit määritellä maantieteellisen kattavuuden joko
-* Klikkaamalla "Piirrä kattavuus" ja piirtämällä kartalle minimisuorakaiteen maantieteellistä kattavuutta vastaavaan kohtaan.
+* Klikkaamalla ``Piirrä kattavuus`` ja piirtämällä kartalle minimisuorakaiteen maantieteellistä kattavuutta vastaavaan kohtaan.
 * Kirjoittamalla koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
 
 Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen.
@@ -258,7 +258,7 @@ Voit lisätä toisen päiväyksen klikkaamalla "+ Aikaviite" -painiketta. Samaa 
 
 Päiväys on pakollinen tieto.
 
-Päivämäärän lisäksi voit määritellä **ajallisen kattavuuden**. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden "+ Ajallinen kattavuus"-painikkeella. 
+Päivämäärän lisäksi voit määritellä **ajallisen kattavuuden**. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden ``+ Ajallinen kattavuus``-painikkeella. 
 
 Muista poistaa ajallinen kattavuus, jos et ole määritellyt päivämääriä. Poisto onnistuu klikkaamalla punaista ruksia elementin oikealla puolella.
 
@@ -310,18 +310,18 @@ Huom! Jos metatietodokumenttisi on monikielinen, ei elementtiryhmän tietojen mu
 
 Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita ovat saatavuuden rajoitteet ja käyttörajoitteet. 
 
-Huom! Rajoitustietojen esittämistapa on muuttunut keväällä 2020. Jos olet päivittänyt näitä tietoja ennen sitä, poista ensin olemassa olevat rajoitustiedot painamalla "Poista kaikki rajoitustiedot" -painiketta. Jos haluat säilyttää vanhat tiedot, voit katsoa [videolta](https://youtu.be/EEcL4KtTNok), miten saat tiedot tallennettua uusien vaatimusten mukaisesti. Helpoin tapa saada rajoitteet korjattua on poistaa kaikki nykyiset rajoitteet ja valita sen jälkeen alasvetovalikoista sopivimmat vaihtoehdot.
+Huom! Rajoitustietojen esittämistapa on muuttunut keväällä 2020. Jos olet päivittänyt näitä tietoja ennen sitä, poista ensin olemassa olevat rajoitustiedot painamalla ``Poista kaikki rajoitustiedot`` -painiketta. Jos haluat säilyttää vanhat tiedot, voit katsoa [videolta](https://youtu.be/EEcL4KtTNok), miten saat tiedot tallennettua uusien vaatimusten mukaisesti. Helpoin tapa saada rajoitteet korjattua on poistaa kaikki nykyiset rajoitteet ja valita sen jälkeen alasvetovalikoista sopivimmat vaihtoehdot.
 
 **Saatavuuden rajoitteet** kertovat, onko aineisto julkista saatavuutta rajoitettu.
 
-1. Klikkaa "+ Saatavuuden rajoitteet" -painiketta.
+1. Klikkaa ``+ Saatavuuden rajoitteet`` -painiketta.
 1. Klikkaa tekstikenttää ja valitse sopiva vaihtoehto pudotusvalikosta.
 
-Suosittelemme valitsemaan "Julkista saatavuutta ei ole rajoitettu", vaikka palvelun käyttö vaatisi tunnistautumisen ja olisi maksullista.
+Suosittelemme valitsemaan ``Julkista saatavuutta ei ole rajoitettu``, vaikka palvelun käyttö vaatisi tunnistautumisen ja olisi maksullista.
 
 **Käyttörajoitteet** kertovat, onko aineiston käyttöä rajoitettu esimerkiksi lisenssiehdoilla tai muilla sopimuksilla.
 
-1. Klikkaa "+ Saatavuuden rajoitteet" -painiketta.
+1. Klikkaa ``+ Saatavuuden rajoitteet`` -painiketta.
 1. Klikkaa tekstikenttää ja valitse sopiva vaihtoehto pudotusvalikosta.
 
 Jos palvelu ja vähintään yksi palvelussa tarjolla olevista aineistoista avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin tai [CC0 1.0 Yleismaailmallinen (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/deed.fi) -lisenssin [JHS 189 Avoimen tiedon käyttölupa](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-189-avoimen-tietoaineiston-kayttolupa) -suosituksen mukaisesti.
@@ -338,9 +338,9 @@ Määrittele seuraavat tiedot:
 
 * **Organisaation nimi:** Suosi koko organisaation virallista nimeä, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä. Mieti voisiko nimeä lyhentää, jos siinä jo lukee myös esim. yksikön nimi.
 * **Sähköposti:** Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
-* **Rooli:** Suosittelemme valitsemaan rooliksi "omistaja", joka on mallipohjassa oletusarvoisesti. Voit myös valita toisen roolin, jos se tuntuu sopivammalta.
+* **Rooli:** Suosittelemme valitsemaan rooliksi ``omistaja``, joka on mallipohjassa oletusarvoisesti. Voit myös valita toisen roolin, jos se tuntuu sopivammalta.
 
-Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation "+"-painikkeella.
+Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation ``+``-painikkeella.
 
 **Huom!** Muistathan täyttää myös metatiedon yhteystahon tiedot.
 
@@ -354,13 +354,13 @@ Metatiedon yhteystaho on organisaatio, joka on vastuussa metatietodokumentin laa
 
 * **Organisaation nimi:** Suosi koko organisaation virallista nimeä, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä. Mieti voisiko nimeä lyhentää, jos siinä jo lukee myös esim. yksikön nimi.
 * **Sähköposti:** Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
-* **Rooli:** Roolin on oltava aina "yhteystaho" (pointOfContact). Se on mallipohjassa oletusarvoisesti.
+* **Rooli:** Roolin on oltava aina ``yhteystaho`` (pointOfContact). Se on mallipohjassa oletusarvoisesti.
 
 **Huom!** Muistathan täyttää myös vastuuorganisaation tiedot.
 
 **Päiväys** on viimeisin ajankohta, jolloin metatietodokumenttia on päivitetty. Paikkatietohakemisto päivittää sen automaattisesti.
 
-**Metatiedon** kieli on kieli, jolla metatietodokumentti on laadittu. "Aineiston metatiedot (mallipohja)" -mallipohjassa se on oletusarvoisesti suomi ("fin"). Voit tarvittaessa vaihtaa kieleksi ruotsin "swe" tai englannin "eng". Jos haluat laatia metatiedot usealla kielellä, tutustu [erilliseen ohjeeseen](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lis%C3%A4%C3%A4-toiminnallisuuksia#metatiedot-usealla-kielell%C3%A4).
+**Metatiedon** kieli on kieli, jolla metatietodokumentti on laadittu. ``Aineiston metatiedot (mallipohja)`` -mallipohjassa se on oletusarvoisesti suomi ("fin"). Voit tarvittaessa vaihtaa kieleksi ruotsin ``swe`` tai englannin ``eng``. Jos haluat laatia metatiedot usealla kielellä, tutustu [erilliseen ohjeeseen](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lis%C3%A4%C3%A4-toiminnallisuuksia#metatiedot-usealla-kielell%C3%A4).
 
 ***
 
@@ -372,7 +372,7 @@ Lopuksi tallenna metatiedot vielä kerran:
 
 Klikkaa sivun oikeassa yläkulmassa toista seuraavista painikkeista:
 * Tallenna ja sulje: Poistut muokkaustilasta tallennustilan jälkeen.
-* Tallenna metatieto: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen. Jos et halua muuttaa metatiedon päivämäärää, valitse "Vähäinen muutos" kohdasta "Tallenna metatiedot".
+* Tallenna metatieto: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen. Jos et halua muuttaa metatiedon päivämäärää, valitse ``Vähäinen muutos`` kohdasta ``Tallenna metatiedot``.
 
 ***
 
@@ -384,13 +384,13 @@ Tarkista metatietojen oikeellisuus Paikkatietohakemiston validointityökalulla. 
 ### Julkaise metatiedot
 
 Tallennuksen jälkeen julkaise metatiedot:
-1. Poistu muokkaustilasta klikkaamalla "Tallenna ja sulje".
+1. Poistu muokkaustilasta klikkaamalla ``Tallenna ja sulje``.
 1. Paikkatietohakemistoon avautuu sivu, jolla on kyseiset metatiedot. Pääset samalla sivulle klikkaamalla metatietodokumentin nimeä metatietolistauksessa hakusivulla tai editorin etusivulla.
-1. Klikkaa "Hallinnoi metatietoja" ja valitse "Julkaise".
+1. Klikkaa ``Hallinnoi metatietoja`` ja valitse ``Julkaise``.
 
 Nyt metatietodokumentti näkyy julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla julkaista muissa [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunassa](http://www.paikkatietoikkuna.fi).
 
-Jos haluat perua metatietodokumentin julkaisun, valitse viimeisessä vaiheessa "Julkaise" sijaan "Peru julkaisu".
+Jos haluat perua metatietodokumentin julkaisun, valitse viimeisessä vaiheessa ``Julkaise`` sijaan ``Peru julkaisu``.
 
 ***
 
@@ -401,7 +401,7 @@ Klikkaa plus-painiketta ``Vaihtoehtoinen kieli metatiedoille`` -tekstin vieress�
   
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/vaihtoehtoinenKieli.PNG">  
   
-Paina `+`-nappia, ja syötä haluamasi lisäkieli `Kielikoodi`-kenttään alle avautuvassa näkymässä (voit jättää Merkistökoodaus-kentän tyhjäksi). Ala kirjoittaa hakukenttään kielen nimeä englanniksi, jolloin kenttään avautuu pudotusvalikko, josta voit valita kielen. Jos haluat lisätä useampia kieliä, paina alla olevaa `+`-nappia. Uudet kieliominaisuudet tulevat näkyviin, kun tallennat muutokset.  
+Paina ``+``-nappia, ja syötä haluamasi lisäkieli ``Kielikoodi``-kenttään alle avautuvassa näkymässä (voit jättää Merkistökoodaus-kentän tyhjäksi). Ala kirjoittaa hakukenttään kielen nimeä englanniksi, jolloin kenttään avautuu pudotusvalikko, josta voit valita kielen. Jos haluat lisätä useampia kieliä, paina alla olevaa ``+``-nappia. Uudet kieliominaisuudet tulevat näkyviin, kun tallennat muutokset.  
 
 <img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/useampiLisakieli.PNG">  
 
