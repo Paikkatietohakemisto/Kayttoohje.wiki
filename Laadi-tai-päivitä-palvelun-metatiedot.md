@@ -254,7 +254,7 @@ Palvelulle on aina määriteltävä luontipäivä, viimeisin päivitysajankohta 
 1. Valitse alasvetovalikosta päiväyksen tyyppi: julkaisu / luonti / päivitys.
 1. Kirjoita päivämäärä pp.kk.vvvv -muodossa päivämääräkenttään tai valitse päivä kalenterista.
 
-Voit lisätä toisen päiväyksen klikkaamalla "+ Aikaviite" -painiketta. Samaa tyyppiä olevia päivämääriä ei saa olla useita.
+Voit lisätä toisen päiväyksen klikkaamalla ``+ Aikaviite`` -painiketta. Samaa tyyppiä olevia päivämääriä ei saa olla useita.
 
 Päiväys on pakollinen tieto.
 
