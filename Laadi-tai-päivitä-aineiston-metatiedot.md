@@ -291,7 +291,7 @@ Sääntöjenmukaisuudelle on määriteltävä neljä elementtiä: otsikko, päiv
 * Otsikko: KOMISSION ASETUS (EU) N:o 1089/2010, annettu 23 päivänä marraskuuta 2010, Euroopan parlamentin ja neuvoston direktiivin 2007/2/EY täytäntöönpanosta paikkatietoaineistojen ja -palvelujen yhteentoimivuuden osalta
 * Ruotsiksi: KOMMISSIONENS FÖRORDNING (EU) nr 1089/2010 av den 23 november 2010 om genomförande av Europaparlamentets och rådets direktiv 2007/2/EG vad gäller interoperabilitet för rumsliga datamängder och datatjänster
 * Englanniksi: COMMISSION REGULATION (EU) No 1089/2010 of 23 November 2010 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services
-* Päivämäärä: 2010-11-23
+* Päivämäärä: 08.12.2010
 
 **Selitys** voi olla esimerkiksi:
 * Aineisto ei ole sääntöjenmukainen. (Tämä on mallipohjassa oletusarvoisesti.)
