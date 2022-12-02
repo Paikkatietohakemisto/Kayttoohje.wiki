@@ -6,7 +6,7 @@ Näitä hakupalveluita ovat esim. [Googlen Dataset Search -palvelu](https://data
 
 ### Ketkä laativat metatietokuvaukset? 
 
-Tiedontuottajat laativat metatiedot. 
+Piakkatietoaineistojen ja -palveluiden tuottajat laativat metatiedot. 
 
 ### Miksi paikkatietoaineistot  ja -palvelut kuvataan Paikkatietohakemistossa? 
 
