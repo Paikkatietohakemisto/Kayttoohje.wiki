@@ -9,5 +9,6 @@
 1. [Tulkitse palvelumetatietojen validoinnin tulokset](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Palvelumetatietojen-validoinnin-tulokset)
 1. [Hae metatietoja](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Hae-metatietoja)
 1. [Tuo metatiedot](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Tuo-metatiedot-omalta-palvelimeltasi)
+1. [Usein kysyttyä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/UKK)
 
 [Paikkatietohakemistoon](http://www.paikkatietohakemisto.fi)
