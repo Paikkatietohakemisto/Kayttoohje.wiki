@@ -2,7 +2,7 @@
 
 Paikkatietojen metatiedoilla on keskeinen rooli paikkatietoaineistojen ja -palveluiden löytämiseksi.  Kun paikkatiedot on kuvattu metatiedoilla, ne löytyvät eri metatietoja hyödyntävistä tiedonhakupalveluista. Ideana on, että tiedon käyttäjien ei tarvitse käydä etsimässä jokaisen tiedontuottajan verkkosivuilla, vaan voi hakea keskitetyistä palveluista.  
 
-Näitä hakupalveluita ovat esim. Googlen Dataset Search –palvelu (https://datasetsearch.research.google.com/), Digi- ja väestötietoviraston Avoindata.fi -palvelu ja sen eurooppalaisen vastine Euroopan dataportaali (https://data.europa.eu/en),  INSPIRE-geoportaali (https://inspire-geoportal.ec.europa.eu/), johon Paikkatietohakemiston INSPIRE-aineistojen metatiedot siirtyvät sekä lukuisia muita alueellisia palveluita, kuten Tampereen kaupungin dataportaali. 
+Näitä hakupalveluita ovat esim. Googlen Dataset Search –palvelu (https://datasetsearch.research.google.com/), Digi- ja väestötietoviraston Avoindata.fi -palvelu ja sen eurooppalaisen vastine Euroopan dataportaali (https://data.europa.eu/en), INSPIRE-geoportaali (https://inspire-geoportal.ec.europa.eu/), johon Paikkatietohakemiston INSPIRE-aineistojen metatiedot siirtyvät sekä lukuisia muita alueellisia palveluita, kuten Tampereen kaupungin dataportaali. 
 
 ### Ketkä laativat metatietokuvaukset? 
 
@@ -26,7 +26,7 @@ Kannattaa kuvata myös aineistot ja palvelut, jotka eivät ole avoimia, jos niit
 
 ### Mistä löydän ajantasaiset pohjat Paikkatietohakemistossa? 
 
-Löydät ajan tasalla olevat pohjat Paikkatietohakemistosta “uusi metatieto” -painikkeen alla. 
+Löydät ajan tasalla olevat pohjat Paikkatietohakemistosta ``uusi metatieto`` -painikkeen alla. 
 
 ### Tarvitaanko palvelumetatiedoille tiedostotunniste? 
 
