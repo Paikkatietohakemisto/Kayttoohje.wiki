@@ -35,7 +35,7 @@ Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tu
 * vastuuorganisaatio
 * metatiedon tiedot
 
-Päivitys parantaa paikkatietoaineistojen ja palveluiden löydettävyyttä ja lisää niiden käyttöä. Myös INSPIRE-seurantatulokset paranevat, sillä ne perustuvat Suomen osalta Paikkatietohakemistosta automaattisesti kerättyihin, validoinnin läpäisseisiin metatietoihin. Vanhan standardin mukaiset metatiedot eivät sitä läpäise.
+Päivitys parantaa paikkatietoaineistojen ja palveluiden löydettävyyttä ja lisää niiden käyttöä. Myös INSPIRE-seurantatulokset paranevat, sillä ne perustuvat Suomen osalta Paikkatietohakemistosta automaattisesti kerättyihin, validoinnin läpäisseisiin metatietoihin (joiden avainsanana ei ole ei-inspire). Vanhan standardin mukaiset metatiedot eivät sitä läpäise.
    
 Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](http://www.jhs-suositukset.fi/suomi/jhs158) liitteessä 4. Jos haluat käyttää lisäksi muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta. Saman kuvakkeen kautta voit halutessasi tutkia metatietoja myös XML-muodossa.
 
