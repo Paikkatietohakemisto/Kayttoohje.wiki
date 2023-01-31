@@ -41,7 +41,7 @@ Huom! Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](https
 
 ## Luo uusi metatietodokumentti
 
-1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä metatieto@maanmittauslaitos.fi.
+1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia``, ota yhteyttä metatieto@maanmittauslaitos.fi.
 1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` >> ``Uusi metatieto``.
 1. Valitse Luo uusi -sarakkeesta (ensimmäinen vasemmalta) ``Palvelu``.
 1. Valitse Mallipohja-sarakkeesta (toinen vasemmalta) palvelun tyypin mukaisesti:
