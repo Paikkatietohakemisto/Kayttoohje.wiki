@@ -58,7 +58,7 @@ Täytä metatiedot alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](
 
 ## Muokkaa olemassa olevaa metatietodokumenttia
 
-1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia tai haluat muokata suomenkielinen metatiedon myös ruotsiksi ja/tai englanniksi, ota yhteyttä metatieto@maanmittauslaitos.fi.
+1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia`` tai haluat ``muokata suomenkielinen metatiedon myös ruotsiksi ja/tai englanniksi``, ota yhteyttä metatieto@maanmittauslaitos.fi.
 1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` > ``Muokkaa metatietoja``.
 1. Valitse listalta metatietodokumentti, jonka tietoja haluat päivittää. Käytä apuna hakutoimintoja:
    * Vain käyttäjän omat metatiedot: Klikkaa ``Vain käyttäjän omat metatiedot`` vieressä oleva valintaruutu valituksi ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
