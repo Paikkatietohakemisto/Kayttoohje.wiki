@@ -16,7 +16,6 @@
    * [Metatiedon tiedot](#metatiedon-tiedot)
    * [Näytekuva](#näytekuva)
 1. [Tallenna ja julkaise metatiedot](#tallenna-validoi-ja-julkaise-metatiedot)
-1. [Metatiedot muilla kielillä](#metatiedot-muilla-kielillä)
 
 ***
 
@@ -47,7 +46,7 @@ Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suositukse
 1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä metatieto@maanmittauslaitos.fi.
 1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` >> ``Uusi metatieto``. Voit myös aloittaa kopioimalla äskettäin luomasi metatiedon valikosta ``Hallinnoi`` >> ``Monista``. Toisen tiedontuottajan kuvausten monistamista ei suositella, sillä se voi teettää lisätyötä.
 1. Valitse ``Lisää uusi`` -sarakkeesta (ensimmäinen vasemmalta) ``"Tietoaineisto"``.
-1. Valitse ``Mallipohja``-sarakkeesta (toinen vasemmalta) ``"Aineiston metatiedot (mallipohja)"``.
+1. Valitse ``Mallipohja``-sarakkeesta (toinen vasemmalta) ``"Aineiston metatiedot (mallipohja)"``. Jos olet laatimassa metatietoja suomen lisäksi ruotsiksi ja/englanniksi, valitse ``"Aineiston metatiedot (mallipohja) monikielinen"``.
 1. Valitse ``Organisaatio``-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
 1. Klikkaa ``"Uusi metatietodokumentti"`` ja pääset laatimaan metatietoja.
 
@@ -404,20 +403,3 @@ Voit julkaista kerralla useita metatietoja.
 1. Valitse ``Hallinnoi`` -valikosta ``Julkaise``
 
 ***
-
-## Metatiedot muilla kielillä
-
-Siirry muokkausnäkymässä metatietodokumentin loppuun.
-Klikkaa plus-painiketta ``Vaihtoehtoinen kieli metatiedoille`` -tekstin vieressä.
-  
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/vaihtoehtoinenKieli.PNG">  
-  
-Paina `+`-nappia, ja syötä haluamasi lisäkieli `Kielikoodi`-kenttään alle avautuvassa näkymässä (voit jättää Merkistökoodaus-kentän tyhjäksi). Ala kirjoittaa hakukenttään kielen nimeä englanniksi, jolloin kenttään avautuu pudotusvalikko, josta voit valita kielen. Jos haluat lisätä useampia kieliä, paina alla olevaa `+`-nappia. Uudet kieliominaisuudet tulevat näkyviin, kun tallennat muutokset.  
-
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/useampiLisakieli.PNG">  
-
-Tallennuksen jälkeen metatietopohjaan päivittyy lisäkentät valituille kielille. Voit vaihtaa kielinäkymää valitsemalla yksi/kaikki.
-
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/multilang.PNG"> 
-
-Tallenna metatiedot. Tekstikenttiin tulee vaihtoehtoiset tekstikentät valitsemillasi kielillä.
