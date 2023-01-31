@@ -14,7 +14,6 @@
    * [Vastuuorganisaatio](#vastuuorganisaatio)
    * [Metatiedon tiedot](#metatiedon-tiedot)
 1. [Tallenna ja julkaise metatiedot](#tallenna-ja-julkaise-metatiedot)
-1. [Metatiedot muilla kielillä](#metatiedot-muilla-kielillä)
 
 ***
 
@@ -49,10 +48,11 @@ Huom! Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](https
    * ``Katselupalvelun metatiedot (mallipohja)``: Katselupalvelu on esimerkiksi WMS- tai WMTS-palvelu.
    * ``Latauspalvelun metatiedot (mallipohja)``: Latauspalvelu on esimerkiksi WFS-palvelu, Atom-syöte tai OGC API Features -palvelu.
    * ``Paikkatietopalvelun metatiedot (mallipohja)``: Paikkatietopalvelu on julkinen ja yleishyödyllinen palvelu, joka sisältää INSPIRE-aineistoja. Paikkatietopalvelu ei ole INSPIRE-direktiivin mukainen katselu-, lataus-, haku- tai muunnospalvelu, vaan se voi olla esimerkiksi karttapalvelu tai REST API -palvelu.
+1. Jos olet laatimassa metatietoja suomen lisäksi ruotsiksi ja/tai englanniksi, valitse ""mallipohjista monikielinen vaihtoehto"".
 1. Valitse Organisaatio-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
 1. Klikkaa ``Uusi metatietodokumentti`` ja pääset laatimaan metatietoja.
 
-Jos haluat laatia palvelun metatiedot ruotsiksi, valitse ``INSPIRE - metadata för geodatatjänster``.
+Jos haluat laatia palvelun metatiedot pelkästään ruotsiksi, valitse pohjaksi ``INSPIRE - metadata för geodatatjänster``.
 
 Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
 
@@ -60,7 +60,7 @@ Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). L
 
 ## Muokkaa olemassa olevaa metatietodokumenttia
 
-1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä metatieto@maanmittauslaitos.fi.
+1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia`` tai haluat ``muokata suomenkielinen metatiedon myös ruotsiksi ja/tai englanniksi``, ota yhteyttä metatieto@maanmittauslaitos.fi.
 1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` >> ``Muokkaa metatietoja``.
 1. Valitse listalta metatietodokumentti, jonka tietoja haluat päivittää. Käytä apuna hakutoimintoja:
    * Vain käyttäjän omat metatiedot: Klikkaa ``Vain käyttäjän omat metatiedot`` vieressä oleva valintaruutu valituksi ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
@@ -393,20 +393,3 @@ Nyt metatietodokumentti näkyy julkisena kaikille ja se voidaan hakurajapintapal
 Jos haluat perua metatietodokumentin julkaisun, valitse viimeisessä vaiheessa ``Julkaise`` sijaan ``Peru julkaisu``.
 
 ***
-
-## Metatiedot muilla kielillä
-
-Siirry muokkausnäkymässä metatietodokumentin loppuun.
-Klikkaa plus-painiketta ``Vaihtoehtoinen kieli metatiedoille`` -tekstin vieressä.
-  
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/vaihtoehtoinenKieli.PNG">  
-  
-Paina ``+``-nappia, ja syötä haluamasi lisäkieli ``Kielikoodi``-kenttään alle avautuvassa näkymässä (voit jättää Merkistökoodaus-kentän tyhjäksi). Ala kirjoittaa hakukenttään kielen nimeä englanniksi, jolloin kenttään avautuu pudotusvalikko, josta voit valita kielen. Jos haluat lisätä useampia kieliä, paina alla olevaa ``+``-nappia. Uudet kieliominaisuudet tulevat näkyviin, kun tallennat muutokset.  
-
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/useampiLisakieli.PNG">  
-
-Tallennuksen jälkeen metatietopohjaan päivittyy lisäkentät valituille kielille. Voit vaihtaa kielinäkymää valitsemalla yksi/kaikki.
-
-<img src="https://github.com/Paikkatietohakemisto/Kayttoohje/blob/master/img/multilang.PNG"> 
-
-Tallenna metatiedot. Tekstikenttiin tulee vaihtoehtoiset tekstikentät valitsemillasi kielillä.
