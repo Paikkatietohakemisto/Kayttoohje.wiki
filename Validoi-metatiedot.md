@@ -12,7 +12,8 @@ Voit validoida metatiedot Paikkatietoikkunassa, kun ne ovat muokkaustilassa. Tal
 
 Käynnistä validointi valitsemalla ajettava testi ja odota hetki.
 * ``aineistometatiedot (TG version 2.0 - Data sets and series)``
-* ``palvelumetatiedot (TG version 2.0 - Network services``
+* ``katselu- ja latauspalvelumetatiedot (TG version 2.0 - Network services)``
+* ``paikkatietopalvelumetatiedot (TG version 2.0 - Invocabele SDS services)``
 
 **Huom!**
 Jos laadit metatiedot aineistolle tai palvelulle, joka ei kuulu INSPIRE-direktiivin piiriin, lisää metatietoihin avainsana "Ei-Inspire". Tällöin metatietoja ei tarvitse validoida INSPIRE-vaatimusten mukaan ja ne eivät vaikuta Suomen INSPIRE-seurannan tuloksiin. Paikkatietohakemistossa julkaistut INSPIRE-metatiedot haetaan nimittäin automaattisesti CSW-rajapintapalvelun kautta Euroopan komission ylläpitämään [INSPIRE Geoportal](https://inspire-geoportal.ec.europa.eu/) -palveluun. Tämä koskee tosiaan ainoastaan niitä metatietoja, joille ei ole asetettu avainsanaksi "Ei-Inspire"-avainsanaa.
