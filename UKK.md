@@ -18,7 +18,9 @@ Paikkatietohakemisto on Suomen kansallinen, kaikille avoin ja maksuton paikkatie
 
 ### Pitääkö paikkatiedot kuvata myös Avoindata.fi-palveluun? 
 
-Paikkatietohakemisto on paikkatietojen ensisijainen kuvauspaikka ja mahdollistaa kuvaustietojen kattavan tallentamisen. Jos Paikkatietohakemistossa laittaa avainsanaksi ``avoindata.fi``, kuvaus siirtyy samalla ``Avoindata.fi -palveluun``.  Toiseen suuntaan tiedot eivät siirry. Paikkatiedot kannattaa siis kuvata Paikkatietohakemistoon ja muut avoimet tietoaineistot Avoindata.fi -palveluun.  
+Paikkatietohakemisto on paikkatietojen ensisijainen kuvauspaikka ja mahdollistaa kuvaustietojen kattavan tallentamisen. Jos Paikkatietohakemistossa laittaa avainsanaksi ``avoindata.fi``, kuvaus siirtyy samalla ``Avoindata.fi -palveluun``.  Toiseen suuntaan tiedot eivät siirry. Paikkatiedot kannattaa siis kuvata Paikkatietohakemistoon ja muut avoimet tietoaineistot Avoindata.fi -palveluun. Jatkossa vain ne Paikkatietohakemiston metatiedot, joilla on  avainsana "avoindata.fi" JA käyttöehtona joko "CC 0" TAI "CC BY 4.0" siirtyvät Avoindata.fi -palveluun.
+
+ 
 
 ### Tuleeko myös ei-avoimet paikkatiedot kuvata? 
 
