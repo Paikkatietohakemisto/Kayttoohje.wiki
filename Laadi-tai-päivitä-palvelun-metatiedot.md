@@ -179,7 +179,7 @@ Pakolliset ja suositellut avainsanat asiasanastoittain:
 
 #### Paikkatietopalvelut
 
-Valitse sopivin vaihtoehto. Suosittelemme käyttämään seuraavia avainsanoja:
+Valitse sopivin vaihtoehto. 
 * Katselupalvelu >> WMS/WMTS: ``Karttakuvapalvelu``
 * Latauspalvelu >> WFS: ``Tietokohdepalvelu``
 * Latauspalvelu >> ATOM-syöte: ``Tietotuotepalvelu``
@@ -191,7 +191,7 @@ Tämä avainsana on pakollinen.
 
 #### INSPIRE Service taxonomy
 
-Valitse yksi avainsana. Suosittelemme käyttämään seuraavia avainsanoja:
+Valitse yksi avainsana. 
 * Katselupalvelu WMS/WMTS: ``infoMapAccessService``
 * Latauspalvelu >> WFS: ``infoFeatureAccessService``
 * Latauspalvelu >> ATOM-syöte: ``infoProductAccessService``
