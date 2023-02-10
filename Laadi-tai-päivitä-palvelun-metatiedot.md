@@ -192,9 +192,9 @@ Tämä avainsana on pakollinen.
 #### INSPIRE Service taxonomy
 
 Valitse yksi avainsana. 
-* Katselupalvelu WMS/WMTS: ``infoMapAccessService``
-* Latauspalvelu >> WFS: ``infoFeatureAccessService``
-* Latauspalvelu >> ATOM-syöte: ``infoProductAccessService``
+* Katselupalvelu >> WMS/WMTS ``infoMapAccessService``
+* Latauspalvelu >> WFS ``infoFeatureAccessService``
+* Latauspalvelu >> ATOM-syöte ``infoProductAccessService``
 * Paikkatietopalvelu >> Esim. karttapalvelu on ``humanInteractionService`` ja paikantamispalvelu on ``spatialPositioningService``
 
 Avainsanan on oltava vastaava kuin Paikkatietopalvelut-avainsana (ks. edellinen kohta). Vastaavan ``INSPIRE Service Taxonomy``-avainsanan saat klikkaamalla kyseistä Paikkatietopalvelu-avainsanaa [komission sivuilla](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). ``INSPIRE Service Taxonomy`` on avautuvan verkkosivun URL-osoitteen viimeinen sana. 
