@@ -109,7 +109,7 @@ Resurssin osoite on linkki katselupalveluun, latauspalveluun tai verkkosivulle. 
 
 Voit lisätä myös muita linkkejä ``+ Resurssin osoite``-painikkeella. Esim. linkki palveluun, josta ko. aineisto on saatavilla, vaikka palvelu ei ole oman organisaatiosi ylläpidossa, esimerkiksi opiskelijoille suunnattu Paituli-palvelu.
 
-HUOM! Linkkien tulee olla validissa URL-muodossa (http: tai https.-alkuisia). On tärkeätä lisätä WMS/WFS tms. palvelun osoite, josta aineisto on saatavilla. Tämä tieto saattaa joskus löytyä vain palvelumetatiedoista, mutta sitä kannattaa hyödyntää myös ao. aineistometatietojen kohdalla. Aineistometatietojen osalta voit lisätä tänne myös muita hyödyllisiä linkkejä.
+HUOM! Linkkien tulee olla validissa URL-muodossa eli http tai https-alkuisia. On tärkeätä lisätä WMS/WFS tms. palvelun osoite, josta aineisto on saatavilla. Tämä tieto saattaa joskus löytyä vain palvelumetatiedoista, mutta sitä kannattaa hyödyntää myös ao. aineistometatietojen kohdalla. Aineistometatietojen osalta voit lisätä tänne myös muita hyödyllisiä linkkejä.
 
 Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
 
