@@ -129,12 +129,7 @@ Yksilöivä resurssitunniste on pakollinen tieto.
 
 Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. Mallipohjassa ``Aineiston metatiedot (mallipohja)`` on oletusarvoisesti valittuna suomi (fin). 
 
-Jos haluat vaihtaa kieltä, poista valinta ja ala kirjoittaa haluamasi kielen englanninkielistä nimeä. Vaihtoehdot suodattuvat kirjoittamasi tekstin mukaan.
-
-Jos haluat lisätä kieliversion, siirry muokkausnäkymässä metatietodokumentin loppuun.
-1. Klikkaa plus-painiketta ``Vaihtoehtoinen kieli metatiedoille`` -tekstin vieressä.
-1. Ala kirjoittaa hakukenttään kielen nimeä englanniksi, jolloin kenttään avautuu pudotusvalikko, josta voit valita kielen. Merkistökoodausta ei tarvitse valita.
-1. Tallenna metatiedot. Tekstikenttiin tulee vaihtoehtoiset tekstikentät valitsemillasi kielillä.
+Jos haluat vaihtaa kieltä, poista valinta ja ala kirjoittaa haluamasi kielen englanninkielistä nimeä. Vaihtoehdot suodattuvat kirjoittamasi tekstin mukaan. Lisäät kielen samalla tavalla plusmerkillä.
 
 Resurssin kieli on pakollinen tieto, jos aineistossa on tekstisisältöä.
 
