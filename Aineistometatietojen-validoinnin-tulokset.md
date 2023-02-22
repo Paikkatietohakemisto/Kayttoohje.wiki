@@ -104,7 +104,7 @@ Ohje: Tarkista, että aineistolle on määritelty vähintään yksi [aiheluokka]
 ### Distribution (Jakelutiedot)
 
 Kohta: md datasets-and-series 1.8: Resource Locator <br/>
-Ohje: Tarkista, että [resurssin osoite](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#resurssin-osoite) on ilmoitettu oikein.
+Ohje: Tarkista, että [resurssin osoite](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#resurssin-osoite) toimii ja on ilmoitettu oikein.
 
 Kohta: md datasets-and-series 1.9: Data Quality Info Section
 Ohje: Tarkista JHS-näkymästä, että laatuelementtejä on vain yksi. Tarkista, että raportoinnin laajuuden hierarkiataso on tietoaineisto tai tietoaineistosarja.
