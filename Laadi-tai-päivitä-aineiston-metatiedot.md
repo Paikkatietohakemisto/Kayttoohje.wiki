@@ -349,7 +349,7 @@ Huom! Muistathan täyttää myös vastuuorganisaation tiedot. Metatiedon yhteyst
 
 **Metatiedon päiväys** on viimeisin ajankohta, jolloin metatietodokumenttia on päivitetty. Paikkatietohakemisto päivittää sen automaattisesti.
 
-**Metatiedon kieli** on kieli, jolla metatietodokumentti on laadittu. ``Aineiston metatiedot (mallipohja)`` -mallipohjassa se on oletusarvoisesti suomi ("fin"). Voit tarvittaessa vaihtaa kieleksi ruotsin "swe" tai englannin "eng". Jos haluat laatia metatiedot usealla kielellä, katso alempaa ohje [metatiedot muilla kielillä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-p%C3%A4ivit%C3%A4-aineiston-metatiedot#metatiedot-muilla-kielill%C3%A4).
+**Metatiedon kieli** on kieli, jolla metatietodokumentti on laadittu. ``Aineiston metatiedot (mallipohja)`` -mallipohjassa se on oletusarvoisesti suomi ("fin"). Ole yhteydessä osoitteeseen metatieto@maanmittauslaitos.fi, jos haluat lisätä vaihtoehtoisen kielen tai vaihtaa metatiedon pääkielen. 
 
 ***
 
