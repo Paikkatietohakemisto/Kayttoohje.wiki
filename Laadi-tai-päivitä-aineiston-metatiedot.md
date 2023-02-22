@@ -333,11 +333,10 @@ Jos et löydä käyttörajoituksista sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-
 Vastuuorganisaatio on aineiston luomisesta, hallinnasta, ylläpidosta tai jakelusta vastaava organisaatio.
 
 Lisää seuraavat tiedot:
-* Organisaation nimi: ``Suosi koko organisaation virallista nimeä``, kuten "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä.
+* Organisaation nimi: ``Suosi koko organisaation virallista nimeä``, kuten "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä. 
 * Sähköposti: ``Suosi organisaation yhteistä`` sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä. 
-* Rooli: Suosittelemme valitsemaan rooliksi ``omistaja``, joka on mallipohjassa oletusarvoisesti. Voit myös valita toisen roolin, jos se tuntuu sopivammalta.
 
-Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation "+"-painikkeella.
+Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation "+"-painikkeella. Vastuuorganisaation rooliksi on oletusarvoisesti laitettu "Omistaja". Jos haluat vaihtaa toiseen roolin (Haltija, Jakelija, Julkaisija, Käyttäjä, Tuottaja, Yhteystaho), ole yhteydessä metatieto@maanmittauslaitos.fi. 
 
 **Huom!** Muistathan täyttää myös metatiedon yhteystahon tiedot. 
 
@@ -350,9 +349,8 @@ Metatiedon metatiedot antavat tietoa metatietodokumentista, jota olet juuri laat
 **Metatiedon yhteystaho** on organisaatio, joka on vastuussa metatietodokumentin laatimisesta ja päivittämisestä. Määrittele yhteystaholle seuraavat tiedot:
 * Organisaation nimi: ``Suosi koko organisaation virallista nimeä``, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä.
 * Sähköposti: ``Suosi organisaation yhteistä sähköpostiosoitetta``. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
-* Rooli: Roolin on oltava aina ``yhteystaho``. Se on mallipohjassa oletusarvoisesti.
 
-Huom! Muistathan täyttää myös vastuuorganisaation tiedot. 
+Huom! Muistathan täyttää myös vastuuorganisaation tiedot. Metatiedon yhteystahon rooliksi on oletusarvoisesti laitettu "yhteystaho". Jos haluat vaihtaa toiseen roolin (Haltija, Jakelija, Julkaisija, Käyttäjä, Omistaja, Tuottaja), ole yhteydessä metatieto@maanmittauslaitos.fi. Yhden metatiedon yhteystahon rooli on oltava yhteystaho.
 
 **Metatiedon päiväys** on viimeisin ajankohta, jolloin metatietodokumenttia on päivitetty. Paikkatietohakemisto päivittää sen automaattisesti.
 
