@@ -105,11 +105,11 @@ Resurssin tyyppi on pakollinen tieto.
 Resurssin osoite on linkki katselupalveluun, latauspalveluun tai verkkosivulle. Suosittelemme lisäämään linkit näihin kaikkiin kolmeen:
 1. **Katselupalvelu**: Katselupalvelu on rajapintapalvelu, jonka kautta aineisto on katseltavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa lisäämällä tarvittaessa ?request=GetCapabilities&service=WMS ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WMS-palvelu". 
 2. **Latauspalvelu**: Latauspalvelu on rajapintapalvelu, jonka kautta aineiston kohdetiedot on ladattavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa ?request=GetCapabilities&service=WFS ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WFS-palvelu." INSPIRE-ATOM -syötteen osalta valitse 'INSPIRE-ATOM'. 
-3. **Verkkosivu**: Tämä on linkki karttapalveluun tai verkkosivulle, jossa on lisätietoa aineistosta. Kirjoita palvelun tai sivun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta "URL-osoite".
+3. **Verkkosivu**: Tämä on linkki karttapalveluun tai verkkosivulle, jossa on lisätietoa aineistosta. Kirjoita palvelun tai sivun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta "URL-osoite". 
 
 Voit lisätä myös muita linkkejä ``+ Resurssin osoite``-painikkeella. Esim. linkki palveluun, josta ko. aineisto on saatavilla, vaikka palvelu ei ole oman organisaatiosi ylläpidossa, esimerkiksi opiskelijoille suunnattu Paituli-palvelu.
 
-HUOM! on tärkeätä lisätä WMS/WFS tms. palvelun osoite, josta aineisto on saatavilla. Tämä tieto saattaa joskus löytyä vain palvelumetatiedoista, mutta sitä kannattaa hyödyntää myös ao. aineistometatietojen kohdalla. Aineistometatietojen osalta voit lisätä tänne myös muita hyödyllisiä linkkejä.
+HUOM! Linkkien tulee olla validissa URL-muodossa (http: tai https.-alkuisia). On tärkeätä lisätä WMS/WFS tms. palvelun osoite, josta aineisto on saatavilla. Tämä tieto saattaa joskus löytyä vain palvelumetatiedoista, mutta sitä kannattaa hyödyntää myös ao. aineistometatietojen kohdalla. Aineistometatietojen osalta voit lisätä tänne myös muita hyödyllisiä linkkejä.
 
 Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
 
