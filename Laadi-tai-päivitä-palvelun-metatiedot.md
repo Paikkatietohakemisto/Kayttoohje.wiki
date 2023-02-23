@@ -19,7 +19,7 @@
 
 ## Standardi on muuttunut
 
-Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Nämä kaikki metatietoelementit löytyvät ``Katselupalvelun metatiedot (mallipohja)``, ``Metadata för visningstjänster (mall)``, ``Katselupalvelun metatiedot (mallipohja) - monikielinen``,``Latauspalvelun metatiedot (mallipohja)``, ``Metadata för laddningstjänster (mall)``, ``Latauspalvelun metatiedot (mallipohja) - monikielinen``, ``Paikkatietopalvelun metatiedot (mallipohja)``, ``Metadata för geodatatjänster (mall)``, ``Paikkatietopalvelun metatiedot (mallipohja) - monikielinen``, -nimisistä mallipohjasta valmiina.
+Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Nämä kaikki metatietoelementit löytyvät ``Katselupalvelun metatiedot (mallipohja)``, ``Metadata för visningstjänster (mall)``, ``Katselupalvelun metatiedot (mallipohja) - monikielinen``, ``Latauspalvelun metatiedot (mallipohja)``, ``Metadata för laddningstjänster (mall)``, ``Latauspalvelun metatiedot (mallipohja) - monikielinen``, ``Paikkatietopalvelun metatiedot (mallipohja)``, ``Metadata för geodatatjänster (mall)``, ``Paikkatietopalvelun metatiedot (mallipohja) - monikielinen``, -nimisistä mallipohjasta valmiina.
 
 Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Vuosina 2022 ja 2023 julkaistut mallipohjat ovat uuden standardin mukaisia. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
 * palvelun nimi ja resurssin tiivistelmä
@@ -37,7 +37,7 @@ Päivitys lisää paikkatietoaineistojen ja palveluiden käyttöä ja parantaa n
 
 ## Luo uusi metatietodokumentti
 
-1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia``, ota yhteyttä metatieto@maanmittauslaitos.fi.
+1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia``, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). 
 1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` >> ``Uusi metatieto``.
 1. Valitse Luo uusi -sarakkeesta (ensimmäinen vasemmalta) ``Palvelu``.
 1. Valitse Mallipohja-sarakkeesta (toinen vasemmalta) palvelun tyypin mukaisesti:
@@ -56,7 +56,7 @@ Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). L
 
 ## Muokkaa olemassa olevaa metatietodokumenttia
 
-1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia`` tai haluat ``muokata suomenkielinen metatiedon myös ruotsiksi ja/tai englanniksi``, ota yhteyttä metatieto@maanmittauslaitos.fi.
+1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia`` tai haluat ``muokata suomenkielinen metatiedon myös ruotsiksi ja/tai englanniksi``, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` >> ``Muokkaa metatietoja``.
 1. Valitse listalta metatietodokumentti, jonka tietoja haluat päivittää. Käytä apuna hakutoimintoja:
    * Vain käyttäjän omat metatiedot: Klikkaa ``Vain käyttäjän omat metatiedot`` vieressä oleva valintaruutu valituksi ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
@@ -72,7 +72,7 @@ Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). L
 
 ## Täytä / tarkista metatiedot
 
-Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka palveluille on INSPIRE-vaatimusten mukaisesti tallennettava. Tarkemmin muun muassa INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](http://www.jhs-suositukset.fi/suomi/jhs158) liitteessä 4.
+Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka palveluille on INSPIRE-vaatimusten mukaisesti tallennettava. Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-158-paikkatietoaineistojen-ja-palveluiden-metatiedot) liitteessä 4.
 
 Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta. Saman kuvakkeen kautta voit halutessasi tutkia metatietoja myös XML-muodossa.
 
@@ -125,7 +125,7 @@ Voit lisätä myös muita linkkejä ``+ Resurssin osoite``-painikkeella. Jos pal
 
 Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
 
-Jos "Suositellut arvot"-listalta ei löydy sopivaa vaihtoehtoa, voit jättää valinnan tyhjäksi. Voit myös ottaa meihin yhteyttä metatieto@maanmittauslaitos.fi, niin lisäämme uuden vaihtoehdon listalle.
+Jos "Suositellut arvot"-listalta ei löydy sopivaa vaihtoehtoa, voit jättää valinnan tyhjäksi. Voit myös ottaa meihin yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi), niin lisäämme uuden vaihtoehdon listalle.
 
 Resurssin osoite on pakollinen tieto.
 
@@ -173,7 +173,7 @@ Vähintään yksi liitännäisresurssi on pakollinen tieto. Jos palvelu tarjoaa 
 Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``Hae avainsanoja`` ja valitse pudotusvalikosta sopiva vaihtoehto. Jos asiasanastoja puuttuu, löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta "Kaikki JHS158/ISO19139 -elementit. Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``. Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
 * Jos olet päivittämässä ennen 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta hallinnolliset yksiköt ja siitä esim. kunnan nimi 
-* Jos Gemet – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ei-inspire aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. Poista mahdollinen vanha versio Gemet INSPIRE-themes sanastosta ja vie asiasanat uusimpaan.
+* Jos Gemet – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ``Ei-inspire`` aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. Poista mahdollinen vanha versio Gemet INSPIRE-themes sanastosta ja vie asiasanat uusimpaan.
 * Lisää myös Paikkatietohakemiston asiasanasto, jos se puuttuu.
 
 Pakolliset ja suositellut avainsanat asiasanastoittain:
@@ -349,11 +349,11 @@ Metatiedon yhteystaho on organisaatio, joka on vastuussa metatietodokumentin laa
 * **Organisaation nimi:** Suosi koko organisaation virallista nimeä, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä. Mieti voisiko nimeä lyhentää, jos siinä jo lukee myös esim. yksikön nimi.
 * **Sähköposti:** Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
 
-**Huom!** Muistathan täyttää myös vastuuorganisaation tiedot. Metatiedon yhteystahon rooliksi on oletusarvoisesti laitettu "yhteystaho" (pointOfContact). Jos haluat vaihtaa toiseen roolin (Haltija, Jakelija, Julkaisija, Käyttäjä, Omistaja, Tuottaja), ole yhteydessä metatieto@maanmittauslaitos.fi. Yhden metatiedon yhteystahon rooli on oltava yhteystaho.
+**Huom!** Muistathan täyttää myös vastuuorganisaation tiedot. Metatiedon yhteystahon rooliksi on oletusarvoisesti laitettu "yhteystaho" (pointOfContact). Jos haluat vaihtaa toiseen roolin (Haltija, Jakelija, Julkaisija, Käyttäjä, Omistaja, Tuottaja), ole yhteydessä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Yhden metatiedon yhteystahon rooli on oltava yhteystaho.
 
 **Päiväys** on viimeisin ajankohta, jolloin metatietodokumenttia on päivitetty. Paikkatietohakemisto päivittää sen automaattisesti.
 
-**Metatiedon** kieli on kieli, jolla metatietodokumentti on laadittu. ``Aineiston metatiedot (mallipohja)`` -mallipohjassa se on oletusarvoisesti suomi ("fin"). Ole yhteydessä osoitteeseen metatieto@maanmittauslaitos.fi, jos haluat lisätä vaihtoehtoisen kielen tai vaihtaa metatiedon pääkielen.  
+**Metatiedon** kieli on kieli, jolla metatietodokumentti on laadittu. ``Aineiston metatiedot (mallipohja)`` -mallipohjassa se on oletusarvoisesti suomi ("fin"). Ole yhteydessä osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi), jos haluat lisätä vaihtoehtoisen kielen tai vaihtaa metatiedon pääkielen.  
 
 ***
 
