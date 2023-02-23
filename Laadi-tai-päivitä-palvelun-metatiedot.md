@@ -48,7 +48,7 @@ Huom! Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](https
    * ``Katselupalvelun metatiedot (mallipohja)``: Katselupalvelu on esimerkiksi WMS- tai WMTS-palvelu.
    * ``Latauspalvelun metatiedot (mallipohja)``: Latauspalvelu on esimerkiksi WFS-palvelu, Atom-syöte tai OGC API Features -palvelu.
    * ``Paikkatietopalvelun metatiedot (mallipohja)``: Paikkatietopalvelu on julkinen ja yleishyödyllinen palvelu, joka sisältää INSPIRE-aineistoja. Paikkatietopalvelu ei ole INSPIRE-direktiivin mukainen katselu-, lataus-, haku- tai muunnospalvelu, vaan se voi olla esimerkiksi karttapalvelu tai REST API -palvelu.
-1. ``Jos olet laatimassa metatietoja suomen lisäksi ruotsiksi ja/tai englanniksi, valitse mallipohjista monikielinen vaihtoehto``.
+1. ``Jos olet laatimassa metatietoja ruotsiksi tai suomen lisäksi ruotsiksi ja/tai englanniksi, valitse mallipohjista ruotsinkielinen tai monikielinen vaihtoehto``.
 1. Valitse Organisaatio-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
 1. Klikkaa ``Uusi metatietodokumentti`` ja pääset laatimaan metatietoja.
 
