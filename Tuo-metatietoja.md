@@ -1,5 +1,7 @@
 Jos organisaatiossasi ylläpidetään paikkatietoaineistojen tai -palvelujen metatietoja omalla palvelimella, metatiedot voidaan tuoda Paikkatietohakemistoon CSW-rajapintapalvelun avulla tai XML-tiedostona.
 
+Voit myös tuoda Paikkatietohakemistoon yksittäisen XML-tiedoston.
+
 ***
 
 ## Hae metatiedot CSW-rajapintapalvelusta
@@ -16,7 +18,7 @@ Jos haluat ylläpitää metatietoja organisaatiosi omalla palvelimella, ota yhte
 
 ## Tuo metatiedot XML-tiedostona
 
-Voit myös tuoda metatiedot XML-tiedostona Paikkatietohakemistoon toisesta paikkatietosovelluksesta:
+Näin tuot metatiedon XML-tiedostona Paikkatietohakemistoon:
 1. Klikkaa Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -valikosta Tuo metatietoja tai metatietoeditorissa painiketta Tuo metatietoja.
 1. Valitse, haluatko ladata tiedoston omalta koneeltasi, hakea sen URL-osoitteesta, kopioida XML-tiedoston tekstikenttään vai siirtää palvelimelta useita XML-tiedostoja kerralla.
 1. Täytä pyydetyt tiedot ja paina "Tuo metatiedot".
