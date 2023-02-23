@@ -21,7 +21,7 @@ Jos haluat ylläpitää metatietoja organisaatiosi omalla palvelimella, ota yhte
 Näin tuot metatiedon XML-tiedostona Paikkatietohakemistoon:
 1. Klikkaa Paikkatietohakemiston etusivun ylälaidassa Ylläpidä metatietoja -valikosta Tuo metatietoja tai metatietoeditorissa painiketta Tuo metatietoja.
 1. Valitse, haluatko ladata tiedoston omalta koneeltasi, hakea sen URL-osoitteesta, kopioida XML-tiedoston tekstikenttään vai siirtää palvelimelta useita XML-tiedostoja kerralla.
-1. Täytä pyydetyt tiedot ja paina "Tuo metatiedot".
+1. Täytä pyydetyt tiedot ja paina "Tuo metatiedot". Jos korvaat olemassaolevaa metatietoa valitse Resurssitunniste (UUID) -kohdassa "Korvaa metatietodokumentit, jolla on sama UUID-tunniste"
 
 XML-tiedostona tuodut metatiedot eivät päivity automaattisesti, joten muistathan päivittää metatiedot myös Paikkatietohakemistoon, jos päivität niitä omalla palvelimellasi.
 
