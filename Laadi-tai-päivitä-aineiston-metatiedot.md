@@ -40,7 +40,7 @@ Päivitys parantaa paikkatietoaineistojen ja palveluiden löydettävyyttä ja li
 
 ## Luo uusi metatietodokumentti
 
-1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä metatieto@maanmittauslaitos.fi.
+1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` >> ``Uusi metatieto``. Voit myös aloittaa kopioimalla äskettäin luomasi metatiedon valikosta ``Hallinnoi`` >> ``Monista``. Toisen tiedontuottajan kuvausten monistamista ei suositella, sillä se voi teettää lisätyötä.
 1. Valitse ``Lisää uusi`` -sarakkeesta (ensimmäinen vasemmalta) ``"Tietoaineisto"``.
 1. Valitse ``Mallipohja``-sarakkeesta (toinen vasemmalta) ``"Aineiston metatiedot (mallipohja)"``. Jos olet laatimassa metatietoja ruotsiksi tai suomen lisäksi ruotsiksi ja/englanniksi, valitse ``Metadata för datamängder (mall)`` tai ``"Aineiston metatiedot (mallipohja) - monikielinen"``.
@@ -51,13 +51,11 @@ Päivitys parantaa paikkatietoaineistojen ja palveluiden löydettävyyttä ja li
 
 Täytä metatiedot alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
 
-
-
 ***
 
 ## Muokkaa olemassa olevaa metatietodokumenttia
 
-1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia`` tai haluat ``muokata suomenkielinen metatiedon myös ruotsiksi ja/tai englanniksi``, ota yhteyttä metatieto@maanmittauslaitos.fi.
+1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia`` tai haluat ``muokata suomenkielinen metatiedon myös ruotsiksi ja/tai englanniksi``, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` > ``Muokkaa metatietoja``.
 1. Valitse listalta metatietodokumentti, jonka tietoja haluat päivittää. Käytä apuna hakutoimintoja:
    * Vain käyttäjän omat metatiedot: Klikkaa ``Vain käyttäjän omat metatiedot`` vieressä oleva valintaruutu valituksi ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
@@ -122,13 +120,13 @@ HUOM! Linkkien tulee olla validissa URL-muodossa eli http tai https-alkuisia. On
 
 Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
 
-Jos ``Suositellut arvot``-listalta ei löydy sopivaa vaihtoehtoa, voit jättää valinnan tyhjäksi. Voit myös ottaa yhteyttä osoitteeseen metatieto@maanmittauslaitos.fi, niin lisäämme uuden vaihtoehdon listalle.
+Jos ``Suositellut arvot``-listalta ei löydy sopivaa vaihtoehtoa, voit jättää valinnan tyhjäksi. Voit myös ottaa yhteyttä osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi), niin lisäämme uuden vaihtoehdon listalle.
 
 Resurssin osoite on pakollinen tieto, jos linkki on saatavilla.
 
 #### Yksilöivä resurssitunniste
 
-Kirjoita tähän aineiston yksilöivä tunnus. Tunnus on 7-numeroinen merkkijono (esimerkiksi 1234567). Se on jokaisella aineistolla erilainen. Saat tunnuksen INSPIRE-sihteeristöltä lähettämällä sähköpostia osoitteeseen metatieto@maanmittauslaitos.fi.
+Kirjoita tähän aineiston yksilöivä tunnus. Tunnus on 7-numeroinen merkkijono (esimerkiksi 1234567). Se on jokaisella aineistolla erilainen. Saat tunnuksen INSPIRE-sihteeristöltä lähettämällä sähköpostia osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
 Yksilöivä resurssitunniste on pakollinen tieto.
 
@@ -188,7 +186,7 @@ Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``H
 * Jos Gemet – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ``Ei-Inspire`` aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. 
 * Lisää myös Paikkatietohakemiston asiasanasto, jos se puuttuu.
 
-Editorissa avainsanojen kohdalla voi näkyä punainen virheilmoitus ``Huom! Avainsanoja ei löydy asiasanastosta.`` Jos näin käy, ole yhteydessä osoitteeseen metatieto@maanmittauslaitos.fi 
+Editorissa avainsanojen kohdalla voi näkyä punainen virheilmoitus ``Huom! Avainsanoja ei löydy asiasanastosta.`` Jos näin käy, ole yhteydessä osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
 Pakolliset ja suositellut avainsanat asiasanastoittain:
 
@@ -323,7 +321,7 @@ Suosittelemme valitsemaan ``Julkista saatavuutta ei ole rajoitettu``, vaikka ain
 
 Jos kyseessä on avoin aineisto, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin tai [CC0 1.0 Yleismaailmallinen (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/deed.fi) -lisenssin [JHS 189 Avoimen tiedon käyttölupa](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-189-avoimen-tietoaineiston-kayttolupa) -suosituksen mukaisesti.
 
-Jos et löydä käyttörajoituksista sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-sihteeristöön metatieto@maanmittauslaitos.fi. Voimme lisätä tarvitsemasi käyttöehdot vaihtoehtoihin, jos ne ovat julkisesti saatavilla verkkosivuilla. 
+Jos et löydä käyttörajoituksista sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-sihteeristöön [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Voimme lisätä tarvitsemasi käyttöehdot vaihtoehtoihin, jos ne ovat julkisesti saatavilla verkkosivuilla. 
 
 ***
 
@@ -335,7 +333,7 @@ Lisää seuraavat tiedot:
 * Organisaation nimi: ``Suosi koko organisaation virallista nimeä``, kuten "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä. 
 * Sähköposti: ``Suosi organisaation yhteistä`` sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä. 
 
-Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation "+"-painikkeella. Vastuuorganisaation rooliksi on oletusarvoisesti laitettu "Omistaja" (owner). Jos haluat vaihtaa toiseen roolin (Haltija, Jakelija, Julkaisija, Käyttäjä, Tuottaja, Yhteystaho), ole yhteydessä metatieto@maanmittauslaitos.fi. 
+Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation "+"-painikkeella. Vastuuorganisaation rooliksi on oletusarvoisesti laitettu "Omistaja" (owner). Jos haluat vaihtaa toiseen roolin (Haltija, Jakelija, Julkaisija, Käyttäjä, Tuottaja, Yhteystaho), ole yhteydessä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). 
 
 **Huom!** Muistathan täyttää myös metatiedon yhteystahon tiedot. 
 
@@ -349,11 +347,11 @@ Metatiedon antavat tietoa metatietodokumentista, jota olet juuri laatimassa.
 * Organisaation nimi: ``Suosi koko organisaation virallista nimeä``, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä.
 * Sähköposti: ``Suosi organisaation yhteistä sähköpostiosoitetta``. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
 
-Huom! Muistathan täyttää myös vastuuorganisaation tiedot. Metatiedon yhteystahon rooliksi on oletusarvoisesti laitettu "yhteystaho" (pointOfContact). Jos haluat vaihtaa toiseen roolin (Haltija, Jakelija, Julkaisija, Käyttäjä, Omistaja, Tuottaja), ole yhteydessä metatieto@maanmittauslaitos.fi. Yhden metatiedon yhteystahon rooli on oltava yhteystaho.
+Huom! Muistathan täyttää myös vastuuorganisaation tiedot. Metatiedon yhteystahon rooliksi on oletusarvoisesti laitettu "yhteystaho" (pointOfContact). Jos haluat vaihtaa toiseen roolin (Haltija, Jakelija, Julkaisija, Käyttäjä, Omistaja, Tuottaja), ole yhteydessä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Yhden metatiedon yhteystahon rooli on oltava yhteystaho.
 
 **Metatiedon päiväys** on viimeisin ajankohta, jolloin metatietodokumenttia on päivitetty. Paikkatietohakemisto päivittää sen automaattisesti.
 
-**Metatiedon kieli** on kieli, jolla metatietodokumentti on laadittu. ``Aineiston metatiedot (mallipohja)`` -mallipohjassa se on oletusarvoisesti suomi ("fin"). Ole yhteydessä osoitteeseen metatieto@maanmittauslaitos.fi, jos haluat lisätä vaihtoehtoisen kielen tai vaihtaa metatiedon pääkielen. 
+**Metatiedon kieli** on kieli, jolla metatietodokumentti on laadittu. ``Aineiston metatiedot (mallipohja)`` -mallipohjassa se on oletusarvoisesti suomi ("fin"). Ole yhteydessä osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi), jos haluat lisätä vaihtoehtoisen kielen tai vaihtaa metatiedon pääkielen. 
 
 ***
 
