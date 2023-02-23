@@ -179,7 +179,7 @@ Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``H
 * Jos Gemet – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ei-inspire aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. 
 * Lisää myös Paikkatietohakemiston asiasanasto, jos se puuttuu.
 
-Editorissa avainsanojen kohdalla voi näkyä punainen virheilmoitus ``Huom! Avainsanoja ei löydy asiasanastosta. Tähän voi olla syynä, että avainsanoja ei ole tallennettu asiasanastoon käyttöliittymän nykyisellä kielellä. Avainsanat on poistettava tämän asiasanaston alta.`` Esim. GEMET-INSPIRE themes, version 1.0 -sanaston kohdalla olla vain avainsanoja, jotka sanastosta löytyvät. Korjataksesi virheen toimi näin:
+Editorissa avainsanojen kohdalla voi näkyä punainen virheilmoitus ``Huom! Avainsanoja ei löydy asiasanastosta.`` Tähän voi olla syynä, että avainsanoja ei ole tallennettu asiasanastoon käyttöliittymän nykyisellä kielellä. Avainsanat on poistettava tämän asiasanaston alta.`` Esim. GEMET-INSPIRE themes, version 1.0 -sanaston kohdalla olla vain avainsanoja, jotka sanastosta löytyvät. Korjataksesi virheen toimi näin:
 * Siirry pois muokkaustilasta ja ota annetut asiasanat talteen esim. muistioon.
 * Palaa muokkaustilaan ja siirry ``Kaikki JHS158/ISO19139 -elementit`` -näkymään (löytyy oikean yläkulman silmävalikon alta)
 * Poista virheilmoitus punaisesta ``Poista avainsanat`` -painikkeesta.
