@@ -70,6 +70,8 @@ Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). L
 
 [Täytä metatiedot](#täytä-metatiedot) alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
 
+**Huom!** Ota metatiedosta varmuuskopio lataamalla XML-tiedosto koneellesi nnenkuin teet suurempia muutoksia.
+
 ***
 
 ## Täytä / tarkista metatiedot
