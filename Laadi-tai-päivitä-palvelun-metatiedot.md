@@ -33,10 +33,6 @@ Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tu
 
 Päivitys lisää paikkatietoaineistojen ja palveluiden käyttöä ja parantaa niiden löydettävyyttä. Myös INSPIRE-seurantatulokset paranevat, sillä ne perustuvat Suomen osalta Paikkatietohakemistosta automaattisesti kerättyihin, validoinnin läpäisseisiin metatietoihin. Vanhan standardin mukaiset metatiedot eivät sitä läpäise.
 
-Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](http://www.jhs-suositukset.fi/suomi/jhs158) liitteessä 4. Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta. Saman kuvakkeen kautta voit halutessasi tutkia metatietoja myös XML-muodossa.
-
-Huom! Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-p%C3%A4ivit%C3%A4-aineiston-metatiedot#tallenna-ja-julkaise-metatiedot) tekemäsi muutokset lopuksi (ja tasaisin väliajoin). Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
-
 ***
 
 ## Luo uusi metatietodokumentti
@@ -76,9 +72,11 @@ Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). L
 
 ## Täytä / tarkista metatiedot
 
-Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka palveluille on INSPIRE-vaatimusten mukaisesti tallennettava.
+Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka palveluille on INSPIRE-vaatimusten mukaisesti tallennettava. Tarkemmin muun muassa INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](http://www.jhs-suositukset.fi/suomi/jhs158) liitteessä 4.
 
-Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](http://www.jhs-suositukset.fi/suomi/jhs158) liitteessä 4. Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta.
+Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta. Saman kuvakkeen kautta voit halutessasi tutkia metatietoja myös XML-muodossa.
+
+Huom! Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-p%C3%A4ivit%C3%A4-aineiston-metatiedot#tallenna-ja-julkaise-metatiedot) tekemäsi muutokset lopuksi (ja tasaisin väliajoin). Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
 
 **Huom!** Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](#tallenna-ja-julkaise-metatiedot) tekemäsi muutokset lopuksi (ja tasaisin väliajoin). Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
 
