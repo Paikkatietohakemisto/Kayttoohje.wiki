@@ -21,7 +21,7 @@
 
 ## Standardi on muuttunut 
 
-Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Kesäkuussa 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. ``Aineiston metatiedot (mallipohja)``, ``Metadata för datamängd (mall)`` ja ``Aineistot metatiedot (mallipohja) -monikielinen``-nimisissä mallipohjissa ovat valmiina metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
+Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Vuosina 2022 ja 2023 julkaistut mallipohjat ovat uuden standardin mukaisia. ``Aineiston metatiedot (mallipohja)``, ``Metadata för datamängd (mall)`` ja ``Aineistot metatiedot (mallipohja) -monikielinen``-nimisissä mallipohjissa ovat valmiina metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
 * aineiston nimi ja resurssin tiivistelmä
 * resurssin osoitteet
 * yksilöivä tunniste
@@ -175,7 +175,7 @@ Koordinaattijärjestelmä on pakollinen tieto. Voi lisätä aineistolle useamman
 
 Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``Hae avainsanoja`` ja valitse pudotusvalikosta sopiva vaihtoehto. Jos asiasanastoja puuttuu, löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``. Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``. Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
-* Jos olet päivittämässä ennen kesäkuuta 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta alueellinen laajuus sekä hallinnolliset yksiköt ja siitä esim. kunnan nimi
+* Jos olet päivittämässä ennen 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta alueellinen laajuus sekä hallinnolliset yksiköt ja siitä esim. kunnan nimi
 * Jos Gemet – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ei-inspire aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. 
 * Lisää myös Paikkatietohakemiston asiasanasto, jos se puuttuu.
 
