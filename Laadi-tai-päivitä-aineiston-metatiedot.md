@@ -74,7 +74,7 @@ Täytä metatiedot alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](
 ### Yksilöiminen
 
 #### Tiedostotunniste
-Muodostuu automaattisesti. Sen muuttaminen ei ole suositeltavaa.
+Muodostuu automaattisesti. 
 
 #### Nimi
 
