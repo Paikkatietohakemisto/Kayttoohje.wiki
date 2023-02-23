@@ -21,7 +21,7 @@
 
 Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Nämä kaikki metatietoelementit löytyvät ``Katselupalvelun metatiedot (mallipohja)``, ``Metadata för visningstjänster (mall)``, ``Katselupalvelun metatiedot (mallipohja) - monikielinen``,``Latauspalvelun metatiedot (mallipohja)``, ``Metadata för laddningstjänster (mall)``, ``Latauspalvelun metatiedot (mallipohja) - monikielinen``, ``Paikkatietopalvelun metatiedot (mallipohja)``, ``Metadata för geodatatjänster (mall)``, ``Paikkatietopalvelun metatiedot (mallipohja) - monikielinen``, -nimisistä mallipohjasta valmiina.
 
-Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Vuonna 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
+Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Vuosina 2022 ja 2023 julkaistut mallipohjat ovat uuden standardin mukaisia. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
 * palvelun nimi ja resurssin tiivistelmä
 * resurssin osoitteet
 * aineistojen ja palvelujen luokittelu
@@ -89,7 +89,7 @@ Muodostuu automaattisesti
 
 #### Nimi
 
-Kirjoita tähän palvelun nimi. Se voi olla esimerkiksi "Turun WMS-palvelu" tai "Karttapaikka". Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja. Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämäärään.
+Kirjoita tähän palvelun nimi. Se voi olla esimerkiksi "Turun WMS-palvelu" tai "Karttapaikka". Kirjoita palvelun nimi sillä kielellä/niillä kielillä, jolla olet laatimassa metatietoja. Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämäärään.
 
 Nimi on pakollinen tieto.
 
@@ -101,7 +101,7 @@ Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä palvelun sisällöstä. Jos
 
 Esimerkkipohja tiivistelmälle (korvaa []-sulkeissa olevat tiedot):
 
-"[PALVELUN NIMI] on WMS-rajapintapalvelu, jonka kautta on saatavilla seuraavat karttatasot (suluissa tekninen nimi): [KARTTATASO 1 (TEKNINEN NIMI), ....]. Palvelu perustuu [MITÄ TIETOJA] sisältävään [AINEISTON NIMI] -aineistoon, [... LISÄÄ AINEISTOJA ...]. Aineistoja hallinnoi [VIRANOMAISEN NIMI]. 
+"[PALVELUN NIMI] on WMS TAI WMTS-rajapintapalvelu, jonka kautta on saatavilla seuraavat karttatasot (suluissa tekninen nimi): [KARTTATASO 1 (TEKNINEN NIMI), ....]. Palvelu perustuu [MITÄ TIETOJA] sisältävään [AINEISTON NIMI] -aineistoon, [... LISÄÄ AINEISTOJA ...]. Aineistoja hallinnoi [VIRANOMAISEN NIMI]. 
 Palvelun käyttö [ON / EI OLE] maksutonta [JA VAATII / EIKÄ VAADI] autentikointia eli tunnistautumista käyttäjätunnuksen ja salasanan avulla."
 
 Tiivistelmä on pakollinen tieto.
@@ -121,7 +121,7 @@ Valitse Suositellut arvot -listalta palvelua kuvaava arvo:
 * Latauspalvelu: WFS-palvelu tai INSPIRE-ATOM (Huom! Älä valitse "Atom-syöte"-arvoa.)
 * Paikkatietopalvelu: *Jätä arvo tyhjäksi.*
 
-Voit lisätä myös muita linkkejä ``+ Resurssin osoite``-painikkeella. Jos palvelusta on esimerkiksi saatavilla lisätietoa organisaation verkkosivuilla, voit lisätä linkin tälle sivulle. Valitse sille suositelluksi arvoksi URL-osoite.
+Voit lisätä myös muita linkkejä ``+ Resurssin osoite``-painikkeella. Jos palvelusta on esimerkiksi saatavilla lisätietoa organisaation verkkosivuilla, voit lisätä linkin tälle sivulle. Valitse sille suositelluksi arvoksi URL-osoite ja kirjoita osoite http tai https-muodossa.
 
 Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
 
@@ -145,6 +145,7 @@ Valitse Palvelutyyppi-elementin "Suositellut arvot" listalta sopiva arvo:
 * Katselupalvelu: Katselupalvelu (INSPIRE) >> view
 * Latauspalvelu: Latauspalvelu (INSPIRE) >> download
 * Paikkatietopalvelu: Muu palvelu (INSPIRE) >> other
+Muut valinnat eivät läpäise validointia.
 
 Mallipohjissa nämä ovat oletusarvoisesti oikein valittuina.
 
@@ -171,7 +172,7 @@ Vähintään yksi liitännäisresurssi on pakollinen tieto. Jos palvelu tarjoaa 
 
 Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``Hae avainsanoja`` ja valitse pudotusvalikosta sopiva vaihtoehto. Jos asiasanastoja puuttuu, löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta "Kaikki JHS158/ISO19139 -elementit. Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``. Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
-* Jos olet päivittämässä ennen kesäkuuta 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta hallinnolliset yksiköt ja siitä  esim. kunnan nimi 
+* Jos olet päivittämässä ennen 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta hallinnolliset yksiköt ja siitä esim. kunnan nimi 
 * Jos Gemet – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ei-inspire aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. Poista mahdollinen vanha versio Gemet INSPIRE-themes sanastosta ja vie asiasanat uusimpaan.
 * Lisää myös Paikkatietohakemiston asiasanasto, jos se puuttuu.
 
@@ -209,21 +210,15 @@ Tämä avainsana on pakollinen.
 
 #### GEMET - INSPIRE themes, version 1.0
 
-Valitse palvelua parhaiten kuvaava INSPIRE-teema. INSPIRE-teemat on kuvattu [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan.
-
-Suosittelemme valitsemaan ainoastaan yhden teeman, joka on vastaava kuin palvelussa tarjolla olevien aineistojen teema Kansallisessa aineistoluettelossa. Tämä helpottaa huomattavasti INSPIRE-seurantaa ja -raportointia, kun aineisto näkyy teemajaotelluissa listauksissa vain kerran. 
-
-#### Alueellinen laajuus 
-
-Valitse _kansallinen_ tai _alueellinen_. Kansallinen aineisto kattaa koko Suomen alueen. Alueellinen aineisto kattaa pienemmän alueen, kuten kunnan tai maakunnan alueen. Voit halutessasi valita myös muita avainsanoja tästä asiasanastosta.  
-
+Valitse palvelua parhaiten kuvaavat INSPIRE-teemat, joka kuvaa minkä aihepiirin aineistoja palvelusta on saatavilla. INSPIRE-teemat on kuvattu [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan.
+ 
 #### Paikkatietohakemiston asiasanasto
 
 Valitse ``avoindata.fi``, jos palvelu ja vähintään yksi palvelussa tarjolla olevista aineistoista on avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä. Palvelu on avoin, mikäli siihen ei liity saatavuusehtoja ja siihen sekä sieltä saatavilla olevaan dataan (esim. WMS-palvelusta saatavilla oleva GeoTiff:in osalta) sovelletaan avoimen datan lisenssiä. Suosittelemme tällöin käyttämään avoimille palveluille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi), joka mahdollistaa myös kaupallista käyttöä tai vastaavia käyttöehtoja.
 
 Valitse ``Ei-Inspire``, jos paikkatietopalvelu ei tarjoa tai hyödynnä INSPIRE-teemoihin kuuluvia aineistoja ja siten ei kuulu INSPIRE-direktiivin piiriin. 
 
-Suosittelemme lisäämään myös muita soveltuvia [Paikkatietohakemiston asiasanaston](https://www.paikkatietohakemisto.fi/asiasanasto/) avainsanoja. Jos et löydä sopivaa avainsanaa, pyydä lisäämään se vaihtoehtoihin lähettämällä sähköpostia osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
+Suosittelemme lisäämään myös muita soveltuvia [Paikkatietohakemiston asiasanaston](https://www.paikkatietohakemisto.fi/asiasanasto/) avainsanoja. 
 
 #### Hallinnolliset yksiköt
 
@@ -302,7 +297,7 @@ Sääntöjenmukaisuudelle on määriteltävä neljä elementtiä: otsikko, päiv
 
 Sääntöjenmukaisuus on pakollinen tieto.
 
-Huom! Jos metatietodokumenttisi on monikielinen, ei elementtiryhmän tietojen muokkaaminen onnistu INSPIRE-näkymässä. Klikkaa oikean yläkulman silmäkuvaketta ja siirry JHS158 -näkymään. Laatu-välilehdellä pääset muokkaamaan tietoja.
+Huom! Jos metatietodokumenttisi on monikielinen, ei elementtiryhmän tietojen muokkaaminen onnistu INSPIRE-näkymässä. Klikkaa oikean yläkulman silmäkuvaketta ja siirry JHS158 -näkymään. Laatu-välilehdellä pääset muokkaamaan tietoja. INSPIRE-seurantaa varten, riittää kuitenkin, että sääntöjenmukaisuustiedot ovat saatavilla yhdellä kielellä.
 
 ***
 
@@ -326,7 +321,7 @@ Suosittelemme valitsemaan ``Julkista saatavuutta ei ole rajoitettu``, vaikka pal
 
 Jos palvelu ja vähintään yksi palvelussa tarjolla olevista aineistoista avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin tai [CC0 1.0 Yleismaailmallinen (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/deed.fi) -lisenssin [JHS 189 Avoimen tiedon käyttölupa](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-189-avoimen-tietoaineiston-kayttolupa) -suosituksen mukaisesti.
 
-Jos mikään annetuista käyttövaihtoehdoista ei sovellu aineistolle, lähetä pyyntö käyttörajoitteen lisäämisestä sähköpostitse Maanmittauslaitokselle osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Kerro sähköpostissa, minkä tekstin haluat lisättäväksi vaihtoehtoihin ja mistä www-osoitteesta käyttöehdot löytyvät julkisesti saatavilla, niin lisäämme ne valikkoon.
+Jos mikään annetuista käyttövaihtoehdoista ei sovellu palvelulle, lähetä pyyntö käyttörajoitteen lisäämisestä sähköpostitse Maanmittauslaitokselle osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Kerro sähköpostissa, minkä tekstin haluat lisättäväksi vaihtoehtoihin ja mistä www-osoitteesta käyttöehdot löytyvät julkisesti saatavilla, niin lisäämme ne valikkoon.
 
 ***
 
@@ -338,9 +333,8 @@ Määrittele seuraavat tiedot:
 
 * **Organisaation nimi:** Suosi koko organisaation virallista nimeä, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä. Mieti voisiko nimeä lyhentää, jos siinä jo lukee myös esim. yksikön nimi.
 * **Sähköposti:** Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
-* **Rooli:** Suosittelemme valitsemaan rooliksi ``omistaja``, joka on mallipohjassa oletusarvoisesti. Voit myös valita toisen roolin, jos se tuntuu sopivammalta.
 
-Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation ``+``-painikkeella.
+Vastuuorganisaatio on pakollinen tieto. Voit lisätä useamman vastuuorganisaation ``+``-painikkeella. Vastuuorganisaation rooliksi on oletusarvoisesti laitettu "Omistaja" (owner). Jos haluat vaihtaa toiseen roolin (Haltija, Jakelija, Julkaisija, Käyttäjä, Tuottaja, Yhteystaho), ole yhteydessä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
 **Huom!** Muistathan täyttää myös metatiedon yhteystahon tiedot.
 
@@ -354,13 +348,12 @@ Metatiedon yhteystaho on organisaatio, joka on vastuussa metatietodokumentin laa
 
 * **Organisaation nimi:** Suosi koko organisaation virallista nimeä, kuten esimerkiksi "Maanmittauslaitos" tai "Joensuun kaupunki". Älä lisää tähän vastuuhenkilön tai yksikön nimeä ja vältä lyhenteitä. Mieti voisiko nimeä lyhentää, jos siinä jo lukee myös esim. yksikön nimi.
 * **Sähköposti:** Suosi organisaation yleistä sähköpostiosoitetta. Emme suosittele henkilökohtaisia sähköpostiosoitteita, koska ne eivät pysy ajan tasalla esimerkiksi henkilövaihdosten myötä.
-* **Rooli:** Roolin on oltava aina ``yhteystaho`` (pointOfContact). Se on mallipohjassa oletusarvoisesti.
 
-**Huom!** Muistathan täyttää myös vastuuorganisaation tiedot.
+**Huom!** Muistathan täyttää myös vastuuorganisaation tiedot. Metatiedon yhteystahon rooliksi on oletusarvoisesti laitettu "yhteystaho" (pointOfContact). Jos haluat vaihtaa toiseen roolin (Haltija, Jakelija, Julkaisija, Käyttäjä, Omistaja, Tuottaja), ole yhteydessä metatieto@maanmittauslaitos.fi. Yhden metatiedon yhteystahon rooli on oltava yhteystaho.
 
 **Päiväys** on viimeisin ajankohta, jolloin metatietodokumenttia on päivitetty. Paikkatietohakemisto päivittää sen automaattisesti.
 
-**Metatiedon** kieli on kieli, jolla metatietodokumentti on laadittu. ``Aineiston metatiedot (mallipohja)`` -mallipohjassa se on oletusarvoisesti suomi ("fin"). Voit tarvittaessa vaihtaa kieleksi ruotsin ``swe`` tai englannin ``eng``. Jos haluat laatia metatiedot usealla kielellä, tutustu [erilliseen ohjeeseen](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Lis%C3%A4%C3%A4-toiminnallisuuksia#metatiedot-usealla-kielell%C3%A4).
+**Metatiedon** kieli on kieli, jolla metatietodokumentti on laadittu. ``Aineiston metatiedot (mallipohja)`` -mallipohjassa se on oletusarvoisesti suomi ("fin"). Ole yhteydessä osoitteeseen metatieto@maanmittauslaitos.fi, jos haluat lisätä vaihtoehtoisen kielen tai vaihtaa metatiedon pääkielen.  
 
 ***
 
@@ -377,7 +370,7 @@ Klikkaa sivun oikeassa yläkulmassa toista seuraavista painikkeista:
 ***
 
 ### Validoi metatiedot
-Tarkista metatietojen oikeellisuus Paikkatietohakemiston validointityökalulla. Kun validoinnissa ei ilmene virheitä, metatiedot ovat INSPIRE-vaatimusten mukaiset. Vaatimusten mukaiset metatiedot löytyvät helpommin ja niistä selviävät käyttäjän kannalta oleelliset tiedot. Katso [validiointiohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoi-metatiedot) ja [aineistometatietojen validoinnin tulkintaohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Aineistojen-validoinnin-tulokset).
+Tarkista metatietojen oikeellisuus Paikkatietohakemiston validointityökalulla. Kun validoinnissa ei ilmene virheitä, metatiedot ovat INSPIRE-vaatimusten mukaiset. Vaatimusten mukaiset metatiedot löytyvät helpommin ja niistä selviävät käyttäjän kannalta oleelliset tiedot. Katso [validiointiohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Validoi-metatiedot) ja [palvelumetatietojen validoinnin tulkintaohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Palvelumetatietojen-validoinnin-tulokset).
 
 ***
 
