@@ -70,7 +70,7 @@ Täytä metatiedot alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](
 
 Täytä metatiedot alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
 
-**Huom!** Ota metatiedosta varmuuskopio lataamalla XML-tiedosto koneellesi nnenkuin teet suurempia muutoksia.
+**Huom!** Ota metatiedosta varmuuskopio lataamalla XML-tiedosto koneellesi ennenkuin teet suurempia muutoksia.
 
 ***
 ## Täytä / tarkista metatiedot
