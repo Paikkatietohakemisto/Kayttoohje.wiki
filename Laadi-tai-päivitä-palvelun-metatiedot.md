@@ -19,9 +19,9 @@
 
 ## Standardi on muuttunut
 
-Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Nämä kaikki metatietoelementit löytyvät ``Palvelun metatiedot (mallipohja)``-nimisestä mallipohjasta valmiina.
+Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Nämä kaikki metatietoelementit löytyvät ``Katselupalvelun metatiedot (mallipohja)``, ``Metadata för visningstjänster (mall)``, ``Katselupalvelun metatiedot (mallipohja) - monikielinen``,``Latauspalvelun metatiedot (mallipohja)``, ``Metadata för laddningstjänster (mall)``, ``Latauspalvelun metatiedot (mallipohja) - monikielinen``, ``Paikkatietopalvelun metatiedot (mallipohja)``, ``Metadata för geodatatjänster (mall)``, ``Paikkatietopalvelun metatiedot (mallipohja) - monikielinen``, -nimisistä mallipohjasta valmiina.
 
-Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Kesäkuussa 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
+Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Vuonna 2022 julkaistut mallipohjat ovat uuden standardin mukaisia. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
 * palvelun nimi ja resurssin tiivistelmä
 * resurssin osoitteet
 * aineistojen ja palvelujen luokittelu
