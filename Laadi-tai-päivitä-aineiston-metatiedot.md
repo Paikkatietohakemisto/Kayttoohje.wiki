@@ -54,6 +54,8 @@ Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suositukse
 
 Täytä metatiedot alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
 
+
+
 ***
 
 ## Muokkaa olemassa olevaa metatietodokumenttia
@@ -67,6 +69,8 @@ Täytä metatiedot alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](
 1. Klikkaa valitsemasi dokumentin nimen oikealla puolella olevaa kynäkuvaketta ja pääset muokkaamaan metatietoja.
 
 Täytä metatiedot alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
+
+**Huom!** Ota metatiedosta varmuuskopio lataamalla XML-tiedosto koneellesi nnenkuin teet suurempia muutoksia.
 
 ***
 ## Täytä / tarkista metatiedot
