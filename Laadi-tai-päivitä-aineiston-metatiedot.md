@@ -40,13 +40,13 @@ Päivitys parantaa paikkatietoaineistojen ja palveluiden löydettävyyttä ja li
 
 ## Luo uusi metatietodokumentti
 
-Paikkatietohakemistossa on saatavilla taulukossa luetellut pohjat. Käyttöliittymän kielen voi vaihtaa ruotsiksi tai englanniksi, mutta käyttöohjeet ovat vain suomeksi. Monikieliset pohjat näkyvät Paikkatietohakemiston käyttöliittymän kieliversioissa eri nimillä. Monikielisissä pohjissa riittää, että asiasanat sekä saatavuuden ja käytön rajoitteet lisätään yhdellä kielellä. Ne tallentuvat samalla kertaa myös kahdelle muulle kielelle. Ruotsinkielisten pohjien tulisi täyttää ruotsinkielisessä käyttöliittymässä.
+Paikkatietohakemistossa on saatavilla taulukossa luetellut pohjat. Käyttöliittymän kielen voi vaihtaa ruotsiksi tai englanniksi, mutta käyttöohjeet ovat vain suomeksi. Monikieliset pohjat näkyvät Paikkatietohakemiston käyttöliittymän kieliversioissa eri nimillä. Monikielisissä pohjissa riittää, että asiasanat sekä saatavuuden ja käytön rajoitteet lisätään yhdellä kielellä. Ne tallentuvat samalla kertaa myös kahdelle muulle kielelle. Ruotsinkielisiä pohjia tulisi käyttää ruotsinkielisessä käyttöliittymässä. Monikielisiä pohjia voit käyttää suomen-, ruotsin- tai englanninkielisessä käyttöliittymässä.
  
 * [Suomenkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/fin/catalog.search#/home) 
 * [Ruotsinkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/swe/catalog.search#/home)
 * [Englanninkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/eng/catalog.search#/home)
 
-![Mallipohjat_otsikko_iso](https://user-images.githubusercontent.com/50941183/221139876-ae5a79a1-abd8-4a0e-adf0-0ccba7e0f6e1.png)
+![Mallipohjat_otsikko_iso](https://user-images.githubusercontent.com/50941183/221140209-10afd343-3c73-4982-a21b-dd2931e74b64.png)
 
 
 ![Mallipohjat_ilmanotsikkoa_iso](https://user-images.githubusercontent.com/50941183/221133576-ba37c0dd-9063-4661-8a52-f3571dc8a31b.png)
