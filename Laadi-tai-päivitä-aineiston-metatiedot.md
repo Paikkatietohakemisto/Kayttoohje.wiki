@@ -46,6 +46,9 @@ Paikkatietohakemistossa on saatavilla taulukossa luetellut pohjat. Käyttöliitt
 * [Ruotsinkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/swe/catalog.search#/home)
 * [Englanninkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/eng/catalog.search#/home)
 
+![Mallipohjat_otsikko_iso](https://user-images.githubusercontent.com/50941183/221139876-ae5a79a1-abd8-4a0e-adf0-0ccba7e0f6e1.png)
+
+
 ![Mallipohjat_ilmanotsikkoa_iso](https://user-images.githubusercontent.com/50941183/221133576-ba37c0dd-9063-4661-8a52-f3571dc8a31b.png)
 
 1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
