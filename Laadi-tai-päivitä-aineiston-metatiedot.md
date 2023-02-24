@@ -40,6 +40,9 @@ Päivitys parantaa paikkatietoaineistojen ja palveluiden löydettävyyttä ja li
 
 ## Luo uusi metatietodokumentti
 
+Taulukosta löytyy...
+
+[Suomenkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/fin/catalog.search#/home) [Ruotsinkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/swe/catalog.search#/home) [Englanninkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/eng/catalog.search#/home)
 
 ![Mallipohjat_ilmanotsikkoa_iso](https://user-images.githubusercontent.com/50941183/221133576-ba37c0dd-9063-4661-8a52-f3571dc8a31b.png)
 
