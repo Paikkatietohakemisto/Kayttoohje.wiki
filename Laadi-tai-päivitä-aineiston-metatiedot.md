@@ -40,10 +40,10 @@ Päivitys parantaa paikkatietoaineistojen ja palveluiden löydettävyyttä ja li
 
 ## Luo uusi metatietodokumentti
 
-Taulukosta löytyy...
-
+Paikkatietohakemistossa on saatavilla taulukossa luetellut pohjat. Monikieliset pohjat näkyvät Paikkatietohakemiston käyttöliittymän eri kieliversioissa eri nimillä. Monikielisissä pohjissa riittää, että asiasanat sekä saatavuuden ja käytön rajoitteet lisätään yhdellä kielellä. Ne tallentuvat samalla kertaa myös kahdelle muulle kielelle. Käyttöliittymän kielen voi vaihtaa ruotsiksi tai englanniksi, mutta käyttöohjeet ovat vain suomeksi. Ruotsinkielisten pohjien tulisi täyttää ruotsinkielisessä käyttöliittymässä.
+ 
 * [Suomenkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/fin/catalog.search#/home) 
-* [Ruotsinkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/swe/catalog.search#/home
+* [Ruotsinkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/swe/catalog.search#/home)
 * [Englanninkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/eng/catalog.search#/home)
 
 ![Mallipohjat_ilmanotsikkoa_iso](https://user-images.githubusercontent.com/50941183/221133576-ba37c0dd-9063-4661-8a52-f3571dc8a31b.png)
