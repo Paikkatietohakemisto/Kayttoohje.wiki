@@ -118,24 +118,24 @@ Tiivistelmä on pakollinen tieto.
 
 #### Resurssin tyyppi
 
-Valitse "palvelu". Palvelujen mallipohjissa tämä on oletusarvoisesti valittuna.
+Valitse ``palvelu``. Palvelujen mallipohjissa tämä on oletusarvoisesti valittuna.
 
 Resurssin tyyppi on pakollinen tieto.
 
 #### Resurssin osoite 
 
-Resurssin osoite on linkki palveluun. Kirjoita linkki tekstikenttään. Linkki on yleensä rajapintapalvelun (esim. WMS) osoite Get Capabilities muodossa. Lisää tarvittaessa ?request=GetCapabilities&service=WMS tai ?request=GetCapabilities&service=WFS osoitteen perään. 
+Resurssin osoite on linkki palveluun. Kirjoita linkki tekstikenttään. Linkki on yleensä rajapintapalvelun (esim. WMS) osoite Get Capabilities muodossa. Lisää tarvittaessa ``?request=GetCapabilities&service=WMS`` tai ``?request=GetCapabilities&service=WFS`` osoitteen perään. 
 
 Valitse Suositellut arvot -listalta palvelua kuvaava arvo:
-* Katselupalvelu: WMS-palvelu tai WMTS-palvelu
-* Latauspalvelu: WFS-palvelu tai INSPIRE-ATOM (Huom! Älä valitse "Atom-syöte"-arvoa.)
-* Paikkatietopalvelu: *Jätä arvo tyhjäksi.*
+* Katselupalvelu: ``WMS-palvelu`` tai ``WMTS-palvelu``
+* Latauspalvelu: ``WFS-palvelu`` tai ``INSPIRE-ATOM`` (Huom! Älä valitse "Atom-syöte"-arvoa.)
+* Paikkatietopalvelu: ``Jätä arvo tyhjäksi``
 
 Voit lisätä myös muita linkkejä ``+ Resurssin osoite``-painikkeella. Jos palvelusta on esimerkiksi saatavilla lisätietoa organisaation verkkosivuilla, voit lisätä linkin tälle sivulle. Valitse sille suositelluksi arvoksi URL-osoite ja kirjoita osoite http tai https-muodossa.
 
 Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
 
-Jos "Suositellut arvot"-listalta ei löydy sopivaa vaihtoehtoa, voit jättää valinnan tyhjäksi. Voit myös ottaa meihin yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi), niin lisäämme uuden vaihtoehdon listalle.
+Jos ``Suositellut arvot`` listalta ei löydy sopivaa vaihtoehtoa, voit jättää valinnan tyhjäksi. Voit myös ottaa meihin yhteyttä osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi), niin lisäämme uuden vaihtoehdon listalle.
 
 Resurssin osoite on pakollinen tieto.
 
@@ -151,10 +151,10 @@ Koordinaattijärjestelmä on *pakollinen tieto paikkatietopalveluille*. Muille p
 
 #### Paikkatietopalvelun tyyppi
 
-Valitse Palvelutyyppi-elementin "Suositellut arvot" listalta sopiva arvo:
-* Katselupalvelu: Katselupalvelu (INSPIRE) >> view
-* Latauspalvelu: Latauspalvelu (INSPIRE) >> download
-* Paikkatietopalvelu: Muu palvelu (INSPIRE) >> other
+Valitse Palvelutyyppi-elementin ``Suositellut arvot`` listalta sopiva arvo:
+* Katselupalvelu: Katselupalvelu (INSPIRE) >> ``view``
+* Latauspalvelu: Latauspalvelu (INSPIRE) >> ``download``
+* Paikkatietopalvelu: Muu palvelu (INSPIRE) >> ``other``
 Muut valinnat eivät läpäise validointia.
 
 Mallipohjissa nämä ovat oletusarvoisesti oikein valittuina.
@@ -172,7 +172,7 @@ Helpoimmin liitännäisresurssin lisääminen onnistuu käyttöliittymän oikeas
 1. Valitse Liittyvät resurssit -otsikon alta Lisää-valikosta ``Aineisto``.
 1. Valitse avautuvasta ikkunasta haluamasi aineisto klikkaamalla aineiston nimeä. Voit hakea aineistoja yläreunan hakutoiminnolla tai selata lista taulukon alareunan nuolinäppäimillä.
 1. Klikkaa ikkunan alareunasta valituksi kohta ``Lisää linkki aineistoon``, jos haluat että aineiston metatietokuvaukseen lisätään linkki tämän palvelun metatietoihin. Tämä ei ole pakollista, mutta tieto on käyttäjälle helpommin saavutettavissa.
-1. Klikkaa ``Aineisto``. Nyt linkki aineiston metatietoihin näkyy käyttöliittymässä kohdassa ``Liitännäisresurssi (operatesOn)`` >> "Palveluun liittyvät tietoaineistot". 
+1. Klikkaa ``Aineisto``. Nyt linkki aineiston metatietoihin näkyy käyttöliittymässä kohdassa ``Liitännäisresurssi (operatesOn)`` >> ``Palveluun liittyvät tietoaineistot``. 
 
 Vähintään yksi liitännäisresurssi on pakollinen tieto. Jos palvelu tarjoaa myös muiden tuottamia aineistoja, suosittelemme linkittämään niidenkin metatietoihin, mikäli ne ovat saatavilla. 
 
@@ -180,7 +180,7 @@ Vähintään yksi liitännäisresurssi on pakollinen tieto. Jos palvelu tarjoaa 
 
 ### Avainsanat
 
-Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``Hae avainsanoja`` ja valitse pudotusvalikosta sopiva vaihtoehto. Jos asiasanastoja puuttuu, löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta "Kaikki JHS158/ISO19139 -elementit. Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``. Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
+Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``Hae avainsanoja`` ja valitse pudotusvalikosta sopiva vaihtoehto. Jos asiasanastoja puuttuu, löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``. Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``. Jos sopivaa asiasanastoa ei löydy, ota yhteyttä osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
 * Jos olet päivittämässä ennen 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta hallinnolliset yksiköt ja siitä esim. kunnan nimi 
 * Jos Gemet – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ``Ei-inspire`` aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. Poista mahdollinen vanha versio Gemet INSPIRE-themes sanastosta ja vie asiasanat uusimpaan.
@@ -194,9 +194,9 @@ Valitse sopivin vaihtoehto.
 * Katselupalvelu >> WMS/WMTS: ``Karttakuvapalvelu``
 * Latauspalvelu >> WFS: ``Tietokohdepalvelu``
 * Latauspalvelu >> ATOM-syöte: ``Tietotuotepalvelu``
-* Paikkatietopalvelu >> Esim. karttapalvelu on``Käyttöliittymäpalvelut``
+* Paikkatietopalvelu >> Esim. karttapalvelu on ``Käyttöliittymäpalvelu``
 
-Yllä mainitut avainsanat on oletusarvoisesti valittuna katselu- ja latauspalvelumallipohjissa. Paikkatietopalveluissa vaihtoehtoja on lukuisia, joista käyttöliittymäpalvelu on yleisin. Kaikki vaihtoehdot ovat luettavissa [komission sivuilla](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). Suomenkielisen listan saat näkyviin valitsemalla oikeasta yläkulmassa "suomi (fi)".
+Yllä mainitut avainsanat ovat oletusarvoisesti valittuina katselu- ja latauspalvelumallipohjissa. Paikkatietopalveluissa vaihtoehtoja on lukuisia, joista käyttöliittymäpalvelu on yleisin. Kaikki vaihtoehdot ovat luettavissa [komission sivuilla](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory). Suomenkielisen listan saat näkyviin valitsemalla oikeasta yläkulmassa "suomi (fi)".
 
 Tämä avainsana on pakollinen. 
 
@@ -220,7 +220,7 @@ Tämä avainsana on pakollinen.
 
 #### GEMET - INSPIRE themes, version 1.0
 
-Valitse palvelua parhaiten kuvaavat INSPIRE-teemat, joka kuvaa minkä aihepiirin aineistoja palvelusta on saatavilla. INSPIRE-teemat on kuvattu [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan.
+Valitse palvelua parhaiten kuvaavat INSPIRE-teemat, jotka kuvaavat, minkä aihepiirin aineistoja palvelusta on saatavilla. INSPIRE-teemat on kuvattu [kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Huom! Kaavat kuuluvat Maankäyttö-teemaan.
  
 #### Paikkatietohakemiston asiasanasto
 
@@ -254,7 +254,7 @@ Maantieteellinen kattavuus on pakollinen tieto.
 
 ### Aikaviite
 
-Palvelulle on aina määriteltävä luontipäivä, viimeisin päivitysajankohta tai julkaisupäivä. Tämä tieto määritellään **Päiväys**-kentässä.  
+Palvelulle on aina määriteltävä luontipäivä, viimeisin päivitysajankohta tai julkaisupäivä. Tämä tieto määritellään ``Päiväys``-kentässä.  
 
 1. Valitse alasvetovalikosta päiväyksen tyyppi: julkaisu / luonti / päivitys.
 1. Kirjoita päivämäärä pp.kk.vvvv -muodossa päivämääräkenttään tai valitse päivä kalenterista.
@@ -263,7 +263,7 @@ Voit lisätä toisen päiväyksen klikkaamalla ``+ Aikaviite`` -painiketta. Sama
 
 Päiväys on pakollinen tieto.
 
-Päivämäärän lisäksi voit määritellä **ajallisen kattavuuden**. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden ``+ Ajallinen kattavuus``-painikkeella. 
+Päivämäärän lisäksi voit määritellä ``ajallisen kattavuuden``. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden ``+ Ajallinen kattavuus``-painikkeella. 
 
 Muista poistaa ajallinen kattavuus, jos et ole määritellyt päivämääriä. Poisto onnistuu klikkaamalla punaista ruksia elementin oikealla puolella.
 
@@ -317,7 +317,7 @@ Käytön ja saatavuuden rajoitteet koostuvat resurssin rajoitustiedoista, joita 
 
 Huom! Rajoitustietojen esittämistapa on muuttunut keväällä 2020. Jos olet päivittänyt näitä tietoja ennen sitä, poista ensin olemassa olevat rajoitustiedot painamalla ``Poista kaikki rajoitustiedot`` -painiketta. Jos haluat säilyttää vanhat tiedot, voit katsoa [videolta](https://youtu.be/EEcL4KtTNok), miten saat tiedot tallennettua uusien vaatimusten mukaisesti. Helpoin tapa saada rajoitteet korjattua on poistaa kaikki nykyiset rajoitteet ja valita sen jälkeen alasvetovalikoista sopivimmat vaihtoehdot.
 
-**Saatavuuden rajoitteet** kertovat, onko aineisto julkista saatavuutta rajoitettu.
+**Saatavuuden rajoitteet** kertovat, onko aineiston julkista saatavuutta rajoitettu.
 
 1. Klikkaa ``+ Saatavuuden rajoitteet`` -painiketta.
 1. Klikkaa tekstikenttää ja valitse sopiva vaihtoehto pudotusvalikosta.
@@ -329,9 +329,9 @@ Suosittelemme valitsemaan ``Julkista saatavuutta ei ole rajoitettu``, vaikka pal
 1. Klikkaa ``+ Saatavuuden rajoitteet`` -painiketta.
 1. Klikkaa tekstikenttää ja valitse sopiva vaihtoehto pudotusvalikosta.
 
-Jos palvelu ja vähintään yksi palvelussa tarjolla olevista aineistoista avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin tai [CC0 1.0 Yleismaailmallinen (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/deed.fi) -lisenssin [JHS 189 Avoimen tiedon käyttölupa](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-189-avoimen-tietoaineiston-kayttolupa) -suosituksen mukaisesti.
+Jos palvelu ja vähintään yksi palvelussa tarjolla olevista aineistoista on avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin tai [CC0 1.0 Yleismaailmallinen (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/deed.fi) -lisenssin [JHS 189 Avoimen tiedon käyttölupa](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-189-avoimen-tietoaineiston-kayttolupa) -suosituksen mukaisesti.
 
-Jos mikään annetuista käyttövaihtoehdoista ei sovellu palvelulle, lähetä pyyntö käyttörajoitteen lisäämisestä sähköpostitse Maanmittauslaitokselle osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Kerro sähköpostissa, minkä tekstin haluat lisättäväksi vaihtoehtoihin ja mistä www-osoitteesta käyttöehdot löytyvät julkisesti saatavilla, niin lisäämme ne valikkoon.
+Jos mikään annetuista käyttövaihtoehdoista ei sovellu palvelulle, lähetä pyyntö käyttörajoitteen lisäämisestä sähköpostitse osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Kerro sähköpostissa, minkä tekstin haluat lisättäväksi vaihtoehtoihin ja mistä www-osoitteesta käyttöehdot löytyvät julkisesti saatavilla, niin lisäämme ne valikkoon.
 
 ***
 
@@ -367,7 +367,7 @@ Metatiedon yhteystaho on organisaatio, joka on vastuussa metatietodokumentin laa
 
 ***
 
-## Tallenna ja julkaise metatiedot
+## Tallenna, validoi ja julkaise metatiedot
 
 ### Tallenna metatiedot
 
@@ -388,7 +388,7 @@ Tarkista metatietojen oikeellisuus Paikkatietohakemiston validointityökalulla. 
 
 Tallennuksen jälkeen julkaise metatiedot:
 1. Poistu muokkaustilasta klikkaamalla ``Tallenna ja sulje``.
-1. Paikkatietohakemistoon avautuu sivu, jolla on kyseiset metatiedot. Pääset samalla sivulle klikkaamalla metatietodokumentin nimeä metatietolistauksessa hakusivulla tai editorin etusivulla.
+1. Paikkatietohakemistoon avautuu sivu, jolla on kyseiset metatiedot. Pääset samalle sivulle klikkaamalla metatietodokumentin nimeä metatietolistauksessa hakusivulla tai editorin etusivulla.
 1. Klikkaa ``Hallinnoi metatietoja`` ja valitse ``Julkaise``.
 
 Nyt metatietodokumentti näkyy julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla julkaista muissa [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunassa](http://www.paikkatietoikkuna.fi).
