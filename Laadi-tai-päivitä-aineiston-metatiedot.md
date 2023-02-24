@@ -118,13 +118,13 @@ Resurssin tyyppi on pakollinen tieto.
 #### Resurssin osoite 
 
 Resurssin osoite on linkki katselupalveluun, latauspalveluun tai verkkosivulle. Suosittelemme lisäämään linkit näihin kaikkiin kolmeen:
-1. **Katselupalvelu**: Katselupalvelu on rajapintapalvelu, jonka kautta aineisto on katseltavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa lisäämällä tarvittaessa ``?request=GetCapabilities&service=WMS`` ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WMS-palvelu". 
-2. **Latauspalvelu**: Latauspalvelu on rajapintapalvelu, jonka kautta aineiston kohdetiedot on ladattavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa ``?request=GetCapabilities&service=WFS`` ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WFS-palvelu." INSPIRE-ATOM -syötteen osalta valitse 'INSPIRE-ATOM'. 
-3. **Verkkosivu**: Tämä on linkki karttapalveluun tai verkkosivulle, jossa on lisätietoa aineistosta. Kirjoita palvelun tai sivun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta "URL-osoite". 
+1. **Katselupalvelu**: Katselupalvelu on rajapintapalvelu, jonka kautta aineisto on katseltavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa lisäämällä tarvittaessa ``?request=GetCapabilities&service=WMS`` ja valitse Suositellut arvot -listalta ``rajapintapalvelun tyyppi`` esimerkiksi "WMS-palvelu". 
+2. **Latauspalvelu**: Latauspalvelu on rajapintapalvelu, jonka kautta aineiston kohdetiedot on ladattavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa ``?request=GetCapabilities&service=WFS`` ja valitse Suositellut arvot -listalta ``rajapintapalvelun tyyppi`` esimerkiksi "WFS-palvelu." INSPIRE-ATOM -syötteen osalta valitse 'INSPIRE-ATOM'. 
+3. **Verkkosivu**: Tämä on linkki karttapalveluun tai verkkosivulle, jossa on lisätietoa aineistosta. Kirjoita palvelun tai sivun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta ``URL-osoite``. 
 
 Voit lisätä myös muita linkkejä ``+ Resurssin osoite``-painikkeella. Esim. linkki palveluun, josta ko. aineisto on saatavilla, vaikka palvelu ei ole oman organisaatiosi ylläpidossa, esimerkiksi opiskelijoille suunnattu Paituli-palvelu.
 
-HUOM! Linkkien tulee olla validissa URL-muodossa eli http tai https-alkuisia. On tärkeätä lisätä WMS/WFS tms. palvelun osoite, josta aineisto on saatavilla. Tämä tieto saattaa joskus löytyä vain palvelumetatiedoista, mutta sitä kannattaa hyödyntää myös ao. aineistometatietojen kohdalla. Aineistometatietojen osalta voit lisätä tänne myös muita hyödyllisiä linkkejä.
+**HUOM!** Linkkien tulee olla validissa URL-muodossa eli http tai https-alkuisia. On tärkeätä lisätä WMS/WFS tms. palvelun osoite, josta aineisto on saatavilla. Tämä tieto saattaa joskus löytyä vain palvelumetatiedoista, mutta sitä kannattaa hyödyntää myös ao. aineistometatietojen kohdalla. Aineistometatietojen osalta voit lisätä tänne myös muita hyödyllisiä linkkejä.
 
 Poistathan tyhjät resurssin osoitteet painamalla osoitekentän oikealla puolella olevaa punaista ruksia. Muuten metatiedot eivät mene validoinnista läpi.
 
@@ -144,7 +144,7 @@ Yksilöivä resurssitunniste on pakollinen tieto.
 
 Valitse kieli, jolla aineiston tekstisisältö on kirjoitettu. Mallipohjassa ``Aineiston metatiedot (mallipohja)`` on oletusarvoisesti valittuna suomi (fin). 
 
-Jos haluat vaihtaa kieltä, poista valinta ja ala kirjoittaa haluamasi kielen englanninkielistä nimeä. Vaihtoehdot suodattuvat kirjoittamasi tekstin mukaan. Lisäät kielen samalla tavalla plusmerkillä.
+Jos haluat vaihtaa kieltä, poista valinta ja ala kirjoittaa haluamasi kielen englanninkielistä nimeä. Vaihtoehdot suodattuvat kirjoittamasi tekstin mukaan. Saat lisättyä kielen samalla tavalla plusmerkillä.
 
 Resurssin kieli on pakollinen tieto, jos aineistossa on tekstisisältöä.
 
@@ -194,7 +194,7 @@ Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``H
 * Jos Gemet – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ``Ei-Inspire`` aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. 
 * Lisää myös Paikkatietohakemiston asiasanasto, jos se puuttuu.
 
-Editorissa avainsanojen kohdalla voi näkyä punainen virheilmoitus ``Huom! Avainsanoja ei löydy asiasanastosta.`` Jos näin käy, ole yhteydessä osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
+Editorissa avainsanojen kohdalla voi näkyä punainen virheilmoitus ``Huom! Avainsanoja ei löydy asiasanastosta.`` Jos näin käy, lähetä viesti osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 
 Pakolliset ja suositellut avainsanat asiasanastoittain:
 
@@ -242,7 +242,7 @@ Maantieteellinen kattavuus on pakollinen tieto. Voit valita useampia minimisuora
 
 ### Aikaviite
 
-Aineistolle on aina määriteltävä luontipäivä, viimeisin päivitysajankohta tai julkaisupäivä. Tämä tieto määritellään **Päiväys**-kentässä.
+Aineistolle on aina määriteltävä luontipäivä, viimeisin päivitysajankohta tai julkaisupäivä. Tämä tieto määritellään ``Päiväys``-kentässä.
 
 1. Valitse alasvetovalikosta päiväyksen tyyppi: julkaisu / luonti / päivitys. Kutakin tyyppiä voi olla vain yksi päivämäärä.
 1. Kirjoita päivämäärä pp.kk.vvvv -muodossa päivämääräkenttään tai valitse päivä kalenterista.
