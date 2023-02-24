@@ -40,6 +40,8 @@ Päivitys parantaa paikkatietoaineistojen ja palveluiden löydettävyyttä ja li
 
 ## Luo uusi metatietodokumentti
 
+<img width="338" alt="Mallipohjat_ilmanotsikkoa" src="https://user-images.githubusercontent.com/50941183/221132779-e4d3bc42-c9e4-4c53-a599-a67469023b89.png">
+
 1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` >> ``Uusi metatieto``. Voit myös aloittaa kopioimalla äskettäin luomasi metatiedon valikosta ``Hallinnoi`` >> ``Monista``. Toisen tiedontuottajan kuvausten monistamista ei suositella, sillä se voi teettää lisätyötä.
 1. Valitse ``Lisää uusi`` -sarakkeesta (ensimmäinen vasemmalta) ``"Tietoaineisto"``.
