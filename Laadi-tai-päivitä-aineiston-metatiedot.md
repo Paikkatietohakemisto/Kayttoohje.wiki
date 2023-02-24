@@ -40,7 +40,7 @@ Päivitys parantaa paikkatietoaineistojen ja palveluiden löydettävyyttä ja li
 
 ## Luo uusi metatietodokumentti
 
-Paikkatietohakemistossa on saatavilla taulukossa luetellut pohjat. Monikieliset pohjat näkyvät Paikkatietohakemiston käyttöliittymän eri kieliversioissa eri nimillä. Monikielisissä pohjissa riittää, että asiasanat sekä saatavuuden ja käytön rajoitteet lisätään yhdellä kielellä. Ne tallentuvat samalla kertaa myös kahdelle muulle kielelle. Käyttöliittymän kielen voi vaihtaa ruotsiksi tai englanniksi, mutta käyttöohjeet ovat vain suomeksi. Ruotsinkielisten pohjien tulisi täyttää ruotsinkielisessä käyttöliittymässä.
+Paikkatietohakemistossa on saatavilla taulukossa luetellut pohjat. Monikieliset pohjat näkyvät Paikkatietohakemiston käyttöliittymän kieliversioissa eri nimillä. Monikielisissä pohjissa riittää, että asiasanat sekä saatavuuden ja käytön rajoitteet lisätään yhdellä kielellä. Ne tallentuvat samalla kertaa myös kahdelle muulle kielelle. Käyttöliittymän kielen voi vaihtaa ruotsiksi tai englanniksi, mutta käyttöohjeet ovat vain suomeksi. Ruotsinkielisten pohjien tulisi täyttää ruotsinkielisessä käyttöliittymässä.
  
 * [Suomenkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/fin/catalog.search#/home) 
 * [Ruotsinkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/swe/catalog.search#/home)
