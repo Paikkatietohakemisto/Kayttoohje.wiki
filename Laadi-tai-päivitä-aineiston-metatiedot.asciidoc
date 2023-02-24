@@ -40,6 +40,8 @@ Päivitys parantaa paikkatietoaineistojen ja palveluiden löydettävyyttä ja li
 
 ## Luo uusi metatietodokumentti
 
+<img width="341" alt="Mallipohjat" src="https://user-images.githubusercontent.com/50941183/221131364-90af0371-2d24-468c-b369-ed87090fc27c.png">
+
 1. Kirjaudu sisään. Jos sinulla ei ole tunnuksia, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` >> ``Uusi metatieto``. Voit myös aloittaa kopioimalla äskettäin luomasi metatiedon valikosta ``Hallinnoi`` >> ``Monista``. Toisen tiedontuottajan kuvausten monistamista ei suositella, sillä se voi teettää lisätyötä.
 1. Valitse ``Lisää uusi`` -sarakkeesta (ensimmäinen vasemmalta) ``"Tietoaineisto"``.
