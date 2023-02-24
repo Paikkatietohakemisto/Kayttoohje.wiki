@@ -251,7 +251,7 @@ Voit lisätä toisen päiväyksen klikkaamalla ``+ Aikaviite`` -painiketta.
 
 Päiväys on pakollinen tieto.
 
-Päivämäärän lisäksi voit määritellä **ajallisen kattavuuden**. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden ``+ Ajallinen kattavuus``-painikkeella. 
+Päivämäärän lisäksi voit määritellä ``ajallisen kattavuuden``. Se kertoo , miltä ajanjaksolta aineiston tiedot ovat. Ajallinen kattavuus määritellään alku- ja loppupäivämääränä. Voit lisätä useamman ajallisen kattavuuden ``+ Ajallinen kattavuus``-painikkeella. 
 
 ***
 
@@ -265,7 +265,7 @@ Historiatieto on pakollinen tieto.
 
 #### Sijaintitiedon erotuskyky
 
-Sijaintitiedon erotuskyky on joko **mittakaava** tai **näytetiheys**.
+Sijaintitiedon erotuskyky on joko ``mittakaava`` tai ``näytetiheys``.
 * Mittakaava: Lähtöaineiston alkuperäinen mittakaava. Käytetään yleensä vektorimuotoisille aineistoille.
 * Näytetiheys: Lähtöaineiston havaintopisteiden välinen etäisyys. Käytetään yleensä hila- ja rasteriaineistoille.
 
