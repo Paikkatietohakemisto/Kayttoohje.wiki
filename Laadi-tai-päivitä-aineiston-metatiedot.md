@@ -111,7 +111,7 @@ Tiivistelmä on pakollinen tieto.
 
 Valitse joko tietoaineisto tai tietoaineistosarja. Aineistojen mallipohjissa on oletusarvoisesti valittuna tietoaineisto.
 
-Voit valita myös tietoaineistosarjana, jos tietoaineisto on osa laajempaa kokonaisuutta, jossa kaikilla aineistoilla on lähes samat metatiedot. 
+Voit valita myös tietoaineistosarjan, jos tietoaineisto on osa laajempaa kokonaisuutta, jossa kaikilla aineistoilla on lähes samat metatiedot. 
 
 **Huom!** Tietoaineistosarjan tiedot kuvataan yhdellä metatietokuvauksella, jolla on yksi yksilöivä tunniste. Tietoaineistosarjan eri tietoaineistoille ei laadita omia metatietokuvauksia. Muistathan kirjata tiivistelmään kaikki aineistot, jotka kuuluvat tietoaineistosarjaan.
 
