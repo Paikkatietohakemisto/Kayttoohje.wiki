@@ -120,8 +120,8 @@ Resurssin tyyppi on pakollinen tieto.
 #### Resurssin osoite 
 
 Resurssin osoite on linkki katselupalveluun, latauspalveluun tai verkkosivulle. Suosittelemme lisäämään linkit näihin kaikkiin kolmeen:
-1. **Katselupalvelu**: Katselupalvelu on rajapintapalvelu, jonka kautta aineisto on katseltavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa lisäämällä tarvittaessa ?request=GetCapabilities&service=WMS ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WMS-palvelu". 
-2. **Latauspalvelu**: Latauspalvelu on rajapintapalvelu, jonka kautta aineiston kohdetiedot on ladattavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa ?request=GetCapabilities&service=WFS ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WFS-palvelu." INSPIRE-ATOM -syötteen osalta valitse 'INSPIRE-ATOM'. 
+1. **Katselupalvelu**: Katselupalvelu on rajapintapalvelu, jonka kautta aineisto on katseltavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa lisäämällä tarvittaessa ``?request=GetCapabilities&service=WMS`` ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WMS-palvelu". 
+2. **Latauspalvelu**: Latauspalvelu on rajapintapalvelu, jonka kautta aineiston kohdetiedot on ladattavissa. Kirjoita palvelun osoite ylempään tekstikenttään Get Capabilities -muodossa ``?request=GetCapabilities&service=WFS`` ja valitse Suositellut arvot -listalta rajapintapalvelun tyypin mukaan esimerkiksi "WFS-palvelu." INSPIRE-ATOM -syötteen osalta valitse 'INSPIRE-ATOM'. 
 3. **Verkkosivu**: Tämä on linkki karttapalveluun tai verkkosivulle, jossa on lisätietoa aineistosta. Kirjoita palvelun tai sivun osoite ylempään tekstikenttään ja valitse Suositellut arvot -listalta "URL-osoite". 
 
 Voit lisätä myös muita linkkejä ``+ Resurssin osoite``-painikkeella. Esim. linkki palveluun, josta ko. aineisto on saatavilla, vaikka palvelu ei ole oman organisaatiosi ylläpidossa, esimerkiksi opiskelijoille suunnattu Paituli-palvelu.
