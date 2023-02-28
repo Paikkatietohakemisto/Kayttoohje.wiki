@@ -387,10 +387,13 @@ Tarkista metatietojen oikeellisuus Paikkatietohakemiston validointityökalulla. 
 Tallennuksen jälkeen julkaise metatiedot:
 1. Poistu muokkaustilasta klikkaamalla ``Tallenna ja sulje``.
 1. Paikkatietohakemistoon avautuu sivu, jolla on kyseiset metatiedot. Pääset samalle sivulle klikkaamalla metatietodokumentin nimeä metatietolistauksessa hakusivulla tai editorin etusivulla.
-1. Klikkaa ``Hallinnoi metatietoja`` ja valitse ``Julkaise``.
+1. Klikkaa ``Hallinnoi`` ja valitse ``Julkaise``.
+1. Saat poistettua metatiedon julkisen näkyvyyden toistamalla edellä mainitut vaiheet, mutta "Julkaise" sijaan valitse valikosta ``Piilota muilta``.
 
-Nyt metatietodokumentti näkyy julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla julkaista muissa [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunassa](http://www.paikkatietoikkuna.fi).
+Kun metatieto on julkaistu näkyy se julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla tuoda [tiedonhakupalveluihin](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunan metatietohaussa](http://www.paikkatietoikkuna.fi).
 
-Jos haluat perua metatietodokumentin julkaisun, valitse viimeisessä vaiheessa ``Julkaise`` sijaan ``Peru julkaisu``.
+Voit julkaista kerralla useita metatietoja. 
+1. Valitse hakunäkymässä ruksittamalla metatiedot, jotka haluat julkaista -> Hakutulosten yläpuolelle ilmestyy valikko ``Valitut``.
+1. Valitse ``Hallinnoi`` -valikosta ``Julkaise``
 
 ***
