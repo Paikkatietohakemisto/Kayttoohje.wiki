@@ -58,7 +58,7 @@ Jos olet laatimassa metatietoja ruotsiksi tai suomen lisäksi ruotsiksi ja/tai e
 1. Valitse ``Organisaatio``-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
 1. Klikkaa ``Uusi metatietodokumentti`` ja pääset laatimaan metatietoja.
 
-Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatietodokumentti.
+Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatieto.
 
 ***
 
