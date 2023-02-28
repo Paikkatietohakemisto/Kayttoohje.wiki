@@ -56,7 +56,7 @@ Ruotsinkielisiä pohjia tulisi käyttää ruotsinkielisessä käyttöliittymäss
    * ``Paikkatietopalvelun metatiedot (mallipohja)``: Paikkatietopalvelu on julkinen ja yleishyödyllinen palvelu, joka sisältää INSPIRE-aineistoja. Paikkatietopalvelu ei ole INSPIRE-direktiivin mukainen katselu-, lataus-, haku- tai muunnospalvelu, vaan se voi olla esimerkiksi karttapalvelu tai REST API -palvelu. 
 Jos olet laatimassa metatietoja ruotsiksi tai suomen lisäksi ruotsiksi ja/tai englanniksi, valitse mallipohjista ruotsinkielinen tai monikielinen vaihtoehto.
 1. Valitse ``Organisaatio``-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
-1. Klikkaa ``Uusi metatietodokumentti`` ja pääset laatimaan metatietoja.
+1. Klikkaa ``Laadi metatiedot`` ja pääset laatimaan metatietoja.
 
 Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatieto.
 
