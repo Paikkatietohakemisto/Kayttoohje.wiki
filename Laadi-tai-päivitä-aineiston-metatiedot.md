@@ -57,7 +57,7 @@ Ruotsinkielisiä pohjia tulisi käyttää ruotsinkielisessä käyttöliittymäss
 1. Valitse ``Organisaatio``-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
 1. Klikkaa ``"Uusi metatietodokumentti"`` ja pääset laatimaan metatietoja.
 
-Täytä metatiedot alla olevan ohjeen mukaam. Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
+Täytä metatiedot alla olevan ohjeen mukaam. Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatieto.
 
 ***
 
