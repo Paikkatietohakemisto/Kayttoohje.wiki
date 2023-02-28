@@ -54,7 +54,7 @@ Ruotsinkielisiä pohjia tulisi käyttää ruotsinkielisessä käyttöliittymäss
    * ``Katselupalvelun metatiedot (mallipohja)``: Katselupalvelu on esimerkiksi WMS- tai WMTS-palvelu.
    * ``Latauspalvelun metatiedot (mallipohja)``: Latauspalvelu on esimerkiksi WFS-palvelu, Atom-syöte tai OGC API Features -palvelu.
    * ``Paikkatietopalvelun metatiedot (mallipohja)``: Paikkatietopalvelu on julkinen ja yleishyödyllinen palvelu, joka sisältää INSPIRE-aineistoja. Paikkatietopalvelu ei ole INSPIRE-direktiivin mukainen katselu-, lataus-, haku- tai muunnospalvelu, vaan se voi olla esimerkiksi karttapalvelu tai REST API -palvelu. 
-Jos olet laatimassa metatietoja ruotsiksi tai suomen lisäksi ruotsiksi ja/tai englanniksi, valitse mallipohjista ruotsinkielinen tai monikielinen vaihtoehto.
+   * Jos olet laatimassa metatietoja ruotsiksi tai suomen lisäksi ruotsiksi ja/tai englanniksi, valitse mallipohjista ruotsinkielinen tai monikielinen vaihtoehto.
 1. Valitse ``Organisaatio``-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
 1. Klikkaa ``Laadi metatiedot`` ja pääset laatimaan metatietoja.
 
