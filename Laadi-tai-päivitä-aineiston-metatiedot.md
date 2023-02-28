@@ -55,7 +55,7 @@ Ruotsinkielisiä pohjia tulisi käyttää ruotsinkielisessä käyttöliittymäss
 1. Valitse ``Valitse tyyppi`` -sarakkeesta (ensimmäinen vasemmalta) ``Tietoaineisto``.
 1. Valitse ``Mallipohja``-sarakkeesta (toinen vasemmalta) ``"Aineiston metatiedot (mallipohja)"``. Jos olet laatimassa metatietoja ruotsiksi tai suomen lisäksi ruotsiksi ja/englanniksi, valitse ``Metadata för datamängder (mall)`` tai ``Aineiston metatiedot (mallipohja) - monikielinen``.
 1. Valitse ``Organisaatio``-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
-1. Klikkaa ``Uusi metatietodokumentti`` ja pääset laatimaan metatietoja.
+1. Klikkaa ``Laadi metatiedot`` ja pääset laatimaan metatietoja.
 
 Täytä metatiedot alla olevan ohjeen mukaam. Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatieto.
 
