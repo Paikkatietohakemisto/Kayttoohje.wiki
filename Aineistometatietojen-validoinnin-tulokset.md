@@ -113,7 +113,7 @@ Kohta: md datasets-and-series 1.10: Dataset Conformity <br/>
 Ohje: Tarkista, että [sääntöjenmukaisuus](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#sääntöjenmukaisuus) on ilmoitettu oikein. 
 
 Kohta: md datasets-and-series 1.11: Lineage <br/>
-Ohje: Tarkista, että [historiatieto](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#historiatieto) on ilmoitettu oikein. Jos elementti puuttuu, lisää se JHS-näkymästä Laatu-välilehdeltä ja kirjoita kuvaus aineiston historiasta. JHS-näkymästä pääset myös poistamaan mahdollisen ylimääräisen historia-elementin, sillä niitä voi olla vain yksi. 
+Ohje: Tarkista, että [historiatieto](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#historiatieto) on löytyy. Jos elementti puuttuu, lisää se JHS-näkymästä Laatu-välilehdeltä ja kirjoita kuvaus aineiston historiasta. JHS-näkymästä pääset myös poistamaan mahdollisen ylimääräisen historia-elementin, sillä niitä voi olla vain yksi. 
 
 ## Conformance Class 2: INSPIRE data sets and data set series interoperability metadata
 
@@ -147,7 +147,6 @@ Ohje: Tarkista, että [tulokset](https://github.com/inspire-eu-validation/metada
 Kohta: md isdss 2.7: Topological Consistency Descriptive Results
 Ohje: Tarkista, että [tulokset](https://github.com/inspire-eu-validation/metadata/blob/2.0/isdss/topological-consistency-descriptive-results.md) on ilmoitettu oikein.
 
-
 ## Conformance Class 2b: INSPIRE data sets and data set series metadata for Monitoring
 
 ### Monitoring requirements
@@ -157,7 +156,3 @@ Ohje: Tarkista, että [alueellinen laajuus] (https://github.com/Paikkatietohakem
 
 Kohta: M.2. Priority Datasets Keyword <br/>
 Ohje: Tarkista, että [priority dataset keyword] (https://github.com/inspire-eu-validation/metadata/blob/2.0/monitoring/priority-datasets.md) on ilmoitettu oikein, mikäli on kyseessä aineistosta, joka kuuluu johonkin ympäristödirektiivin piiriin.
-
-
-
-
