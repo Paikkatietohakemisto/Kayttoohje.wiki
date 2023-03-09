@@ -143,3 +143,17 @@ Ohje: Tarkista, että [koodaus](https://github.com/Paikkatietohakemisto/Kayttooh
 Kohta: md isdss 2.7: Topological Consistency Quantitative Results
 
 Kohta: md isdss 2.7: Topological Consistency Descriptive Results
+
+## Conformance Class 2b: INSPIRE data sets and data set series metadata for Monitoring
+
+### Monitoring requirements
+
+Kohta: M.1: Spatial scope keyword <br/>
+Ohje: Tarkista, että [alueellinen laajuus] (https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-p%C3%A4ivit%C3%A4-aineiston-metatiedot#alueellinen-laajuus) on ilmoitettu oikein.
+
+Kohta: M.2. Priority Datasets Keyword <br/>
+Ohje: Tarkista, että [priority dataset keyword] (https://github.com/inspire-eu-validation/metadata/blob/2.0/monitoring/priority-datasets.md) on ilmoitettu oikein, mikäli on kyseessä aineistosta, joka kuuluu johonkin ympäristödirektiivin piiriin.
+
+
+
+
