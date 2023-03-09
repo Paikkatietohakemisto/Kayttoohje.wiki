@@ -16,13 +16,13 @@ Ohje: Tarkista, että metatietolomakkeeseen ei ole jäänyt kenttiä täyttämä
 Kohta: md common req C.2: Root Element <br/>
 Ohje: Tätä virhettä ei pitäisi Paikkatietohakemiston metatiedoilla ilmetä. Jos virheilmoitus kuitenkin on, etkä keksi, mistä virheilmoitus johtuu, ota yhteyttä INSPIRE-sihteeristöön.
 
-Kohta: md common req c.5: Language Code <br/>
+Kohta: md common req C.5: Language Code <br/>
 Ohje: Tarkista, että [metatiedon kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#metatiedon-kieli) ja [resurssin kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#resurssin-kieli) on ilmoitettu oikein.
 
 Kohta: md common req C.6: Metadata Point of Contact <br/>
 Ohje: Tarkista, että [metatiedon yhteystaho](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#metatiedon-yhteystaho) on ilmoitettu oikein.
 
-Kohta: md common req C.6: Metadata Date <br/>
+Kohta: md common req C.7: Metadata Date <br/>
 Ohje: Tarkista, että [metatiedon päivämäärä](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#aikaviite) on ilmoitettu oikein.
 
 #### Identification (Yksilöiminen)
@@ -109,10 +109,10 @@ Ohje: Tarkista, että [resurssin osoite](https://github.com/Paikkatietohakemisto
 Kohta: md datasets-and-series 1.9: Data Quality Info Section
 Ohje: Tarkista JHS-näkymästä, että laatuelementtejä on vain yksi. Tarkista, että raportoinnin laajuuden hierarkiataso on tietoaineisto tai tietoaineistosarja.
 
-Kohta: md datasets-and-series 1.9: Dataset Conformity <br/>
+Kohta: md datasets-and-series 1.10: Dataset Conformity <br/>
 Ohje: Tarkista, että [sääntöjenmukaisuus](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#sääntöjenmukaisuus) on ilmoitettu oikein. 
 
-Kohta: md datasets-and-series 1.10: Lineage <br/>
+Kohta: md datasets-and-series 1.11: Lineage <br/>
 Ohje: Tarkista, että [historiatieto](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#historiatieto) on ilmoitettu oikein. Jos elementti puuttuu, lisää se JHS-näkymästä Laatu-välilehdeltä ja kirjoita kuvaus aineiston historiasta. JHS-näkymästä pääset myös poistamaan mahdollisen ylimääräisen historia-elementin, sillä niitä voi olla vain yksi. 
 
 ## Conformance Class 2: INSPIRE data sets and data set series interoperability metadata
@@ -134,15 +134,19 @@ Kohta: md isdss 2.4: Spatial Representation Type <br/>
 Ohje: Tarkista, että [sijaintitiedon esitystapa](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#sijaintitiedon-esitystapa) on ilmoitettu oikein.
 
 Kohta: md isdss 2.5: Character Encoding 
+Ohje: Tarkista, että [merkistön koodaus] (https://github.com/inspire-eu-validation/metadata/blob/2.0/isdss/character-encoding.md) on ilmoitettu oikein.
 
 Kohta: md isdss 2.6: Data Encoding <br/>
-Ohje: Tarkista, että [koodaus](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#koodaus) on ilmoitettu oikein.
+Ohje: Tarkista, että [aineiston koodaus](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-aineiston-metatiedot#koodaus) on ilmoitettu oikein.
 
 ### Data Quality (Laatu)
 
 Kohta: md isdss 2.7: Topological Consistency Quantitative Results
+Ohje: Tarkista, että [tulokset](https://github.com/inspire-eu-validation/metadata/blob/2.0/isdss/topological-consistency-quantitative-results.md) on ilmoitettu oikein.
 
 Kohta: md isdss 2.7: Topological Consistency Descriptive Results
+Ohje: Tarkista, että [tulokset](https://github.com/inspire-eu-validation/metadata/blob/2.0/isdss/topological-consistency-descriptive-results.md) on ilmoitettu oikein.
+
 
 ## Conformance Class 2b: INSPIRE data sets and data set series metadata for Monitoring
 
