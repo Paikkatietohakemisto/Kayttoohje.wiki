@@ -18,7 +18,7 @@ Ohje: Tarkista, että metatietolomakkeeseen ei ole jäänyt kenttiä täyttämä
 Kohta: md common req C.2: Root Element <br/>
 Ohje: Tätä virhettä ei pitäisi Paikkatietohakemiston metatiedoilla ilmetä. Jos virheilmoitus kuitenkin on, etkä keksi, mistä virheilmoitus johtuu, ota yhteyttä INSPIRE-sihteeristöön.
 
-Kohta: md common req c.5: Language Code <br/>
+Kohta: md common req C.5: Language Code <br/>
 Ohje: Tarkista, että [resurssin kieli](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-palvelun-metatiedot#resurssin-kieli) on ilmoitettu oikein.
 
 Kohta: md common req C.6: Metadata Point of Contact <br/>
