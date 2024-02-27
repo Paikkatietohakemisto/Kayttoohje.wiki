@@ -63,10 +63,10 @@ Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
 ## Näytä organisaationi metatiedot
 
 1. Kirjaudu Paikkatietohakemistoon
-1. Valitse sivun ylälaidasta ``Metatiedon laatijalle`` ja edelleen ``Muokkaa metatietoja``
-![image](https://github.com/Paikkatietohakemisto/Kayttoohje/assets/53851622/eff00530-2edf-4239-bed9-17e2f15b3199)
-1. Valitse vasemmassa laidassa olevasta ``käyttäjäryhmästä`` organisaatiosi
+1. Valitse sivun ylälaidasta ``Metatiedon laatijalle`` ja edelleen ``Muokkaa metatietoja```
+1. Valitse vasemman reunan valikosta `käyttäjäryhmät`` ja siitä organisaatiosi
+1. Saat organisaatiosi metatiedot näkyviin listauksena, joka kannattaa pitää avoinna omalla selaimen välilehdellään
 
-* Julkaistujen metatietojen osalta lukkosymboli on auki. Julkaisemattomien metatietojen osalta lukko on kiinni.
-* Voit aloittaa yksittäisen metatiedon muokkauksen suoraan listalta valitsemalla kynäsymbolin. Päivitetty metatieto siirtyy listalla ensimmäiseksi, joten on kätevää aloittaa muokkaus listan lopusta, jos järjestyksen listausperuste on Päivitys. Järjestyksen voi myös vaihtaa nimen mukaan.
-* Pystyt monistamaan metatiedon myös tältä listalta (viimeinen symboli)
+** Julkaistujen metatietojen osalta lukkosymboli on auki. Julkaisemattomien metatietojen osalta lukko on kiinni.
+** Voit aloittaa yksittäisen metatiedon muokkauksen suoraan listalta valitsemalla kynäsymbolin. Päivitetty metatieto siirtyy listalla ensimmäiseksi, joten on kätevää aloittaa muokkaus listan lopusta, jos järjestyksen listausperuste on Päivitys. Järjestyksen voi myös vaihtaa nimen mukaan.
+** Pystyt monistamaan metatiedon myös tältä listalta (viimeinen symboli)
