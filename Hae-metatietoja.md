@@ -67,6 +67,6 @@ Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
 1. Valitse vasemman reunan valikosta ``Käyttäjäryhmät`` ja siitä organisaatiosi
 1. Saat organisaatiosi metatiedot näkyviin listauksena, joka kannattaa pitää avoinna omalla selaimen välilehdellään
 
-* Julkaistujen metatietojen osalta lukkosymboli on auki. Julkaisemattomien metatietojen osalta lukko on kiinni.
-* Voit aloittaa yksittäisen metatiedon muokkauksen suoraan listalta valitsemalla kynäsymbolin. Päivitetty metatieto siirtyy listalla ensimmäiseksi, joten on kätevää aloittaa muokkaus listan lopusta, jos järjestyksen listausperuste on Päivitys. Järjestyksen voi myös vaihtaa nimen mukaan.
-* Pystyt monistamaan metatiedon myös tältä listalta (viimeinen symboli)
+   * Julkaistujen metatietojen osalta lukkosymboli on auki. Julkaisemattomien metatietojen osalta lukko on kiinni.
+   * Voit aloittaa yksittäisen metatiedon muokkauksen suoraan listalta valitsemalla kynäsymbolin. Päivitetty metatieto siirtyy listalla ensimmäiseksi, joten on kätevää aloittaa muokkaus listan lopusta, jos järjestyksen listausperuste on Päivitys. Järjestyksen voi myös vaihtaa nimen mukaan.
+   * Pystyt monistamaan metatiedon myös tältä listalta (viimeinen symboli)
