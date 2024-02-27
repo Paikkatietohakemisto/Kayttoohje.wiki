@@ -64,7 +64,7 @@ Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
 
 1. Kirjaudu Paikkatietohakemistoon
 1. Valitse sivun ylälaidasta ``Metatiedon laatijalle`` ja edelleen ``Muokkaa metatietoja``
-1. Valitse vasemman reunan valikosta `käyttäjäryhmät`` ja siitä organisaatiosi
+1. Valitse vasemman reunan valikosta ``Käyttäjäryhmät`` ja siitä organisaatiosi
 1. Saat organisaatiosi metatiedot näkyviin listauksena, joka kannattaa pitää avoinna omalla selaimen välilehdellään
 
 * Julkaistujen metatietojen osalta lukkosymboli on auki. Julkaisemattomien metatietojen osalta lukko on kiinni.
