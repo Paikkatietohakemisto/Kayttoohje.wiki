@@ -69,7 +69,7 @@ Täytä metatiedot alla olevan ohjeen mukaam. Lopuksi [tallenna ja julkaise](#ta
    * Vain käyttäjän omat metatiedot: Klikkaa ``Vain käyttäjän omat metatiedot`` vieressä oleva valintaruutu valituksi ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
    * Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia. Listalla näkyvät vain hakuehdon mukaiset metatiedot.
    * Haku hakuehdoilla: Valitse sivun vasemman laidassa olevista hakukentistä sopivat hakuehdot. Lista suodattuu automaattisesti valintojesi mukaan. 
-   * Voit hakea kerralla kaikki organisaatiosi metatiedot käyttäjäryhmästä valitsemalla, ks. [ohje)(https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Hae-metatietoja) 
+   * Voit hakea kerralla kaikki organisaatiosi metatiedot käyttäjäryhmästä valitsemalla, ks. [ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Hae-metatietoja) 
 1. Klikkaa valitsemasi dokumentin nimen oikealla puolella olevaa kynäkuvaketta ja pääset muokkaamaan metatietoja.
 
 Täytä metatiedot alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
