@@ -231,6 +231,7 @@ Jos aineistosi on INSPIRE-direktiivin toimialaan kuuluva, valitse ``INSPIRE`` -a
 Valitse rattaasta Linkki avainsanaan -vaihtoehto  (englanninkielisessä anchor ja ruotsinkelisessä ) oletuksena tulevan Tekstin sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä.
 
 Esimerkki Anchor-rakenteesta XML:ssä:
+
 <gmd:keyword>
 <gmx:Anchor xlink:href="https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj">Arvokkaat tietoaineistot</gmx:Anchor>
 </gmd:keyword>
@@ -240,6 +241,7 @@ Esimerkki Anchor-rakenteesta XML:ssä:
 Valitse avainsana (Paikkatiedot, Maan havainnointi ja ympäristö, Liikkuvuustiedot) joka kuvaa mihin HVD-pääkategoriaan aineisto kuuluu ja valitse lopuksi rattaasta Linkki avainsanaan -vaihtoehto oletuksena tulevan Tekstin sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä.
 
 Esimerkki Anchor-rakenteesta XML:ssä:
+
 <gmd:keyword>
 <gmx:Anchor xlink:href="http://data.europa.eu/bna/c_ac64a52d">Paikkatiedot</gmx:Anchor>
 </gmd:keyword>
