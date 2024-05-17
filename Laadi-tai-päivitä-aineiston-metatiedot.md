@@ -191,7 +191,7 @@ Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``H
 
 #### Asiasanaston lisäys
 
-Jos tarvitsemasi asiasanasto ei ole metatietokortilla, voit lisätä sen JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit`` (englanninkielisessä näkymässä FULL ja ruotsinkielisessä  . Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``.
+Jos tarvitsemasi asiasanasto ei ole metatietokortilla, voit lisätä sen JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``(englanninkielisessä  ja ruotsinkielisessä näkymässä FULL). Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``.
 
 * Arvokkaat tietoaineistot -metatiedon päivitystä varten lisää asiasanastot EU legislation ja High-value dataset categories
 * Jos olet päivittämässä ennen 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta alueellinen laajuus sekä hallinnolliset yksiköt ja siitä esim. kunnan nimi
@@ -228,7 +228,7 @@ Valitse ``Arvokkaat tietoaineistot``-avainsana, jos aineistosi on Avoimen datan 
 
 Jos aineistosi on INSPIRE-direktiivin toimialaan kuuluva, valitse ``INSPIRE`` -avainsana. Jos kuuluu molempien direktiivien soveltamisalaan suosittelemme valitsemaan molemmat.
 
-Valitse rattaasta Linkki avainsanaan -vaihtoehto  (englanninkielisessä anchor ja ruotsinkelisessä ) oletuksena tulevan Tekstin sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä.
+Valitse rattaasta Linkki avainsanaan -vaihtoehto (englanninkielisessä ja ruotsinkelisessä anchor) oletuksena tulevan Tekstin sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä.
 
 Esimerkki Anchor-rakenteesta XML:ssä:
 
@@ -238,7 +238,7 @@ Esimerkki Anchor-rakenteesta XML:ssä:
 
 #### High-value dataset categories
 
-Valitse avainsana (Paikkatiedot, Maan havainnointi ja ympäristö, Liikkuvuustiedot) joka kuvaa mihin HVD-pääkategoriaan aineisto kuuluu ja valitse lopuksi rattaasta Linkki avainsanaan -vaihtoehto oletuksena tulevan Tekstin sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä.
+Valitse avainsana (Paikkatiedot, Maan havainnointi ja ympäristö, Liikkuvuustiedot) joka kuvaa mihin HVD-pääkategoriaan aineisto kuuluu ja valitse lopuksi rattaasta Linkki avainsanaan -vaihtoehto (englanninkielisessä ja ruotsinkelisessä anchor) oletuksena tulevan Tekstin sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä.
 
 Esimerkki Anchor-rakenteesta XML:ssä:
 
