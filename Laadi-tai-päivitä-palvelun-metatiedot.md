@@ -179,8 +179,13 @@ Vähintään yksi liitännäisresurssi on pakollinen tieto. Jos palvelu tarjoaa 
 
 ### Avainsanat
 
-Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``Hae avainsanoja`` ja valitse pudotusvalikosta sopiva vaihtoehto. Jos asiasanastoja puuttuu, löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``. Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``. Jos sopivaa asiasanastoa ei löydy, ota yhteyttä osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
+vainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``Hae avainsanoja`` ja valitse pudotusvalikosta sopiva vaihtoehto. 
 
+#### Asiasanaston lisäys
+
+Jos tarvitsemasi asiasanasto ei ole metatietokortilla, voit lisätä sen JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``(englanninkielisessä  ja ruotsinkielisessä näkymässä FULL). . Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``.
+
+* Arvokkaat tietoaineistot -metatiedon päivitystä varten lisää asiasanastot EU legislation ja High-value dataset categories
 * Jos olet päivittämässä ennen 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta hallinnolliset yksiköt ja siitä esim. kunnan nimi 
 * Jos Gemet – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ``Ei-inspire`` aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. Poista mahdollinen vanha versio Gemet INSPIRE-themes sanastosta ja vie asiasanat uusimpaan.
 * Lisää myös Paikkatietohakemiston asiasanasto, jos se puuttuu.
@@ -233,8 +238,34 @@ Suosittelemme lisäämään myös muita soveltuvia [Paikkatietohakemiston asiasa
 
 Valitse Suomi, maakunnan nimi (esimerkiksi Etelä-Pohjanmaa) tai kunnan nimi (esimerkiksi Joensuu).
 
-#### Muut asiasanastot
-Paikkatietohakemistossa on käytettävissä myös muita asiasanastoja. Löydät ne JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``. Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``. Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
+#### EU legislation
+
+Valitse ``Arvokkaat tietoaineistot``-avainsana, jos palvelu tarjoaa Avoimen datan direktiivin mukainen Arvokas tietoaineisto bulk download:ina tai API:na. Lisäämällä Arvokkaat tietoaineistot -asiasanan EU legislation sanastosta tulee lainsäädäntöviittaus automaattisesti XML:ään [ELI-tunniste](https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj)-muodossa
+
+Jos aineistosi on INSPIRE-direktiivin toimialaan kuuluva, valitse ``INSPIRE`` -avainsana. Jos kuuluu molempien direktiivien soveltamisalaan suosittelemme valitsemaan molemmat.
+
+Valitse rattaasta Linkki avainsanaan -vaihtoehto  (englanninkielisessä ja ruotsinkelisessä anchor) oletuksena tulevan Tekstin sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä.
+
+Esimerkki Anchor-rakenteesta XML:ssä:
+
+<gmd:keyword>
+
+<gmx:Anchor xlink:href="https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj">Arvokkaat tietoaineistot</gmx:Anchor>
+</gmd:keyword>
+
+#### High-value dataset categories
+
+Valitse avainsana (Paikkatiedot, Maan havainnointi ja ympäristö, Liikkuvuustiedot) joka kuvaa mihin HVD-pääkategoriaan palvelu kuuluu ja valitse lopuksi rattaasta Linkki avainsanaan -vaihtoehto (englanninkielisessä ja ruotsinkelisessä anchor) oletuksena tulevan Tekstin sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä.
+
+Esimerkki Anchor-rakenteesta XML:ssä:
+
+<gmd:keyword>
+
+<gmx:Anchor xlink:href="http://data.europa.eu/bna/c_ac64a52d">Paikkatiedot</gmx:Anchor>
+
+</gmd:keyword>
+
+Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Samoin, jos editorissa avainsanojen kohdalla näkyy punainen virheilmoitus ``Huom! Avainsanoja ei löydy asiasanastosta.``, eikä se poistu vaihtamalla käyttöliittymän kieltä.
 
 ***
 
