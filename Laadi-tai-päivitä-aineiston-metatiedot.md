@@ -234,7 +234,7 @@ Esimerkki Anchor-rakenteesta XML:ssä:
 
 <gmd:keyword>
 
-<gmx:Anchor xlink:href="https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj">Arvokkaat tietoaineistot</gmx:Anchor>
+<gmx:Anchor xlink:href="https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj" >Arvokkaat tietoaineistot</gmx:Anchor>
 
 </gmd:keyword>
 
