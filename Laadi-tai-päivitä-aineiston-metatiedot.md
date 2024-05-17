@@ -233,7 +233,9 @@ Valitse rattaasta Linkki avainsanaan -vaihtoehto (englanninkielisessä ja ruotsi
 Esimerkki Anchor-rakenteesta XML:ssä:
 
 <gmd:keyword>
+
 <gmx:Anchor xlink:href="https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj">Arvokkaat tietoaineistot</gmx:Anchor>
+
 </gmd:keyword>
 
 #### High-value dataset categories
@@ -243,7 +245,9 @@ Valitse avainsana (Paikkatiedot, Maan havainnointi ja ympäristö, Liikkuvuustie
 Esimerkki Anchor-rakenteesta XML:ssä:
 
 <gmd:keyword>
+
 <gmx:Anchor xlink:href="http://data.europa.eu/bna/c_ac64a52d">Paikkatiedot</gmx:Anchor>
+
 </gmd:keyword>
 
 Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Samoin, jos editorissa avainsanojen kohdalla näkyy punainen virheilmoitus ``Huom! Avainsanoja ei löydy asiasanastosta.``, eikä se poistu vaihtamalla käyttöliittymän kieltä.
