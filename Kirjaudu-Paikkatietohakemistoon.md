@@ -1,3 +1,5 @@
+Tarvitset tunnukset Paikkatietohakemistoon vain, jos luot tai päivität (organisaatiosi) metatietoja.
+
 1. Avaa [Paikkatietohakemisto](http://www.paikkatietohakemisto.fi/)
 2. Klikkaa ``"Kirjaudu"`` tekstiä etusivun oikeassa yläkulmassa.
 3. Kirjoita avautuviin tekstikenttiin käyttäjätunnuksesi ja salasanasi.
