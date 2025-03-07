@@ -224,7 +224,7 @@ Suosittelemme käyttämään myös muita [Paikkatietohakemiston asiasanaston](ht
 
 #### EU legislation
 
-Valitse ``Arvokkaat tietoaineistot``-avainsana, jos aineistosi on Avoimen datan direktiivin mukainen Arvokas tietoaineisto. Lisäämällä Arvokkaat tietoaineistot -asiasanan EU legislation sanastosta tulee lainsäädäntöviittaus automaattisesti XML:ään [ELI-tunniste](https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj)-muodossa
+Valitse ``Arvokkaat tietoaineistot``-avainsana, jos aineistosi on Avoimen datan direktiivin mukainen Arvokas tietoaineisto. Lisäämällä Arvokkaat tietoaineistot -asiasanan EU legislation sanastosta tulee lainsäädäntöviittaus automaattisesti XML:ään [ELI-tunniste](http://data.europa.eu/eli/reg_impl/2023/138/oj)-muodossa
 
 Jos aineistosi on INSPIRE-direktiivin toimialaan kuuluva, valitse ``INSPIRE`` -avainsana. Jos kuuluu molempien direktiivien soveltamisalaan suosittelemme valitsemaan molemmat.
 
