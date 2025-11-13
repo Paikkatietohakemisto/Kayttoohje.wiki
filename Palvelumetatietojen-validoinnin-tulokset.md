@@ -93,7 +93,7 @@ Kohta: md sds 3.5: Spatial Data Service Type <br/>
 Ohje: Tarkista, että palvelulle on määritelty [liitännäisresurssit](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-palvelun-metatiedot#resurssin-tyyppi).
 
 Kohta: md sds 3.6: Coupled Resource <br/>
-Ohje: Tarkista, että palvelun metatietoihin on lisätty [liitännäisresurssit](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-päivitä-palvelun-metatiedot#resurssin-osoite) eli linkit palvelun kautta saatavilla olevien aineistojen metatietoihin. Tarkista, että liitännäisresurssin osoite ei ole tyhjä.
+Ohje: Tarkista, että palvelun metatietoihin on lisätty [liitännäisresurssit](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-p%C3%A4ivit%C3%A4-palvelun-metatiedot#liit%C3%A4nn%C3%A4isresurssi) eli linkit palvelun kautta saatavilla olevien aineistojen metatietoihin. Tarkista, että liitännäisresurssin osoite ei ole tyhjä.
 
 ## Distribution (Jakelutiedot)
 Kohta: md sds 3.7: Resource Locator <br/>
