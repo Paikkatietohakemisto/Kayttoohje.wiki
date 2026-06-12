@@ -22,5 +22,3 @@ Lähetämme sinulle tunnukset turvapostilla. Muistathan vaihtaa salasanan ensimm
 3. Kirjoita käyttäjätunnuksesi tai sähköpostiosoitteesi tekstikenttään ja paina ``"Lähetä salasanalinkki sähköpostiini"``.
 
 Saat salasanalinkin sähköpostiosoitteeseesi hetken kuluttua. Jos et saa ohjeita, lähetä meille sähköpostia osoitteeseen metatieto@maanmittauslaitos.fi.
-  
-Seuraavaksi: [Hae ja selaa metatietoja](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Metatietojen-haku-ja-selaus)
