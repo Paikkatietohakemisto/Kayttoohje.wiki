@@ -1,4 +1,4 @@
-Paikkatietohakemisto päivitetään ma 15.6.2026 klo 14-20 uuteen ohjelmistoversioon. Vältäthän metatietojen päivittämistä tuolloin. Ks. [tiedote](https://www.maanmittauslaitos.fi/palvelutiedotteet/paikkatietohakemistossa-versiopaivitys-1562026-klo-14-20)
+**Paikkatietohakemisto päivitetään ma 15.6.2026 klo 14-20 uuteen ohjelmistoversioon. Vältäthän metatietojen päivittämistä tuolloin. Ks. [tiedote](https://www.maanmittauslaitos.fi/palvelutiedotteet/paikkatietohakemistossa-versiopaivitys-1562026-klo-14-20)**
 
 [Paikkatietohakemisto](http://www.paikkatietohakemisto.fi/) on Maanmittauslaitoksen ylläpitämä palvelu, jossa tiedontuottajat voivat laatia ja julkaista paikkatietoaineistojensa ja -palvelujensa metatietoja. Metatiedot eli tietojen kuvaukset auttavat käyttäjiä löytämään aineistot ja palvelut sekä arvioimaan, soveltuvatko ne heidän käyttötarkoituksiinsa. Paikkatietohakemisto on tarkoitettu kaikkien paikkatietoaineistojen ja -palvelujen metatietojen laatimiseen, ei pelkästään INSPIRE-aineistojen ja -palveluiden metatiedoille.
 
