@@ -21,7 +21,7 @@
 
 ## Standardi on muuttunut 
 
-Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. Vuosina 2022 ja 2023 julkaistut mallipohjat ovat uuden standardin mukaisia. ``Aineiston metatiedot (mallipohja)``, ``Metadata för datamängder (mall)`` ja ``Aineistot metatiedot (mallipohja) -monikielinen``-nimisissä mallipohjissa ovat valmiina metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Jos olet laatinut metatietoja ennen tätä, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
+Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tullut uusia vaatimuksia. ``Aineiston metatiedot (mallipohja)``, ``Metadata för datamängder (mall)`` ja ``Aineistot metatiedot (mallipohja) -monikielinen``-nimisissä mallipohjissa ovat valmiina metatietoelementit, jotka aineistoille on INSPIRE-vaatimusten mukaan tallennettava. Jos olet laatinut metatietoja ennen vuotta 2022, tarkista tiedot tämän ohjeen perusteella vaiheittain, erityisesti:
 * aineiston nimi ja resurssin tiivistelmä
 * resurssin osoitteet
 * yksilöivä tunniste
@@ -34,7 +34,7 @@ Metatietostandardi on muuttunut ja metatiedon rakenteeseen ja sisältöön on tu
 * vastuuorganisaatio
 * metatiedon tiedot
 
-Päivitys parantaa paikkatietoaineistojen ja palveluiden löydettävyyttä ja lisää niiden käyttöä. Myös INSPIRE-seurantatulokset paranevat, sillä ne perustuvat Suomen osalta Paikkatietohakemistosta automaattisesti kerättyihin, validoinnin läpäisseisiin metatietoihin (joiden avainsanana ei ole ``Ei-Inspire``). Vanhan standardin mukaiset metatiedot eivät sitä läpäise.
+Päivitys parantaa paikkatietoaineistojen ja palveluiden löydettävyyttä ja lisää niiden käyttöä.
    
 ***
 
@@ -51,13 +51,13 @@ Ruotsinkielisiä pohjia tulisi käyttää ruotsinkielisessä käyttöliittymäss
 ![Mallipohjat_otsikko_iso](https://user-images.githubusercontent.com/50941183/221140209-10afd343-3c73-4982-a21b-dd2931e74b64.png)
 
 1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia``, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
-1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` >> ``Uusi metatieto``. Voit myös aloittaa kopioimalla aiemmin luomasi metatiedon valikosta ``Hallinnoi`` >> ``Monista``. Toisen tiedontuottajan kuvausten monistamista ei suositella, sillä se voi teettää lisätyötä.
-1. Valitse ``Valitse tyyppi`` -sarakkeesta (ensimmäinen vasemmalta) ``Tietoaineisto``.
+1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` >> ``Uusi metatieto``. Voit myös aloittaa kopioimalla aiemmin luomasi metatiedon valikosta ``Ylläpidä`` >> ``Monista``. Toisen tiedontuottajan kuvausten monistamista ei suositella, sillä se voi teettää lisätyötä.
+1. Valitse ``Luo`` -sarakkeesta (ensimmäinen vasemmalta) ``Tietoaineisto``.
 1. Valitse ``Mallipohja``-sarakkeesta (toinen vasemmalta) ``"Aineiston metatiedot (mallipohja)"``. Jos olet laatimassa metatietoja ruotsiksi tai suomen lisäksi ruotsiksi ja/englanniksi, valitse ``Metadata för datamängder (mall)`` tai ``Aineiston metatiedot (mallipohja) - monikielinen``.
-1. Valitse ``Organisaatio``-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
-1. Klikkaa ``Laadi metatiedot`` ja pääset laatimaan metatietoja.
+1. Valitse ``Ryhmässä``-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
+1. Klikkaa ``Luo`` ja pääset laatimaan metatietoja.
 
-Täytä metatiedot alla olevan ohjeen mukaam. Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatieto.
+Täytä metatiedot alla olevan ohjeen mukaan. Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatieto.
 
 ***
 
@@ -66,22 +66,22 @@ Täytä metatiedot alla olevan ohjeen mukaam. Lopuksi [tallenna ja julkaise](#ta
 1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia`` tai haluat ``muokata suomenkielinen metatiedon myös ruotsiksi ja/tai englanniksi``, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` > ``Muokkaa metatietoja``.
 1. Valitse listalta metatietodokumentti, jonka tietoja haluat päivittää. Käytä apuna hakutoimintoja:
-   * Vain käyttäjän omat metatiedot: Klikkaa ``Vain käyttäjän omat metatiedot`` vieressä oleva valintaruutu valituksi ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
+   * Vain käyttäjän omat metatiedot: Avaa hakuasetukset liukusäädinkuvakkeesta ja valitse ``Vain omat tietueeni`` ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
    * Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia. Listalla näkyvät vain hakuehdon mukaiset metatiedot.
    * Haku hakuehdoilla: Valitse sivun vasemman laidassa olevista hakukentistä sopivat hakuehdot. Lista suodattuu automaattisesti valintojesi mukaan. 
    * Voit hakea kerralla kaikki organisaatiosi metatiedot käyttäjäryhmästä valitsemalla, ks. [ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Hae-metatietoja) 
 1. Klikkaa valitsemasi dokumentin nimen oikealla puolella olevaa kynäkuvaketta ja pääset muokkaamaan metatietoja.
 
-Täytä metatiedot alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
+Täytä metatiedot alla olevan ohjeen mukaan, ja lopuksi tallenna, validoi ja julkaise metatiedot.
 
-**Huom!** Ota metatiedosta varmuuskopio lataamalla XML-tiedosto koneellesi ennenkuin teet suurempia muutoksia.
+**Huom!** Ota metatiedosta varmuuskopio lataamalla XML-tiedosto koneellesi ennen kuin teet suurempia muutoksia.
 
 ***
 ## Täytä / tarkista metatiedot
 
-Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka palveluille on INSPIRE-vaatimusten mukaisesti tallennettava. Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-158-paikkatietoaineistojen-ja-palveluiden-metatiedot) liitteessä 4. 
+Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka palveluille on INSPIRE-vaatimusten mukaisesti tallennettava. Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](https://geoforum.fi/jhs-158-paikkatietoaineistojen-ja-palveluiden-metatiedot/) liitteessä 4. 
 
-Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta.
+Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään muokkausikkunan oikean yläkulman silmäkuvakkeesta.
 
 **Huom!** Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](#tallenna-ja-julkaise-metatiedot) tekemäsi muutokset lopuksi (ja tasaisin väliajoin). Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
 
@@ -94,7 +94,7 @@ Muodostuu automaattisesti.
 
 #### Nimi
 
-Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi muotoa "Lahden opaskartta". Harkitse, voisiko aineiston nimi olla vastaava kuin [Kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo). Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja. Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämääriin.
+Kirjoita tähän paikkatietoaineiston nimi. Se voi olla esimerkiksi muotoa "Lahden opaskartta". Harkitse, voisiko aineiston nimi olla vastaava kuin [Kansallisessa aineistoluettelossa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/kansallinen-aineistoluettelo) ja/tai Paikkatietoikkunassa, jos karttataso on liitetty ko. palveluun. Kirjoita aineiston nimi sillä kielellä, jolla olet laatimassa metatietoja. Tarkista, että nimessä ei ole kirjoitusvirheitä tai ylimääräisiä tietoa, kuten viittauksia päivämääriin.
 
 Nimi on pakollinen tieto.
 
@@ -193,9 +193,9 @@ Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``H
 
 Jos tarvitsemasi asiasanasto ei ole metatietokortilla, voit lisätä sen JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``(englanninkielisessä  ja ruotsinkielisessä näkymässä FULL). Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``.
 
-* Arvokkaat tietoaineistot -metatiedon päivitystä varten lisää asiasanastot EU legislation ja High-value dataset categories
+* Arvokkaat tietoaineistot -metatiedon päivitystä varten lisää asiasanastot EU lainsäädäntö ja High-value dataset categories
 * Jos olet päivittämässä ennen 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta alueellinen laajuus sekä hallinnolliset yksiköt ja siitä esim. kunnan nimi
-* Jos Gemet – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ``Ei-Inspire`` aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. 
+* Jos GEMET – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ``Ei-Inspire`` aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. 
 * Lisää myös Paikkatietohakemiston asiasanasto, jos se puuttuu.
 
 Pakolliset ja suositellut avainsanat asiasanastoittain:
@@ -206,14 +206,6 @@ Valitse aineistoa parhaiten kuvaava INSPIRE-teema (esimerkiksi Maankäyttö). IN
 
 Suosittelemme valitsemaan ainoastaan yhden teeman, joka on vastaava kuin aineiston teema Kansallisessa aineistoluettelossa. Tämä helpottaa huomattavasti INSPIRE-seurantaa ja -raportointia, kun aineisto näkyy teemajaotelluissa listauksissa vain kerran.   
 
-#### Alueellinen laajuus 
-
-Valitse ``kansallinen`` tai ``alueellinen``. Kansallinen aineisto kattaa koko Suomen alueen. Alueellinen aineisto kattaa pienemmän alueen, kuten kunnan tai maakunnan alueen. Voit halutessasi valita myös muita avainsanoja tästä asiasanastosta.
-
-#### Hallinnolliset yksiköt
-
-Valitse ``Suomi``, ``maakunnan nimi`` (esimerkiksi Etelä-Pohjanmaa) tai ``kunnan nimi`` (esimerkiksi Joensuu).
-
 #### Paikkatietohakemiston asiasanasto
 
 Valitse ``avoindata.fi``, jos aineisto on avoimesti saatavilla. Aineisto on avointa, mikäli siihen ei liity saatavuusehtoja ja siihen sovelletaan avoimen datan lisenssiä kuten CC BY 4.0, joka mahdollistaa myös kaupallista käyttöä. Suosittelemme käyttämään avoimille aineistoille [Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssiä](https://creativecommons.org/licenses/by/4.0/deed.fi) tai vastaavia käyttöehtoja.
@@ -222,7 +214,15 @@ Valitse ``Ei-Inspire``, jos aineisto ei kuulu INSPIRE-direktiivin piiriin. Katso
 
 Suosittelemme käyttämään myös muita [Paikkatietohakemiston asiasanaston](https://www.paikkatietohakemisto.fi/asiasanasto/) avainsanoja.
 
-#### EU legislation
+#### Alueellinen laajuus 
+
+Valitse ``kansallinen`` tai ``alueellinen``. Kansallinen aineisto kattaa koko Suomen alueen. Alueellinen aineisto kattaa pienemmän alueen, kuten kunnan tai maakunnan alueen. Voit halutessasi valita myös muita avainsanoja tästä asiasanastosta.
+
+#### Hallinnolliset yksiköt
+
+Valitse ``Suomi``, ``maakunnan nimi`` (esimerkiksi Etelä-Pohjanmaa) tai ``kunnan nimi`` (esimerkiksi Joensuu).
+
+#### EU lainsäädäntö
 
 Valitse ``Arvokkaat tietoaineistot``-avainsana, jos aineistosi on Avoimen datan direktiivin mukainen Arvokas tietoaineisto. Lisäämällä Arvokkaat tietoaineistot -asiasanan EU legislation sanastosta tulee lainsäädäntöviittaus automaattisesti XML:ään [ELI-tunniste](http://data.europa.eu/eli/reg_impl/2023/138/oj)-muodossa
 
@@ -240,7 +240,7 @@ Esimerkki Anchor-rakenteesta XML:ssä:
 
 #### High-value dataset categories
 
-Valitse avainsana (Paikkatiedot, Maan havainnointi ja ympäristö, Liikkuvuustiedot) joka kuvaa mihin HVD-pääkategoriaan aineisto kuuluu ja valitse lopuksi rattaasta Linkki avainsanaan -vaihtoehto (englanninkielisessä ja ruotsinkelisessä anchor) oletuksena tulevan Tekstin sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä.
+Valitse avainsana (Paikkatiedot, Maan havainnointi ja ympäristö, Liikkuvuustiedot) joka kuvaa mihin HVD-pääkategoriaan aineisto kuuluu ja valitse lopuksi rattaasta ``Linkki avainsanaan`` -vaihtoehto (englanninkielisessä ja ruotsinkelisessä anchor) ``tekstin`` sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä.
 
 Esimerkki Anchor-rakenteesta XML:ssä:
 
@@ -260,11 +260,11 @@ Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaite
 
 Voit määritellä maantieteellisen kattavuuden usealla tavalla:
 * Kirjoita koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
-* Klikkaa ``Piirrä minimisuorakaide`` ja piirrä kartalle suorakaide rajaamaan aineiston maantieteellistä kattavuutta.
+* Klikkaa ``Piirrä kattavuus`` ja piirrä kartalle suorakaide rajaamaan aineiston maantieteellistä kattavuutta.
 
 Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen. Alueellisissa ja paikallisissa aineistoissa zoomaa ja liikuta kartta sopivaan sijaintiin. 
 
-Maantieteellinen kattavuus on pakollinen tieto. Voit valita useampia minimisuorakaiteita ``+ Maantieteellinen kattavuus (minimisuorakaide)``-painikkeella.
+Maantieteellinen kattavuus on pakollinen tieto. Voit valita useampia kattavuuksia ``+ Maantieteellinen kattavuus``-painikkeella.
 
 ***
 
@@ -283,7 +283,7 @@ Päivämäärän lisäksi voit määritellä ``ajallisen kattavuuden``. Se kerto
 
 ***
 
-### Laatutiedot
+### Laatu
 
 #### Historiatieto
 
@@ -355,7 +355,7 @@ Suosittelemme valitsemaan ``Julkista saatavuutta ei ole rajoitettu``, vaikka ain
 1. Klikkaa ``+ Saatavuuden rajoitteet`` -painiketta.
 1. Klikkaa tekstikenttää ja valitse sopiva vaihtoehto avautuvasta pudotusvalikosta.
 
-Jos kyseessä on avoin aineisto, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin tai [CC0 1.0 Yleismaailmallinen (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/deed.fi) -lisenssin [JHS 189 Avoimen tiedon käyttölupa](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-189-avoimen-tietoaineiston-kayttolupa) -suosituksen mukaisesti.
+Jos kyseessä on avoin aineisto, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin tai [CC0 1.0 Yleismaailmallinen (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/deed.fi) -lisenssin [JHS 189 Avoimen tiedon käyttölupa](https://avoindata.suomi.fi/data/dataset/jhs189) -suosituksen mukaisesti.
 
 Jos et löydä käyttörajoituksista sopivaa vaihtoehtoa, ota yhteyttä INSPIRE-sihteeristöön [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Voimme lisätä tarvitsemasi käyttöehdot vaihtoehtoihin, jos ne ovat julkisesti saatavilla verkkosivuilla. 
 
@@ -394,11 +394,11 @@ Huom! Muistathan täyttää myös vastuuorganisaation tiedot. Metatiedon yhteyst
 ### Näytekuva
 
 Jos haluat lisätä metatietodokumenttiin näytekuvan, toimi näin:
-* Klikkaa muokkausnäkymän oikeassa yläkulmassa ``Liittyvät resurssit`` → ``Lisää`` → ``Nimi`` → ``Lisää näytekuva``.
+* Klikkaa muokkausnäkymän oikeassa yläkulmassa ``Liittyvät resurssit`` → ``Lisää`` → ``Nimi`` → ``Lisää verkko-osoite tai näytekuva``.
 * Lataa kuva tietokoneelta ``+ Online-lähde`` -painikkeella. 
 * Kuvan latauduttua klikkaa tiedostopankkiin ilmestyvää tiedoston nimeä, jolloin kuvasta ilmestyy esikatselu ja nimikenttä vasempaan reunaan. 
 * Anna kuvalle nimi (näkyy tallennuksen jälkeen kuvan alla). 
-* Paina lopuksi ``Lisää verkko-osoite`` -painiketta.
+* Paina lopuksi ``Lisää online-lähde`` -painiketta.
 
 Kun olet lisännyt näytekuvan, paina ``Tallenna metatiedot``, kuva tulee näkyviin metatietodokumenttiin.
 Sivulla on myös mahdollista tehdä kuva aineistoon liittyvien katselupalvelujen perusteella. Tämän toiminta on kuitenkin epävarmaa, ja siksi emme suosittele käyttämään sitä.
@@ -413,7 +413,7 @@ Lopuksi tallenna metatiedot vielä kerran:
 
 Klikkaa sivun oikeassa yläkulmassa toista seuraavista painikkeista:
 * Tallenna ja sulje: Poistut muokkaustilasta tallennustilan jälkeen.
-* Tallenna metatiedot: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen. Jos et halua muuttaa metatiedon päivämäärää, valitse ``Vähäinen muutos`` kohdasta ``Tallenna metatiedot``.
+* Tallenna metatiedot: Voit jatkaa metatietojen muokkausta tallennuksen jälkeen. Jos et halua muuttaa metatiedon päivämäärää, valitse ``Pieni muutos`` kohdasta ``Tallenna metatiedot``.
 
 ### Validoi metatiedot
 
@@ -424,7 +424,7 @@ Tarkista metatietojen oikeellisuus Paikkatietohakemiston validointityökalulla. 
 Tallennuksen jälkeen julkaise metatiedot:
 1. Poistu muokkaustilasta klikkaamalla ``Tallenna ja sulje``.
 1. Paikkatietohakemistoon avautuu sivu, jolla on kyseiset metatiedot. Pääset samalle sivulle klikkaamalla metatietodokumentin nimeä metatietolistauksessa hakusivulla tai editorin etusivulla.
-1. Klikkaa ``Hallinnoi`` ja valitse ``Julkaise``.
+1. Klikkaa ``Ylläpidä`` ja valitse ``Julkaise``.
 1. Saat poistettua metatiedon julkisen näkyvyyden toistamalla edellä mainitut vaiheet, mutta "Julkaise" sijaan valitse valikosta ``Piilota muilta``.
 
 Kun metatieto on julkaistu näkyy se julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla tuoda [tiedonhakupalveluihin](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunan metatietohaussa](http://www.paikkatietoikkuna.fi).
