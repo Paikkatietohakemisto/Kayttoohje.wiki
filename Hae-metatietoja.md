@@ -4,6 +4,9 @@ Voit hakea paikkatietoaineistoja ja -palveluja Paikkatietohakemiston hakusivulla
 
 Paikkatietohakemiston pääasiallinen käyttötarkoitus on metatietojen laatiminen. Voit käyttää paikkatietojen hakemiseen myös [tiedonhakupalveluja](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunaa](http://www.paikkatietoikkuna.fi).
 
+## Hae kaikki metatiedot
+Jätä hakukenttä tyhjäksi ja paina ``suurennuslasi``-painiketta.
+
 ***
 
 ## Hae hakusanalla
@@ -12,11 +15,6 @@ Kirjoita etusivulla olevaan hakukenttään sana, jolla haluat hakea. Haku kohdis
 Voit katkaista hakusanan tähtimerkillä. Esimerkiksi hakusanalla ``Helsin*`` löytyvät kaikki paikkatietoaineistot ja -palvelut, joiden metatiedoissa on Helsin-alkuinen sana.
 
 Kun olet kirjoittanut hakusanan, paina ``suurennuslasi``-painiketta.
-
-***
-
-## Hae kaikki metatiedot
-Jätä hakukenttä tyhjäksi ja paina ``suurennuslasi``-painiketta.
 
 ***
 
