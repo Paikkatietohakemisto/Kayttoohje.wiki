@@ -44,11 +44,9 @@ Etusivun alalaidassa on listattuna viimeksi uusimmat aineistot ja katsotuimmat m
 
 ## Tarkenna hakua
 
-Jos ylläkuvatut hakutoiminnot eivät riitä, voit suodattaa hakutuloksia hakuehtojen avulla. Pääset siihen klikkaamalla Hae metatietoja -tekstiä etusivun ylälaidassa tai jättämällä tekstin tyhjäksi hakukentässä ja klikkaamalla suurennuslasia.
+Jos ylläkuvatut hakutoiminnot eivät riitä, voit suodattaa hakutuloksia vasemman laidan suodattimien avulla. 
 
-Hakusivulla klikkaa hakukentän vieressä olevaa kolmea pistettä, niin saat auki ``tarkemmat hakuehdot``.
-
-Näiden hakuehtojen lisäksi sivun vasemmassa laidassa on ``valintatyökalu``, joissa voit valita sopivan vaihtoehdon annetuista vaihtoehdoista.
+Valitsemalla suurennuslasi-ikonin oikealla puolella olevan hakuasetuksen saat haettua ``Vain omat metatiedot``. Samasta paikasta voit valita ``Täsmällinen osuma``, ``Hae vain otsikosta`` tai metatiedon kielen mukaan.
 
 Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
 
