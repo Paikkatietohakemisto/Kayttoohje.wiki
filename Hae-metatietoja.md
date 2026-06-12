@@ -1,6 +1,6 @@
 Metatiedot toimivat hakuehtoina etsittäessä paikkatietoaineistoja ja -palveluja.
 
-Voit hakea paikkatietoaineistoja ja -palveluja Paikkatietohakemiston hakusivulla, jonne pääset ylälaidan suurennuslasin kautta. Hakusivulla voit myös selailla metatietoja.
+Voit hakea paikkatietoaineistoja ja -palveluja Paikkatietohakemiston hakusivulla, jonne pääset ylälaidan suurennuslasin kautta. Hakusivulla voit myös selailla metatietoja ja rajata hakutulosta vasemman laidan kriteereillä.
 
 Paikkatietohakemiston pääasiallinen käyttötarkoitus on metatietojen laatiminen. Voit käyttää paikkatietojen hakemiseen myös [tiedonhakupalveluja](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunaa](http://www.paikkatietoikkuna.fi).
 
@@ -20,15 +20,17 @@ Jätä hakukenttä tyhjäksi ja paina ``suurennuslasi``-painiketta.
 
 ***
 
-## Hae teemoittain
-Etusivulla on listattu aiheluokat ja palvelutyypit. Valitse ``aiheluokka`` tai ``palvelutyyppi`` ja klikkaa kyseistä painiketta. Näin pääset selaamaan valinnan mukaisia paikkatietoaineistoja tai -palveluja. Aiheluokka tai palvelutyyppi määräytyy sen mukaan, mitä tiedontuottaja on tallentanut kyseiseen metatietoelementtiin.
+## Hae teemoittain tai aiheittain
+Etusivulla on listattu selailuryhmät. Valitse ``INSPIRE-teemat`` tai ``Aihe``. Näin pääset selaamaan valinnan mukaisia paikkatietoaineistoja tai -palveluja. Aiheluokka määräytyy sen mukaan, mitä tiedontuottaja on tallentanut kyseiseen metatietoelementtiin.
 
-Luku painikkeen oikeassa yläkulmassa kertoo, kuinka monta paikkatietoaineistoa tai -palvelua kyseiseen aiheluokkaan tai palvelutyyppiin kuuluu.
+Luku painikkeen alapuolella kertoo, kuinka monta paikkatietoaineistoa tai -palvelua kyseiseen teemaan tai aiheluokkaan kuuluuaineistot. Valitse ``INSPIRE-teemat`` tai ``Aihe``. Näin pääset selaamaan valinnan mukaisia paikkatietoaineistoja tai -palveluja. Aiheluokka määräytyy sen mukaan, mitä tiedontuottaja on tallentanut kyseiseen metatietoelementtiin.
+
+Luku painikkeen alapuolella kertoo, kuinka monta paikkatietoaineistoa tai -palvelua kyseiseen teemaan tai aiheluokkaan kuuluu.
 
 ***
 
 ## Hae aluerajauksella
-Voit **rajata hakualueen** oikeassa alakulmassa olevalta kartalta. Jos valitset ``leikkaa``, näytetään kaikki metatiedot, joiden kattavuusalue on osittain tai kokonaan rajaamasi alueen sisäpuolella. Jos valitset ``sisältää``, näytetään kaikki metatiedot, joiden kattavuusalue on kokonaan rajaamasi alueen sisäpuolella. Saat lähennettyä ja loitonnettua karttaa rullaamalla hiiren keskimmäisellä painikkeella. Saat kynäikonin jälleen näkyviin, kun päivität selainsivun.
+Voit **rajata hakualueen** oikeassa alakulmassa olevalta kartalta. Jos valitset ``leikkaa``, näytetään kaikki metatiedot, joiden kattavuusalue on osittain tai kokonaan rajaamasi alueen sisäpuolella. Jos valitset ``sisällä``, näytetään kaikki metatiedot, joiden kattavuusalue on kokonaan rajaamasi alueen sisäpuolella. Saat lähennettyä ja loitonnettua karttaa rullaamalla hiiren keskimmäisellä painikkeella. Saat kynäikonin jälleen näkyviin, kun päivität selainsivun.
 
 Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
 
@@ -36,7 +38,7 @@ Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
 
 ## Hae uusimmat ja katsotuimmat
 
-Etusivun alalaidassa on listattuna viimeksi lisätyt ja katsotuimmat metatiedot. Ne päivittyvät automaattisesti, kun metatietoja lisätään tai kun niitä katsotaan.
+Etusivun alalaidassa on listattuna viimeksi uusimmat aineistot ja katsotuimmat metatiedot. Ne päivittyvät automaattisesti, kun metatietoja lisätään tai kun niitä katsotaan.
 
 ***
 
