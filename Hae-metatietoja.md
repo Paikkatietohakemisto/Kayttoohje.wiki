@@ -46,7 +46,7 @@ Etusivun alalaidassa on listattuna viimeksi uusimmat aineistot ja katsotuimmat m
 
 Jos ylläkuvatut hakutoiminnot eivät riitä, voit suodattaa hakutuloksia vasemman laidan suodattimien avulla. 
 
-Valitsemalla suurennuslasi-ikonin oikealla puolella olevan hakuasetuksen saat haettua ``Vain omat metatiedot``. Samasta paikasta voit valita ``Täsmällinen osuma``, ``Hae vain otsikosta`` tai metatiedon kielen mukaan.
+Valitsemalla suurennuslasi-ikonin oikealla puolella olevan hakuasetuksesta voit valita ``Täsmällinen osuma``, ``Hae vain otsikosta``,  metatiedon kielen tai ajallisen kattavuuden mukaan
 
 Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
 
@@ -56,9 +56,8 @@ Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
 
 1. Kirjaudu Paikkatietohakemistoon
 1. Valitse sivun ylälaidasta ``Metatiedon laatijalle`` ja edelleen ``Muokkaa metatietoja``
-1.	Klikkaa valintaruutua ``Vain omat metatietoni``. 
+1.	Valitse suurennuslasi-ikonin oikealla puolella olevan hakuasetuksesta ``Vain omat metatietoni``. 
 2.	Paina Suurennuslasi-painiketta hakukentän vieressä.
-3.	Voit jättää hakukentän tyhjäksi tai kirjoittaa siihen hakusanan.
 
 ## Näytä organisaationi metatiedot
 
