@@ -41,10 +41,6 @@ Paikkatietohakemistossa on saatavilla taulukossa luetellut mallipohjat paikkatie
 
 Ruotsinkielisiä pohjia tulisi käyttää ruotsinkielisessä käyttöliittymässä. Monikielisiä pohjia voit käyttää suomen-, ruotsin- tai englanninkielisessä käyttöliittymässä.
  
-* [Suomenkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/fin/catalog.search#/home) 
-* [Ruotsinkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/swe/catalog.search#/home)
-* [Englanninkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/eng/catalog.search#/home)
-
 ![Mallipohjat_otsikko_iso](https://user-images.githubusercontent.com/50941183/221140209-10afd343-3c73-4982-a21b-dd2931e74b64.png)
 
 1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia``, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). 
