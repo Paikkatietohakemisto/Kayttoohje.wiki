@@ -419,8 +419,7 @@ Tallennuksen jälkeen julkaise metatiedot:
 Kun metatieto on julkaistu näkyy se julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla tuoda [tiedonhakupalveluihin](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunan metatietohakuun](http://www.paikkatietoikkuna.fi).
 
 Voit julkaista kerralla useita metatietoja. 
-1. Valitse hakunäkymässä ruksittamalla metatiedot, jotka haluat julkaista -> Hakutulosten yläpuolelle ilmestyy valikko ``Valitut``.
-1. Valitse ``Hallinnoi`` -valikosta ``Julkaise``
-1. Valitse ``Julkaise``
+1. Valitse ``Muokkaa metatietoja`` tiedot, jotka haluat julkaista -> Hakutulosten yläpuolelle ilmestyy valikko ``Valitut``.
+1. Valitse ``valitut`` -valikosta ``Julkaise``
 
 ***
