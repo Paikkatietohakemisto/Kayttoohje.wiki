@@ -102,7 +102,7 @@ Kirjoita tähän ytimekäs ja kuvaileva tiivistelmä palvelun sisällöstä. Jos
 
 Esimerkkipohja tiivistelmälle (korvaa []-sulkeissa olevat tiedot):
 
-"[PALVELUN NIMI] on WMS TAI WMTS-rajapintapalvelu, jonka kautta on saatavilla seuraavat karttatasot (suluissa tekninen nimi): [KARTTATASO 1 (TEKNINEN NIMI), ....]. Palvelu perustuu [MITÄ TIETOJA] sisältävään [AINEISTON NIMI] -aineistoon, [... LISÄÄ AINEISTOJA ...]. Aineistoja hallinnoi [VIRANOMAISEN NIMI]. 
+"[PALVELUN NIMI] on [WMS TAI WMTS]-rajapintapalvelu, jonka kautta on saatavilla seuraavat karttatasot (suluissa tekninen nimi): [KARTTATASO 1 (TEKNINEN NIMI), ....]. Palvelu perustuu [MITÄ TIETOJA] sisältävään [AINEISTON NIMI] -aineistoon, [... LISÄÄ AINEISTOJA ...]. Aineistoja hallinnoi [VIRANOMAISEN NIMI]. 
 Palvelun käyttö [ON / EI OLE] maksutonta [JA VAATII / EIKÄ VAADI] autentikointia eli tunnistautumista käyttäjätunnuksen ja salasanan avulla."
 
 Tiivistelmä on pakollinen tieto.
@@ -118,8 +118,8 @@ Resurssin tyyppi on pakollinen tieto.
 Resurssin osoite on linkki palveluun. Kirjoita linkki tekstikenttään. Linkki on yleensä rajapintapalvelun (esim. WMS) osoite Get Capabilities muodossa. Lisää tarvittaessa ``?request=GetCapabilities&service=WMS`` tai ``?request=GetCapabilities&service=WFS`` osoitteen perään. 
 
 Valitse Suositellut arvot -listalta palvelua kuvaava arvo:
-* Katselupalvelu: ``WMS-palvelu`` tai ``WMTS-palvelu``
-* Latauspalvelu: ``WFS-palvelu`` tai ``INSPIRE-ATOM`` (Huom! Älä valitse "Atom-syöte"-arvoa.)
+* Katselupalvelu: ``OGC-WMS-palvelu`` tai ``OGC-WMTS-palvelu``
+* Latauspalvelu: ``OGC-WFS-palvelu`` tai ``INSPIRE-ATOM`` (Huom! Älä valitse "Atom-syöte"-arvoa.)
 * Paikkatietopalvelu: ``Jätä arvo tyhjäksi``
 
 Voit lisätä myös muita linkkejä ``+ Resurssin osoite``-painikkeella. Jos palvelusta on esimerkiksi saatavilla lisätietoa organisaation verkkosivuilla, voit lisätä linkin tälle sivulle. Valitse sille suositelluksi arvoksi URL-osoite ja kirjoita osoite http tai https-muodossa.
@@ -138,7 +138,7 @@ Koordinaattijärjestelmä on *pakollinen tieto paikkatietopalveluille*. Muille p
 
 ***
 
-### Luokittelu
+### Aineistojen ja palvelujen luokittelu
 
 #### Paikkatietopalvelun tyyppi
 
@@ -160,10 +160,10 @@ Liitännäisresurssi on linkki kuvailtavan palvelun kautta saatavilla olevan ain
 
 Helpoimmin liitännäisresurssin lisääminen onnistuu käyttöliittymän oikeasta laidasta: 
 
-1. Valitse Liittyvät resurssit -otsikon alta Lisää-valikosta ``Aineisto``.
+1. Valitse Liittyvät resurssit -otsikon alta Lisää-valikosta ``Linkki aineistoon``.
 1. Valitse avautuvasta ikkunasta haluamasi aineisto klikkaamalla aineiston nimeä. Voit hakea aineistoja yläreunan hakutoiminnolla tai selata lista taulukon alareunan nuolinäppäimillä.
 1. Klikkaa ikkunan alareunasta valituksi kohta ``Lisää linkki aineistoon``, jos haluat että aineiston metatietokuvaukseen lisätään linkki tämän palvelun metatietoihin. Tämä ei ole pakollista, mutta tieto on käyttäjälle helpommin saavutettavissa.
-1. Klikkaa ``Aineisto``. Nyt linkki aineiston metatietoihin näkyy käyttöliittymässä kohdassa ``Liitännäisresurssi (operatesOn)`` >> ``Palveluun liittyvät tietoaineistot``. 
+1. Klikkaa ``Linkki aineistoon``. Nyt linkki aineiston metatietoihin näkyy käyttöliittymässä kohdassa ``Liitännäisresurssi (operatesOn)`` >> ``Palveluun liittyvät tietoaineistot``. 
 
 Vähintään yksi liitännäisresurssi on pakollinen tieto. Jos palvelu tarjoaa myös muiden tuottamia aineistoja, suosittelemme linkittämään niidenkin metatietoihin, mikäli ne ovat saatavilla. 
 
@@ -171,11 +171,11 @@ Vähintään yksi liitännäisresurssi on pakollinen tieto. Jos palvelu tarjoaa 
 
 ### Avainsanat
 
-vainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``Hae avainsanoja`` ja valitse pudotusvalikosta sopiva vaihtoehto. 
+Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``Hae avainsanoja`` ja valitse pudotusvalikosta sopiva vaihtoehto. 
 
 #### Asiasanaston lisäys
 
-Jos tarvitsemasi asiasanasto ei ole metatietokortilla, voit lisätä sen JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``(englanninkielisessä  ja ruotsinkielisessä näkymässä FULL). . Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``.
+Jos tarvitsemasi asiasanasto ei ole metatietokortilla, voit lisätä sen JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``(englanninkielisessä  ja ruotsinkielisessä näkymässä FULL). Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``.
 
 * Arvokkaat tietoaineistot -metatiedon päivitystä varten lisää asiasanastot EU legislation ja High-value dataset categories
 * Jos olet päivittämässä ennen 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta hallinnolliset yksiköt ja siitä esim. kunnan nimi 
@@ -236,7 +236,7 @@ Valitse ``Arvokkaat tietoaineistot``-avainsana, jos palvelu tarjoaa Avoimen data
 
 Jos aineistosi on INSPIRE-direktiivin toimialaan kuuluva, valitse ``INSPIRE`` -avainsana. Jos kuuluu molempien direktiivien soveltamisalaan suosittelemme valitsemaan molemmat.
 
-Valitse rattaasta Linkki avainsanaan -vaihtoehto  (englanninkielisessä ja ruotsinkelisessä anchor) oletuksena tulevan Tekstin sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä.
+Valitse rattaasta ``Linkki avainsanaan`` -vaihtoehto  (englanninkielisessä ja ruotsinkelisessä anchor) ``tekstin`` sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä.
 
 Esimerkki Anchor-rakenteesta XML:ssä:
 
@@ -265,9 +265,10 @@ Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.f
 ### Maantieteellinen kattavuus
 
 Maantieteellinen kattavuus määritellään sijaintia rajaavana minimisuorakaiteena. Suorakaide muodostetaan kattavuusalueen eteläisimmän, läntisimmän, pohjoisimman ja itäisimmän koordinaatin perusteella.
-Klikkaa + Maantieteellinen kattavuus (bounding box). Voit määritellä maantieteellisen kattavuuden joko
+Klikkaa + Maantieteellinen kattavuus (bounding box). Voit määritellä maantieteellisen kattavuuden:
 * Klikkaamalla ``Piirrä kattavuus`` ja piirtämällä kartalle minimisuorakaiteen maantieteellistä kattavuutta vastaavaan kohtaan.
 * Kirjoittamalla koordinaatit WGS84-koordinaattijärjestelmässä vähintään kahden desimaalin tarkkuudella.
+* Kirjoittamalla ja hakemalla alueen, kuten kunnan tai maakunnan nimen kohtaan Geonames.
 
 Jos käytät INSPIRE-metatietopohjaa, kattavuus on oletusarvoisesti koko Suomi. Jos kyseessä on kansallinen aineisto, sinun ei tarvitse tehdä muutoksia kattavuuteen.
 
@@ -352,7 +353,7 @@ Suosittelemme valitsemaan ``Julkista saatavuutta ei ole rajoitettu``, vaikka pal
 1. Klikkaa ``+ Saatavuuden rajoitteet`` -painiketta.
 1. Klikkaa tekstikenttää ja valitse sopiva vaihtoehto pudotusvalikosta.
 
-Jos palvelu ja vähintään yksi palvelussa tarjolla olevista aineistoista on avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin tai [CC0 1.0 Yleismaailmallinen (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/deed.fi) -lisenssin [JHS 189 Avoimen tiedon käyttölupa](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-189-avoimen-tietoaineiston-kayttolupa) -suosituksen mukaisesti.
+Jos palvelu ja vähintään yksi palvelussa tarjolla olevista aineistoista on avoimesti saatavilla ja käytettävissä avoimen datan lisensseillä, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin tai [CC0 1.0 Yleismaailmallinen (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/deed.fi) -lisenssin [JHS 189 Avoimen tiedon käyttölupa](https://avoindata.suomi.fi/data/dataset/jhs189) -suosituksen mukaisesti.
 
 Jos mikään annetuista käyttövaihtoehdoista ei sovellu palvelulle, lähetä pyyntö käyttörajoitteen lisäämisestä sähköpostitse osoitteeseen [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Kerro sähköpostissa, minkä tekstin haluat lisättäväksi vaihtoehtoihin ja mistä www-osoitteesta käyttöehdot löytyvät julkisesti saatavilla, niin lisäämme ne valikkoon.
 
@@ -415,10 +416,11 @@ Tallennuksen jälkeen julkaise metatiedot:
 1. Klikkaa ``Hallinnoi`` ja valitse ``Julkaise``.
 1. Saat poistettua metatiedon julkisen näkyvyyden toistamalla edellä mainitut vaiheet, mutta "Julkaise" sijaan valitse valikosta ``Piilota muilta``.
 
-Kun metatieto on julkaistu näkyy se julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla tuoda [tiedonhakupalveluihin](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunan metatietohaussa](http://www.paikkatietoikkuna.fi).
+Kun metatieto on julkaistu näkyy se julkisena kaikille ja se voidaan hakurajapintapalvelun (CSW) avulla tuoda [tiedonhakupalveluihin](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunan metatietohakuun](http://www.paikkatietoikkuna.fi).
 
 Voit julkaista kerralla useita metatietoja. 
 1. Valitse hakunäkymässä ruksittamalla metatiedot, jotka haluat julkaista -> Hakutulosten yläpuolelle ilmestyy valikko ``Valitut``.
 1. Valitse ``Hallinnoi`` -valikosta ``Julkaise``
+1. Valitse ``Julkaise``
 
 ***
