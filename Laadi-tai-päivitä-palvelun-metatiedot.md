@@ -54,36 +54,32 @@ Ruotsinkielisiä pohjia tulisi käyttää ruotsinkielisessä käyttöliittymäss
 1. Valitse ``Ryhmässä``-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
 1. Klikkaa ``Luo`` ja pääset laatimaan metatietoja.
 
-Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatieto.
+Klikkaa Uusi metatietodokumentti ja täytä metatiedot. Lopuksi tallenna, validoi ja julkaise metatieto.
 
 ***
 
 ## Muokkaa olemassa olevaa metatietodokumenttia
 
-1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia`` tai haluat ``muokata suomenkielinen metatiedon myös ruotsiksi ja/tai englanniksi``, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
+1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia`` tai haluat ``muokata suomenkielisen metatiedon myös ruotsiksi ja/tai englanniksi``, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). **Huom!** Ota metatiedosta varmuuskopio lataamalla XML-tiedosto koneellesi ennen kuin teet suurempia muutoksia.
 1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` >> ``Muokkaa metatietoja``.
 1. Valitse listalta metatietodokumentti, jonka tietoja haluat päivittää. Käytä apuna hakutoimintoja:
-   * Vain käyttäjän omat metatiedot: Klikkaa ``Vain käyttäjän omat metatiedot`` vieressä oleva valintaruutu valituksi ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
+   * Vain käyttäjän omat metatiedot: Klikkaa suurennuslasia ja valitse ``hakuasetukset``. Valitse ``Vain käyttäjän omat metatiedot`` ja paina suurennuslasia. Listalla näkyvät vain itse laatimasi metatiedot.
    * Vapaa tekstihaku: Kirjoita hakukenttään hakusana ja paina suurennuslasia. Listalla näkyvät vain hakuehdon mukaiset metatiedot.
    * Haku hakuehdoilla: Valitse sivun vasemman laidassa olevista hakukentistä sopivat hakuehdot. Lista suodattuu automaattisesti valintojesi mukaan. 
    * Voit hakea kerralla kaikki organisaatiosi metatiedot käyttäjäryhmästä valitsemalla, ks. [ohje](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Hae-metatietoja)
 1. Klikkaa valitsemasi dokumentin nimen oikealla puolella olevaa kynäkuvaketta ja pääset muokkaamaan metatietoja.
 
-[Täytä metatiedot](#täytä-metatiedot) alla olevan ohjeen mukaan, ja lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatiedot.
-
-**Huom!** Ota metatiedosta varmuuskopio lataamalla XML-tiedosto koneellesi ennenkuin teet suurempia muutoksia.
+Täytä metatiedot alla olevan ohjeen mukaan, ja lopuksi tallenna, validoi ja julkaise metatiedot.
 
 ***
 
 ## Täytä / päivitä metatiedot
 
-Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka palveluille on INSPIRE-vaatimusten mukaisesti tallennettava. Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-158-paikkatietoaineistojen-ja-palveluiden-metatiedot) liitteessä 4.
+Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka palveluille on INSPIRE-vaatimusten mukaisesti tallennettava. Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](https://geoforum.fi/jhs-158-paikkatietoaineistojen-ja-palveluiden-metatiedot/) liitteessä 4.
 
 Jos haluat käyttää muita metatietoelementtejä, voit vaihtaa JHS 158 -näkymään oikean yläkulman silmäkuvakkeesta. Saman kuvakkeen kautta voit halutessasi tutkia metatietoja myös XML-muodossa.
 
-Huom! Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Laadi-tai-p%C3%A4ivit%C3%A4-aineiston-metatiedot#tallenna-ja-julkaise-metatiedot) tekemäsi muutokset lopuksi (ja tasaisin väliajoin). Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
-
-**Huom!** Metatiedot eivät tallennu automaattisesti, joten muista [tallentaa](#tallenna-ja-julkaise-metatiedot) tekemäsi muutokset lopuksi (ja tasaisin väliajoin). Palvelu myös kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
+**Huom!** Metatiedot eivät tallennu automaattisesti, joten muista tallentaa tekemäsi muutokset tasaisin väliajoin ja lopuksi. Palvelu kirjaa sinut ulos, jos et käytä sitä hetkeen, joten muistathan tallentaa työsi, jos siirryt tekemään jotain muuta.
 
 ***
 
