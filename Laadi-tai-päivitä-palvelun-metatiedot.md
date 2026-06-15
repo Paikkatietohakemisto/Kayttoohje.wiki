@@ -49,14 +49,14 @@ Ruotsinkielisiä pohjia tulisi käyttää ruotsinkielisessä käyttöliittymäss
 
 1. Kirjaudu sisään. Jos sinulla ei ole ``tunnuksia``, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). 
 1. Valitse ylälaidan navigaatiossa: ``Metatiedon laatijalle`` >> ``Uusi metatieto``.
-1. Valitse ``Valitse tyyppi`` -sarakkeesta (ensimmäinen vasemmalta) ``Palvelu``.
+1. Valitse ``Luo``-sarakkeesta (ensimmäinen vasemmalta) ``Palvelu``.
 1. Valitse ``Mallipohja``-sarakkeesta (toinen vasemmalta) palvelun tyypin mukaisesti:
    * ``Katselupalvelun metatiedot (mallipohja)``: Katselupalvelu on esimerkiksi WMS- tai WMTS-palvelu.
    * ``Latauspalvelun metatiedot (mallipohja)``: Latauspalvelu on esimerkiksi WFS-palvelu, Atom-syöte tai OGC API Features -palvelu.
    * ``Paikkatietopalvelun metatiedot (mallipohja)``: Paikkatietopalvelu on julkinen ja yleishyödyllinen palvelu, joka sisältää INSPIRE-aineistoja. Paikkatietopalvelu ei ole INSPIRE-direktiivin mukainen katselu-, lataus-, haku- tai muunnospalvelu, vaan se voi olla esimerkiksi karttapalvelu tai REST API -palvelu. 
    * Jos olet laatimassa metatietoja ruotsiksi tai suomen lisäksi ruotsiksi ja/tai englanniksi, valitse mallipohjista ruotsinkielinen tai monikielinen vaihtoehto.
-1. Valitse ``Organisaatio``-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
-1. Klikkaa ``Laadi metatiedot`` ja pääset laatimaan metatietoja.
+1. Valitse ``Ryhmässä``-sarakkeesta (kolmas vasemmalta) oma organisaatiosi.
+1. Klikkaa ``Luo`` ja pääset laatimaan metatietoja.
 
 Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). Lopuksi [tallenna ja julkaise](#tallenna-ja-julkaise-metatiedot) metatieto.
 
@@ -79,7 +79,7 @@ Klikkaa Uusi metatietodokumentti ja [täytä metatiedot](#täytä-metatiedot). L
 
 ***
 
-## Täytä / tarkista metatiedot
+## Täytä / päivitä metatiedot
 
 Metatietodokumentti koostuu useista eri metatietoelementeistä. Alla on kuvattu metatietoelementit, jotka palveluille on INSPIRE-vaatimusten mukaisesti tallennettava. Tarkemmin INSPIRE-direktiivin metatietoelementit on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](https://www.suomidigi.fi/ohjeet-ja-tuki/jhs-suositukset/jhs-158-paikkatietoaineistojen-ja-palveluiden-metatiedot) liitteessä 4.
 
