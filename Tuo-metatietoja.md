@@ -10,7 +10,7 @@ CSW-rajapintapalvelu ([OGC Catalogue Service for Web](https://www.ogc.org/standa
 
 Kysely hakupalveluun tehdään automaattisesti säännöllisin väliajoin ja organisaation palvelimelle tehdyt päivitykset näkyvät myös Paikkatietohakemistossa. Näin metatietoja tarvitsee ylläpitää vain yhdessä paikassa.
 
-Kyselyjä hakupalveluun voidaan hyödyntää myös toiseen suuntaan. Paikkatietohakemistoon tallennettuja metatietoja voidaan esittää CSW-rajapintapalvelun kautta myös [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunassa](http://www.paikkatietoikkuna.fi) ja [INSPIRE Geoportal -palvelussa](https://inspire-geoportal.ec.europa.eu/), tai vaikka organisaation omassa palvelussa.
+Kyselyjä hakupalveluun voidaan hyödyntää myös toiseen suuntaan. Paikkatietohakemistoon tallennettuja metatietoja voidaan esittää CSW-rajapintapalvelun kautta myös [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunassa](http://www.paikkatietoikkuna.fi) ja [eurooppalaisessa dataportaalissa](https://data.europa.eu/en) tai vaikka organisaation omassa palvelussa.
 
 Jos haluat ylläpitää metatietoja organisaatiosi omalla palvelimella, ota yhteyttä metatieto@maanmittauslaitos.fi, niin laitetaan yhdessä asetukset kuntoon. 
 
