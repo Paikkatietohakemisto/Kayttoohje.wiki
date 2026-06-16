@@ -69,3 +69,7 @@ Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
    * Julkaistujen metatietojen osalta lukkosymboli on auki. Julkaisemattomien metatietojen osalta lukko on kiinni.
    * Voit aloittaa yksittäisen metatiedon muokkauksen suoraan listalta valitsemalla kynäsymbolin. Päivitetty metatieto siirtyy listalla ensimmäiseksi, joten on kätevää aloittaa muokkaus listan lopusta, jos järjestyksen listausperuste on Päivitys. Järjestyksen voi myös vaihtaa nimen mukaan.
    * Pystyt monistamaan metatiedon myös tältä listalta (viimeinen symboli)
+
+## Hae CSW-rajapinnalta
+
+Paikkatietohakemiston [CSW-rajapintapalvelu](https://www.paikkatietohakemisto.fi/geonetwork/srv/fin/csw?service=CSW&version=2.0.2&request=GetCapabilities) on kaikille käyttäjille avoin ja maksuton.
