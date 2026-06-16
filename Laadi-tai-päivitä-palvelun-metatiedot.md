@@ -119,7 +119,7 @@ Resurssin osoite on linkki palveluun. Kirjoita linkki tekstikenttään. Linkki o
 
 Valitse Suositellut arvot -listalta palvelua kuvaava arvo:
 * Katselupalvelu: ``OGC-WMS-palvelu`` tai ``OGC-WMTS-palvelu``
-* Latauspalvelu: ``OGC-WFS-palvelu`` tai ``INSPIRE-ATOM`` (Huom! Älä valitse "Atom-syöte"-arvoa.)
+* Latauspalvelu: ``OGC-WFS-palvelu`` tai ``File for download``
 * Paikkatietopalvelu: ``Jätä arvo tyhjäksi``
 
 Voit lisätä myös muita linkkejä ``+ Resurssin osoite``-painikkeella. Jos palvelusta on esimerkiksi saatavilla lisätietoa organisaation verkkosivuilla, voit lisätä linkin tälle sivulle. Valitse sille suositelluksi arvoksi URL-osoite ja kirjoita osoite http tai https-muodossa.
