@@ -401,8 +401,8 @@ Jos haluat lisätä metatietodokumenttiin näytekuvan, toimi näin:
 * Voit vaihtaa kuvan nimen (näkyy tallennuksen jälkeen kuvan alla). 
 * Paina lopuksi ``Lisää verkko-osoite tai näytekuva`` -painiketta.
 
-Kun olet lisännyt näytekuvan, paina ``Tallenna metatiedot``, kuva tulee näkyviin metatietodokumenttiin.
-Sivulla on myös mahdollista tehdä kuva aineistoon liittyvien katselupalvelujen perusteella. Tämän toiminta on kuitenkin epävarmaa, ja siksi emme suosittele käyttämään sitä.
+Kun olet lisännyt näytekuvan, paina ``Tallenna metatiedot``. Kuva tulee näkyviin metatietodokumenttiin.
+
 
 ***
 
