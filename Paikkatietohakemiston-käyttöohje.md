@@ -9,6 +9,8 @@ Paikkatietohakemistossa julkaistut INSPIRE-metatiedot haetaan automaattisesti [C
 
 Metatietojen hakuun ja selailuun suosittelemme käyttämään [tiedonhakupalveluja](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunaa](https://kartta.paikkatietoikkuna.fi/?lang=fi).
 
+Paikkatietohakemiston käyttöliittymästä on suomen-, ruotsin- ja englanninkieliset versiot. Kielikoodi Paikkatietohakemiston linkeissä on kolmimerkkinen (fin/eng/swe). Ennen kesäkuun 2026 versionvaihtoa toimi myös kaksimerkkinen kielikoodi.  
+
 ***
    
 ### Ohjeita metatietojen laatimiseen
