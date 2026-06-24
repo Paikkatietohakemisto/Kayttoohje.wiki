@@ -12,7 +12,9 @@ Kysely hakupalveluun tehdään automaattisesti säännöllisin väliajoin ja org
 
 Kyselyjä hakupalveluun voidaan hyödyntää myös toiseen suuntaan. Paikkatietohakemistoon tallennettuja metatietoja voidaan esittää CSW-rajapintapalvelun kautta myös [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut), kuten [Paikkatietoikkunassa](http://www.paikkatietoikkuna.fi) ja [eurooppalaisessa dataportaalissa](https://data.europa.eu/en) tai vaikka organisaation omassa palvelussa.
 
-Jos haluat ylläpitää metatietoja organisaatiosi omalla palvelimella, ota yhteyttä metatieto@maanmittauslaitos.fi, niin laitetaan yhdessä asetukset kuntoon. 
+``Huom!``Kielikoodi Paikkatietohakemiston linkeissä on kolmimerkkinen (fin/eng/swe). Ennen kesäkuun 2026 versionvaihtoa toimi myös kaksimerkkinen kielikoodi.
+
+Jos haluat ylläpitää metatietoja organisaatiosi omalla palvelimella, ota yhteyttä metatieto@maanmittauslaitos.fi.
 
 ***
 
