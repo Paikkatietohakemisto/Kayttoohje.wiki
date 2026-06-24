@@ -42,7 +42,7 @@ Päivitys parantaa paikkatietoaineistojen ja palveluiden löydettävyyttä ja li
 
 Paikkatietohakemistossa on saatavilla taulukossa luetellut mallipohjat paikkatietoaineistojen ja -palveluiden kuvaamiseen. Käyttöliittymän kielen voi vaihtaa ruotsiksi tai englanniksi, mutta käyttöohjeet ovat vain suomeksi. Monikieliset pohjat näkyvät Paikkatietohakemiston käyttöliittymän kieliversioissa eri nimillä. Monikielisissä pohjissa riittää, että asiasanat sekä saatavuuden ja käytön rajoitteet lisätään yhdellä kielellä. Ne tallentuvat samalla kertaa myös kahdelle muulle kielelle. 
 
-Ruotsinkielisiä pohjia tulisi käyttää ruotsinkielisessä käyttöliittymässä. Monikielisiä pohjia voit käyttää suomen-, ruotsin- tai englanninkielisessä käyttöliittymässä.
+Ruotsinkielisiä pohjia tulisi käyttää ruotsinkielisessä käyttöliittymässä. Monikielisiä pohjia voit käyttää suomen-, ruotsin- tai englanninkielisessä käyttöliittymässä. Kielikoodi Paikkatietohakemiston linkeissä on kolmimerkkinen (fin/eng/swe). Ennen kesäkuun 2026 versionvaihtoa toimi myös kaksimerkkinen kielikoodi.  
  
 * [Suomenkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/fin/catalog.search#/home) 
 * [Ruotsinkielinen käyttöliittymä](https://www.paikkatietohakemisto.fi/geonetwork/srv/swe/catalog.search#/home)
