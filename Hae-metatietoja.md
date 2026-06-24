@@ -73,3 +73,5 @@ Sivulla näytettävät metatiedot päivittyvät valintojen mukaan.
 ## Hae CSW-rajapinnalta
 
 Paikkatietohakemiston [CSW-rajapintapalvelu](https://www.paikkatietohakemisto.fi/geonetwork/srv/fin/csw?service=CSW&version=2.0.2&request=GetCapabilities) on kaikille käyttäjille avoin ja maksuton. [Lisätietoja](https://www.ogc.org/standards/cat/), [OGC Catalog Service 3.0 General Model](https://docs.ogc.org/is/12-168r6/12-168r6.html) ja [HTTP Protocol Binding](https://docs.ogc.org/is/12-176r7/12-176r7.html).
+
+``Huom!`` Kielikoodi Paikkatietohakemistoon on kolmimerkkinen (fin/eng/swe). Ennen kesäkuun 2026 versionvaihtoa toimi myös kaksimerkkinen kielikoodi.
