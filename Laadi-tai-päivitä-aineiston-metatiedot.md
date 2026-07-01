@@ -352,7 +352,7 @@ Suosittelemme valitsemaan ``Julkista saatavuutta ei ole rajoitettu``, vaikka ain
 
 **Käyttörajoitteet** kertovat, onko aineiston käyttöä rajoitettu esimerkiksi lisenssiehdoilla tai muilla sopimuksilla.
 
-1. Klikkaa ``+ Saatavuuden rajoitteet`` -painiketta.
+1. Klikkaa ``+ Käyttörajoitteet`` -painiketta.
 1. Klikkaa tekstikenttää ja valitse sopiva vaihtoehto avautuvasta pudotusvalikosta.
 
 Jos kyseessä on avoin aineisto, suosittelemme valitsemaan käyttörajoitukseksi [Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssin tai [CC0 1.0 Yleismaailmallinen (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/deed.fi) -lisenssin [JHS 189 Avoimen tiedon käyttölupa](https://avoindata.suomi.fi/data/dataset/jhs189) -suosituksen mukaisesti.
