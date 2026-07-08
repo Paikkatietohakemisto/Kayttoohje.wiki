@@ -22,7 +22,8 @@ Paikkatietohakemiston käyttöliittymästä on suomen-, ruotsin- ja englanninkie
 
 > Tarkista metatietojen oikeellisuus
 > Tarkista lopuksi metatietojen oikeellisuus validoimalla ne Paikkatietohakemiston validointityökalulla ja tee tarvittavat korjaukset. Kun validoinnissa ei ilmene virheitä, metatiedot ovat INSPIRE-vaatimusten mukaiset.
-1. Julkaise metatiedot
+
+>Julkaise metatiedot
 > Kun olet julkaissut metatiedot, ne voidaan esittää kaikille avoimen ja maksuttoman hakupalvelun kautta esimerkiksi [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut). Muista päivittää metatiedot tarvittaessa.
 
    
