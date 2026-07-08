@@ -3,7 +3,7 @@ Alla olevassa taulukossa on lueteltu kaikille aineistoille ja palveluille vaadit
 Tarkemmin metatiedot on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"](https://geoforum.fi/jhs-158-paikkatietoaineistojen-ja-palveluiden-metatiedot/) liitteessä 4 "INSPIRE-metatietoprofiili", joka perustuu Euroopan komission [tekniseen ohjeeseen](https://inspire.ec.europa.eu/id/document/tg/metadata-iso19139) INSPIRE-metatiedoista.
 
 ***
-| Nimi                                    | Määritelmä                                                                                            |
+| Metatieto-osio                          | Kuvaus                                                                                            |
 |-----------------------------------------|---------------------------------------------------------------------------------------------------|
 | Nimi (A, P)                             | Luonnehtiva ja usein yksilöivä nimi, jolla resurssi tunnetaan.                                    |
 | Tiivistelmä (A, P)                      | Tiivistelmä resurssin sisällöstä.                                                                 |  
