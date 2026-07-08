@@ -18,7 +18,7 @@ Paikkatietohakemiston käyttöliittymästä on suomen-, ruotsin- ja englanninkie
 >Jos olet laatimassa palvelun metatietoja, varmistathan, että siihen liittyvien paikkatietoaineistojen metatiedot on laadittu ensin. Liittyviä aineistoja ovat esimerkiksi ne, joiden tiedot ovat saatavilla palvelun kautta.
 
 > ### Laadi metatiedot
-> Täytä tarvittavat tiedot Paikkatietohakemistossa. Tarkista [käyttöohjeesta](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Paikkatietohakemiston-k%C3%A4ytt%C3%B6ohje), miten pääset luomaan uuden metatietodokumentin tai muokkaamaan aiemmin luotuja metatietoja. Muista tallentaa välillä. INSPIRE-direktiivin vaatimusten mukaiset metatiedot kuvataan parinkymmenen metatietoelementin avulla.
+> Täytä tarvittavat tiedot Paikkatietohakemistossa. Tarkista käyttöohjeesta, miten pääset luomaan uuden metatietodokumentin tai muokkaamaan aiemmin luotuja metatietoja. Muista tallentaa välillä. INSPIRE-direktiivin vaatimusten mukaiset metatiedot kuvataan parinkymmenen metatietoelementin avulla.
 
 > ### Tarkista metatietojen oikeellisuus
 > Tarkista lopuksi metatietojen oikeellisuus validoimalla ne Paikkatietohakemiston validointityökalulla ja tee tarvittavat korjaukset. Kun validoinnissa ei ilmene virheitä, metatiedot ovat INSPIRE-vaatimusten mukaiset.
