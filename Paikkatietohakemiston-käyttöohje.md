@@ -42,3 +42,9 @@ Paikkatietohakemiston käyttöliittymästä on suomen-, ruotsin- ja englanninkie
 * Paikkatietohakemiston teknisestä ylläpidosta vastaa Maanmittauslaitos. Yhteystiedot: 
 metatieto@maanmittauslaitos.fi 
 * Paikkatietohakemisto perustuu avoimen lähdekoodin [GeoNetwork-ohjelmistoon](https://geonetwork-opensource.org/docs.html).
+
+***
+
+### Tekniikkaa
+
+Paikkatietohakemisto perustuu Geonetwork-nimiseen avoimen lähdekoodin ohjelmistoon, ja se tarjoaa metatiedot Open Geospatial Consortiumin (OGC) [Catalog Service for the Web (CSW)](https://www.ogc.org/standards/cat) -standardin mukaisesta rajapinnasta.
