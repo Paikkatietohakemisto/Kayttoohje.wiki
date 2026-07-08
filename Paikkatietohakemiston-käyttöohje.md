@@ -26,6 +26,7 @@ Paikkatietohakemiston käyttöliittymästä on suomen-, ruotsin- ja englanninkie
 >Julkaise metatiedot
 > Kun olet julkaissut metatiedot, ne voidaan esittää kaikille avoimen ja maksuttoman hakupalvelun kautta esimerkiksi [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut). Muista päivittää metatiedot tarvittaessa.
 
+***
    
 ### Ohjeita metatietojen laatimiseen
 
