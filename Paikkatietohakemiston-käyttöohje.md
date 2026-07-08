@@ -10,20 +10,20 @@ Metatietojen hakuun ja selailuun suosittelemme käyttämään [tiedonhakupalvelu
 Paikkatietohakemiston käyttöliittymästä on suomen-, ruotsin- ja englanninkieliset versiot. Kielikoodi Paikkatietohakemiston linkeissä on kolmimerkkinen (fin/eng/swe). Ennen kesäkuun 2026 versionvaihtoa toimi myös kaksimerkkinen kielikoodi.  
 
 ***
-> Kirjaudu Paikkatietohakemistoon
+> # Kirjaudu Paikkatietohakemistoon
 > Tarvitset Paikkatietohakemistoon käyttäjätunnuksen ja salasanan. Pyydä ne sähköpostitse osoitteesta [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Kerro sähköpostissa nimesi, sähköpostiosoitteesi ja organisaatiosi.
 
-> Aineisto vai palvelu?
+> # Aineisto vai palvelu?
 > Jos olet laatimassa aineiston metatietoja, tarvitset aineistolle yksilöivän tunnisteen. Pyydä se sähköpostitse osoitteesta [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi).
 >Jos olet laatimassa palvelun metatietoja, varmistathan, että siihen liittyvien paikkatietoaineistojen metatiedot on laadittu ensin. Liittyviä aineistoja ovat esimerkiksi ne, joiden tiedot ovat saatavilla palvelun kautta.
 
-> Laadi metatiedot
+> # Laadi metatiedot
 > Täytä tarvittavat tiedot Paikkatietohakemistossa. Tarkista [käyttöohjeesta](https://github.com/Paikkatietohakemisto/Kayttoohje/wiki/Paikkatietohakemiston-k%C3%A4ytt%C3%B6ohje), miten pääset luomaan uuden metatietodokumentin tai muokkaamaan aiemmin luotuja metatietoja. Muista tallentaa välillä. INSPIRE-direktiivin vaatimusten mukaiset metatiedot kuvataan parinkymmenen metatietoelementin avulla.
 
-> Tarkista metatietojen oikeellisuus
+> # Tarkista metatietojen oikeellisuus
 > Tarkista lopuksi metatietojen oikeellisuus validoimalla ne Paikkatietohakemiston validointityökalulla ja tee tarvittavat korjaukset. Kun validoinnissa ei ilmene virheitä, metatiedot ovat INSPIRE-vaatimusten mukaiset.
 
->Julkaise metatiedot
+> # Julkaise metatiedot
 > Kun olet julkaissut metatiedot, ne voidaan esittää kaikille avoimen ja maksuttoman hakupalvelun kautta esimerkiksi [tiedonhakupalveluissa](https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/paikkatietojen-yhteentoimivuus/inspire/tiedonhakupalvelut). Muista päivittää metatiedot tarvittaessa.
 
 ***
