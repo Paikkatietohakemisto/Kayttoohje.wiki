@@ -4,7 +4,7 @@ Tarkemmin metatiedot on kuvattu [JHS 158 -suosituksen "Paikkatiedon metatiedot"]
 
 
 
-Nimi (A, P)                             | Luonnehtiva ja usein yksilöivä nimi, jolla resurssi tunnetaan.                                   
+| Nimi (A, P)                             | Luonnehtiva ja usein yksilöivä nimi, jolla resurssi tunnetaan.                                    |
 |-----------------------------------------|--------------------------------------------------------------------------------------------------
 | Tiivistelmä (A, P)                      | Tiivistelmä resurssin sisällöstä.                                                                 |  
 | Resurssin tyyppi (A, P)                 | Tieto, onko kyseessä aineisto, aineistosarja tai palvelu.                                         | 
