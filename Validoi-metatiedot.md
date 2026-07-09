@@ -6,7 +6,7 @@ Paikkatietohakemiston validointityökalu tekee samat testit kuin Euroopan komiss
 
 [Katso videolta, jolla opastamme miten validointityökalu toimii.](https://youtu.be/zwM8CRpTZtg)
 
-Paikkatietohakemistosta löytyvä validointipalvelu (validaattori) tarkistaa, että metatiedot täyttävät kaikki INSPIRE-direktiivin vaatimukset metatiedoille. Se testaa jokaisen metatietoelementin erikseen. Vastaavat testit voi tehdä Maanmittauslaitoksen [INSPIRE-validaatointipalvelussa](http://paikkatiedot.fi/validaattori).
+Paikkatietohakemistosta löytyvä validointipalvelu (validaattori) tarkistaa, että metatiedot täyttävät kaikki INSPIRE-direktiivin vaatimukset metatiedoille. Se testaa jokaisen metatietoelementin erikseen. Vastaavat testit voi tehdä Maanmittauslaitoksen [INSPIRE-validointipalvelussa](http://paikkatiedot.fi/validaattori).
 
 Voit validoida metatiedot Paikkatietoikkunassa, kun ne ovat muokkaustilassa. Tallenna työsi ennen validointia ``"Tallenna metatiedot"`` -painikkeesta).  
 
