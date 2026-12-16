@@ -231,7 +231,7 @@ Esimerkki Anchor-rakenteesta XML:ssä:
 
 #### High-value dataset categories
 
-Valitse avainsana (Paikkatiedot, Maan havainnointi ja ympäristö, Liikkuvuustiedot) joka kuvaa mihin HVD-pääkategoriaan aineisto kuuluu. Kategorioista tulee lisätä myös mahdollisimman tarkka alakategoria. Se on usein sama kuin INSPIRE-teema, ks. [Mapping proposal from INSPIRE theme to HVD subcategory](https://github.com/INSPIRE-MIF/GeoDCAT-AP-pilot/issues/20). Katso tarkemmat alakategoriat EU Vocabularies [High-value dataset categories](https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category), siirry Browse content ja valitse Expand All.
+Valitse avainsana (Paikkatiedot, Maan havainnointi ja ympäristö, Liikkuvuustiedot) joka kuvaa mihin HVD-pääkategoriaan aineisto kuuluu. Kategorioista tulee lisätä myös mahdollisimman tarkka alakategoria. Se on usein sama kuin INSPIRE-teema, ks. [Mapping proposal from INSPIRE theme to HVD subcategory](https://github.com/INSPIRE-MIF/GeoDCAT-AP-pilot/issues/20). Katso tarkemmat alakategoriat EU Vocabularies -palvelusta [High-value dataset categories](https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category), siirry Browse content ja valitse Expand All.
 
 #### Asiasanaston lisäys
 
