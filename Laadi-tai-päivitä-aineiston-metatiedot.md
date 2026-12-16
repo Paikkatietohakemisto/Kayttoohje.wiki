@@ -189,16 +189,6 @@ Koordinaattijärjestelmä on pakollinen tieto. Voi lisätä aineistolle useamman
 
 Avainsanat on tallennettu eri asiasanastoihin. Klikkaa asiasanaston kohdalla ``Hae avainsanoja`` ja valitse pudotusvalikosta sopiva vaihtoehto. 
 
-#### Asiasanaston lisäys
-
-Jos tarvitsemasi asiasanasto ei ole metatietokortilla, voit lisätä sen JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``(englanninkielisessä  ja ruotsinkielisessä näkymässä FULL). Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``.
-
-* Arvokkaat tietoaineistot -metatiedon päivitystä varten lisää asiasanastot EU lainsäädäntö ja High-value dataset categories. Kategorioista tulee lisätä myös mahdollisimman tarkka alakategoria. Se on usein sama kuin INSPIRE-teema, ks. [Mapping proposal from INSPIRE theme to HVD subcategory](https://github.com/INSPIRE-MIF/GeoDCAT-AP-pilot/issues/20). Katso tarkimmat alakategoriat EU Vocabularies [High-value dataset categories](https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category), siirry Browse content ja valitse Expand All. 
-* Jos metatieto on yksikielinen, valitse käyttöliittymän kieli metatiedon kielen mukaan. Monikielisissä metatiedoissa voit valita käyttöliittymän kieleksi suomen.
-* Jos olet päivittämässä ennen 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta alueellinen laajuus sekä hallinnolliset yksiköt ja siitä esim. kunnan nimi
-* Jos GEMET – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ``Ei-Inspire`` aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. 
-* Lisää myös Paikkatietohakemiston asiasanasto, jos se puuttuu.
-
 Pakolliset ja suositellut avainsanat asiasanastoittain:
 
 #### GEMET - INSPIRE themes, version 1.0
@@ -225,7 +215,7 @@ Valitse ``Suomi``, ``maakunnan nimi`` (esimerkiksi Etelä-Pohjanmaa) tai ``kunna
 
 #### EU lainsäädäntö
 
-Valitse ``Arvokkaat tietoaineistot``-avainsana, jos aineistosi on Avoimen datan direktiivin mukainen Arvokas tietoaineisto. Lisäämällä Arvokkaat tietoaineistot -asiasanan EU legislation sanastosta tulee lainsäädäntöviittaus automaattisesti XML:ään [ELI-tunniste](http://data.europa.eu/eli/reg_impl/2023/138/oj)-muodossa
+Valitse ``Arvokkaat tietoaineistot``-avainsana, jos aineistosi on Avoimen datan direktiivin mukainen Arvokas tietoaineisto. Lisäämällä Arvokkaat tietoaineistot -asiasanan EU legislation sanastosta tulee lainsäädäntöviittaus automaattisesti XML:ään [ELI-tunniste](http://data.europa.eu/eli/reg_impl/2023/138/oj)-muodossa.
 
 Jos aineistosi on INSPIRE-direktiivin toimialaan kuuluva, valitse ``INSPIRE`` -avainsana. Jos kuuluu molempien direktiivien soveltamisalaan suosittelemme valitsemaan molemmat.
 
@@ -241,7 +231,8 @@ Esimerkki Anchor-rakenteesta XML:ssä:
 
 #### High-value dataset categories
 
-Valitse avainsana (Paikkatiedot, Maan havainnointi ja ympäristö, Liikkuvuustiedot) joka kuvaa mihin HVD-pääkategoriaan aineisto kuuluu ja valitse lopuksi rattaasta ``Linkki avainsanaan`` -vaihtoehto (englanninkielisessä ja ruotsinkelisessä anchor) ``tekstin`` sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä.
+* Valitse avainsana (Paikkatiedot, Maan havainnointi ja ympäristö, Liikkuvuustiedot) joka kuvaa mihin HVD-pääkategoriaan aineisto kuuluu ja valitse lopuksi rattaasta ``Linkki avainsanaan`` -vaihtoehto (englanninkielisessä ja ruotsinkelisessä anchor) ``tekstin`` sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä. 
+* Kategorioista tulee lisätä myös mahdollisimman tarkka alakategoria. Se on usein sama kuin INSPIRE-teema, ks. [Mapping proposal from INSPIRE theme to HVD subcategory](https://github.com/INSPIRE-MIF/GeoDCAT-AP-pilot/issues/20). Katso tarkimmat alakategoriat EU Vocabularies [High-value dataset categories](https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category), siirry Browse content ja valitse Expand All. 
 
 Esimerkki Anchor-rakenteesta XML:ssä:
 
@@ -253,6 +244,15 @@ Esimerkki Anchor-rakenteesta XML:ssä:
 
 Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Samoin, jos editorissa avainsanojen kohdalla näkyy punainen virheilmoitus ``Huom! Avainsanoja ei löydy asiasanastosta.``, eikä se poistu vaihtamalla käyttöliittymän kieltä.
 
+#### Asiasanaston lisäys
+
+Jos tarvitsemasi asiasanasto ei ole metatietokortilla, voit lisätä sen JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``(englanninkielisessä  ja ruotsinkielisessä näkymässä FULL). Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``.
+
+* Jos metatieto on yksikielinen, valitse käyttöliittymän kieli metatiedon kielen mukaan. Monikielisissä metatiedoissa voit valita käyttöliittymän kieleksi suomen. 
+* Arvokkaat tietoaineistot -metatiedon päivitystä varten lisää asiasanastot EU lainsäädäntö ja High-value dataset categories. 
+* Jos olet päivittämässä ennen 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta alueellinen laajuus sekä hallinnolliset yksiköt ja siitä esim. kunnan nimi
+* Jos GEMET – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ``Ei-Inspire`` aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. 
+* Lisää myös Paikkatietohakemiston asiasanasto, jos se puuttuu.
 ***
 
 ### Maantieteellinen kattavuus
