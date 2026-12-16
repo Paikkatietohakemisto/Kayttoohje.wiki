@@ -377,7 +377,7 @@ Huom! Muistathan täyttää myös vastuuorganisaation tiedot. Metatiedon yhteyst
 ### Näytekuva
 
 Jos haluat lisätä metatietodokumenttiin näytekuvan, toimi näin:
-* Varmista, että olet avannut Paikkatietohakemistoon osoitteella www.paikkatietohakemisto.fi, ei paikkatietohakemisto.fi, jossa kuvan lisäys ei onnistu. 
+* Varmista, että olet avannut Paikkatietohakemiston osoitteella www.paikkatietohakemisto.fi, ei paikkatietohakemisto.fi, jossa kuvan lisäys ei onnistu. 
 * Klikkaa muokkausnäkymän oikeassa yläkulmassa ``Liittyvät resurssit`` → ``Lisää`` → ``Lisää verkko-osoite tai näytekuva``.
 * Valitse ``Lisää näytekuva``
 * Lataa kuva tietokoneelta ``+ Valitse tai pudota resurssi tähän`` -painikkeella. 
