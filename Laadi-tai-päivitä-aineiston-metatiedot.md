@@ -221,14 +221,13 @@ Jos aineistosi on INSPIRE-direktiivin toimialaan kuuluva, valitse ``INSPIRE`` -a
 
 #### High-value dataset categories
 
-Valitse avainsana (Paikkatiedot, Maan havainnointi ja ympäristö, Liikkuvuustiedot) joka kuvaa mihin HVD-pääkategoriaan aineisto kuuluu. Kategorioista tulee lisätä myös mahdollisimman tarkka alakategoria. Se on usein sama kuin INSPIRE-teema, ks. [Mapping proposal from INSPIRE theme to HVD subcategory](https://github.com/INSPIRE-MIF/GeoDCAT-AP-pilot/issues/20). Katso tarkemmat alakategoriat EU Vocabularies -palvelusta [High-value dataset categories](https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category), siirry Browse content ja valitse Expand All.
+Valitse HVD-pääkategoria Paikkatiedot, Maan havainnointi ja ympäristö tai Liikkuvuustiedot, jos aineistosi on Avoimen datan direktiivin mukainen Arvokas tietoaineisto. Kategorioista tulee lisätä myös mahdollisimman tarkka alakategoria. Se on usein sama kuin INSPIRE-teema, ks. [Mapping proposal from INSPIRE theme to HVD subcategory](https://github.com/INSPIRE-MIF/GeoDCAT-AP-pilot/issues/20). Katso tarkemmat alakategoriat EU Vocabularies -palvelusta [High-value dataset categories](https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category), siirry Browse content ja valitse Expand All.
 
 #### Asiasanaston lisäys
 
 Jos tarvitsemasi asiasanasto ei ole metatietokortilla, voit lisätä sen JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``(englanninkielisessä  ja ruotsinkielisessä näkymässä FULL). Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``.
 
-* Jos metatieto on yksikielinen, valitse käyttöliittymän kieli metatiedon kielen mukaan. Monikielisissä metatiedoissa voit valita käyttöliittymän kieleksi suomen. 
-* Arvokkaat tietoaineistot -metatiedon päivitystä varten lisää asiasanastot EU lainsäädäntö ja High-value dataset categories. 
+* Jos aineistosi on Avoimen datan direktiivin mukainen Arvokas tietoaineisto ja ko. asiasanastot puuttuvat, lisää asiasanastot EU lainsäädäntö ja High-value dataset categories. 
 * Jos olet päivittämässä ennen 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta alueellinen laajuus sekä hallinnolliset yksiköt ja siitä esim. kunnan nimi
 * Jos GEMET – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ``Ei-Inspire`` aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. 
 * Lisää myös Paikkatietohakemiston asiasanasto, jos se puuttuu.
