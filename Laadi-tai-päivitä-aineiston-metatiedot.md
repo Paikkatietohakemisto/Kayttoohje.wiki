@@ -234,16 +234,6 @@ Esimerkki Anchor-rakenteesta XML:ssä:
 Valitse avainsana (Paikkatiedot, Maan havainnointi ja ympäristö, Liikkuvuustiedot) joka kuvaa mihin HVD-pääkategoriaan aineisto kuuluu. Kategorioista tulee lisätä myös mahdollisimman tarkka alakategoria. Se on usein sama kuin INSPIRE-teema, ks. [Mapping proposal from INSPIRE theme to HVD subcategory](https://github.com/INSPIRE-MIF/GeoDCAT-AP-pilot/issues/20). Katso tarkimmat alakategoriat EU Vocabularies [High-value dataset categories](https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category), siirry Browse content ja valitse Expand All.
 Tarkista rattaasta, että valittuna on vaihtoehto ``Linkki avainsanaan`` (englanninkielisessä ja ruotsinkelisessä anchor) ``tekstin`` sijaan. Tämä tukee metatiedon toimivuutta monikielisessä ympäristössä.
 
-Esimerkki Anchor-rakenteesta XML:ssä:
-
-<gmd:keyword>
-
-<gmx:Anchor xlink:href="http://data.europa.eu/bna/c_ac64a52d" >Paikkatiedot</gmx:Anchor>
-
-</gmd:keyword>
-
-Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Samoin, jos editorissa avainsanojen kohdalla näkyy punainen virheilmoitus ``Huom! Avainsanoja ei löydy asiasanastosta.``, eikä se poistu vaihtamalla käyttöliittymän kieltä.
-
 #### Asiasanaston lisäys
 
 Jos tarvitsemasi asiasanasto ei ole metatietokortilla, voit lisätä sen JHS-näkymästä, johon pääset klikkaamalla sivun oikeassa yläkulmassa olevan silmäpainikkeen kautta avautuvasta pudotusvalikosta ``Kaikki JHS158/ISO19139 -elementit``(englanninkielisessä  ja ruotsinkielisessä näkymässä FULL). Avautuvan sivun puolivälissä on painike ``Lisää asiasanastosta``.
@@ -253,6 +243,9 @@ Jos tarvitsemasi asiasanasto ei ole metatietokortilla, voit lisätä sen JHS-nä
 * Jos olet päivittämässä ennen 2022 luodulle pohjalle laadittua metatietoa, lisää asiasanastosta alueellinen laajuus sekä hallinnolliset yksiköt ja siitä esim. kunnan nimi
 * Jos GEMET – Inspire themes, version 1.0 puuttuu, lisää myös se. Ei ole pakollinen ``Ei-Inspire`` aineistoille, mutta puuttuminen aiheuttaa virheen validoinnissa. 
 * Lisää myös Paikkatietohakemiston asiasanasto, jos se puuttuu.
+
+Jos sopivaa asiasanastoa ei löydy, ota yhteyttä [metatieto@maanmittauslaitos.fi](mailto:metatieto@maanmittauslaitos.fi). Samoin, jos editorissa avainsanojen kohdalla näkyy punainen virheilmoitus ``Huom! Avainsanoja ei löydy asiasanastosta.``, eikä se poistu vaihtamalla käyttöliittymän kieltä.
+
 ***
 
 ### Maantieteellinen kattavuus
